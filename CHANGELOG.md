@@ -40,3 +40,5 @@
   from a route handler instead of a rewrite, and answers `502`, uncached, when the script can't
   be fetched). The release workflow runs the
   tests in a separate job with a read-only token.
+- A visit with no referrer whose `utm_source` is an AI assistant's host (`chatgpt.com`) gets that
+  assistant as its source, instead of counting as direct.

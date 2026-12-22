@@ -63,8 +63,10 @@ Sessions end at midnight UTC because the visitor id changes.
 ## What is stored per event
 
 Site, time, visitor id, session id, event name, hostname, path, referrer host (not the full
-referrer URL), source name, UTM tags, country, region, city, device type, OS, browser, and for
-custom events a value and currency. See `schema/` and PAYLOAD.md for the browser side.
+referrer URL), source name (from the referrer host, or from `utm_source` when there is no
+referrer and it names an AI assistant, such as `chatgpt.com`), UTM tags, country, region, city,
+device type, OS, browser, and for custom events a value and currency. See `schema/` and
+PAYLOAD.md for the browser side.
 
 ## Bots
 
