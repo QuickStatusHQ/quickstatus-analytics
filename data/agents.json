@@ -1,0 +1,5010 @@
+{
+ "sources": {
+  "ai-robots-txt/ai.robots.txt": "d63d4aa3ea10227f659b47ec11f51e14193571d7",
+  "nalinbhardwaj/botscent": "7f9480037c60e2ebac7d655ede3f885bda27bde4",
+  "PostHog/posthog": "91bf421c3992a75773e7b2a5194978f76b57fa22",
+  "omrilotan/isbot": "96e7952e08cb39d503080721ec8c150fe926d01e"
+ },
+ "agents": [
+  {
+   "id": "1nsight-logo-fetcher",
+   "name": "1nsight-logo-fetcher",
+   "operator": "1nsight",
+   "kind": "other_bot",
+   "match": "1nsight-logo-fetcher",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "360spider",
+   "name": "360Spider",
+   "operator": "Qihoo 360",
+   "kind": "search_crawler",
+   "match": "360spider",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "a14y",
+   "name": "a14y",
+   "operator": "a14y",
+   "kind": "other_bot",
+   "match": "a14y/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "abevalbot",
+   "name": "ABEvalBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "abevalbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "accessiblewebbot",
+   "name": "AccessibleWebBot",
+   "operator": "AccessibleWebBot",
+   "kind": "other_bot",
+   "match": "accessiblewebbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "acunetix",
+   "name": "Acunetix",
+   "operator": "Invicti",
+   "kind": "other_bot",
+   "match": "acunetix",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "adbeat",
+   "name": "adbeat",
+   "operator": "Adbeat",
+   "kind": "search_crawler",
+   "match": "adbeat",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "addsearchbot",
+   "name": "AddSearchBot",
+   "operator": "AddSearch",
+   "kind": "ai_search",
+   "match": "addsearchbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "adidxbot",
+   "name": "adidxbot",
+   "operator": "Microsoft",
+   "kind": "other_bot",
+   "match": "adidxbot",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "ads-naver",
+   "name": "Ads-Naver",
+   "operator": "Naver",
+   "kind": "search_crawler",
+   "match": "ads-naver",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "adsbot-google",
+   "name": "AdsBot-Google",
+   "operator": "Google",
+   "kind": "search_crawler",
+   "match": "adsbot-google",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "adsbot-google-mobile",
+   "name": "AdsBot-Google-Mobile",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "adsbot-google-mobile",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "affsignalcrawler",
+   "name": "AffsignalCrawler",
+   "operator": "Affsignal",
+   "kind": "other_bot",
+   "match": "affsignalcrawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "agent-novaact",
+   "name": "Agent-NovaAct",
+   "operator": "Amazon",
+   "kind": "ai_agent",
+   "match": "agent-novaact",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "agentdatabot",
+   "name": "AgentDataBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "agentdatabot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "agentnativesearchbot",
+   "name": "AgentNativeSearchBot",
+   "operator": "agent-native-search",
+   "kind": "ai_crawler",
+   "match": "agentnativesearchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "ahrefsbot",
+   "name": "AhrefsBot",
+   "operator": "Ahrefs",
+   "kind": "other_bot",
+   "match": "ahrefsbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "ahrefssiteaudit",
+   "name": "AhrefsSiteAudit",
+   "operator": "Ahrefs",
+   "kind": "other_bot",
+   "match": "ahrefssiteaudit",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "ai2bot",
+   "name": "AI2Bot",
+   "operator": "Allen Institute for AI",
+   "kind": "ai_crawler",
+   "match": "ai2bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "ai2bot-deepresearcheval",
+   "name": "AI2Bot-DeepResearchEval",
+   "operator": "Ai2",
+   "kind": "ai_crawler",
+   "match": "ai2bot-deepresearcheval",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "ai2bot-dolma",
+   "name": "Ai2Bot-Dolma",
+   "operator": "Ai2",
+   "kind": "ai_crawler",
+   "match": "ai2bot-dolma",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "aihitbot",
+   "name": "aiHitBot",
+   "operator": "aiHit",
+   "kind": "ai_crawler",
+   "match": "aihitbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "aiinsightsbot",
+   "name": "AiInsightsBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "aiinsightsbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "aiohttp",
+   "name": "aiohttp",
+   "operator": "Python",
+   "kind": "other_bot",
+   "match": "aiohttp",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "aiwebindex",
+   "name": "AIWebIndex",
+   "operator": "Lyrenth",
+   "kind": "ai_crawler",
+   "match": "aiwebindex",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "algolia-crawler",
+   "name": "Algolia Crawler",
+   "operator": "Algolia",
+   "kind": "search_crawler",
+   "match": "algolia crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "algorand-platform-newspaper",
+   "name": "algorand-platform-newspaper",
+   "operator": "algorand.pxke.me",
+   "kind": "search_crawler",
+   "match": "algorand-platform-newspaper",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "alterionlabs",
+   "name": "AlterionLabs",
+   "operator": "AlterionLabs",
+   "kind": "search_crawler",
+   "match": "alterionlabs/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "amazon-bedrock-agentcore-browser",
+   "name": "Amazon-Bedrock-AgentCore-Browser",
+   "operator": "Amazon",
+   "kind": "ai_agent",
+   "match": "amazon-bedrock-agentcore-browser",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "amazon-bedrock-knowledgebase-on-behalf-of",
+   "name": "amazon-bedrock-knowledgebase-on-behalf-of",
+   "operator": "Amazon",
+   "kind": "ai_crawler",
+   "match": "amazon-bedrock-knowledgebase-on-behalf-of-",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "amazon-cloudfront",
+   "name": "Amazon CloudFront",
+   "operator": "Amazon",
+   "kind": "other_bot",
+   "match": "amazon cloudfront",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "amazon-kendra",
+   "name": "amazon-kendra",
+   "operator": "Amazon",
+   "kind": "ai_crawler",
+   "match": "amazon-kendra",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "amazon-qbusiness",
+   "name": "amazon-QBusiness",
+   "operator": "Amazon",
+   "kind": "ai_crawler",
+   "match": "amazon-qbusiness",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "amazon-quick-on-behalf-of",
+   "name": "amazon-Quick-on-behalf-of",
+   "operator": "Amazon",
+   "kind": "ai_agent",
+   "match": "amazon-quick-on-behalf-of-",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "amazon-route53-health-check-service",
+   "name": "Amazon-Route53-Health-Check-Service",
+   "operator": "Amazon",
+   "kind": "other_bot",
+   "match": "amazon-route53-health-check-service",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "amazonbot",
+   "name": "Amazonbot",
+   "operator": "Amazon",
+   "kind": "ai_crawler",
+   "match": "amazonbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "amazonbuyforme",
+   "name": "AmazonBuyForMe",
+   "operator": "Amazon",
+   "kind": "ai_agent",
+   "match": "amazonbuyforme",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "amazonproductdiscovery",
+   "name": "AmazonProductDiscovery",
+   "operator": "Amazon",
+   "kind": "other_bot",
+   "match": "amazonproductdiscovery",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "amazonselectionexplorerbot",
+   "name": "AmazonSelectionExplorerBot",
+   "operator": "Amazon",
+   "kind": "search_crawler",
+   "match": "amazonselectionexplorerbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "amazonsellerinitiatedlisting",
+   "name": "AmazonSellerInitiatedListing",
+   "operator": "Amazon",
+   "kind": "other_bot",
+   "match": "amazonsellerinitiatedlisting",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "amzn-searchbot",
+   "name": "Amzn-SearchBot",
+   "operator": "Amazon",
+   "kind": "ai_search",
+   "match": "amzn-searchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "amzn-user",
+   "name": "Amzn-User",
+   "operator": "Amazon",
+   "kind": "ai_agent",
+   "match": "amzn-user/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "andibot",
+   "name": "Andibot",
+   "operator": "Andi",
+   "kind": "ai_search",
+   "match": "andibot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "anthropic-ai",
+   "name": "anthropic-ai",
+   "operator": "Anthropic",
+   "kind": "ai_crawler",
+   "match": "anthropic-ai",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "apache-httpclient",
+   "name": "Apache-HttpClient",
+   "operator": "Apache",
+   "kind": "other_bot",
+   "match": "apache-httpclient",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "apifybot",
+   "name": "ApifyBot",
+   "operator": "Apify",
+   "kind": "ai_crawler",
+   "match": "apifybot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "apifywebsitecontentcrawler",
+   "name": "ApifyWebsiteContentCrawler",
+   "operator": "Apify",
+   "kind": "ai_crawler",
+   "match": "apifywebsitecontentcrawler",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "apis-google",
+   "name": "APIs-Google",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "apis-google",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "appengine-google",
+   "name": "AppEngine-Google",
+   "operator": "Google",
+   "kind": "search_crawler",
+   "match": "appengine-google",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "applebot",
+   "name": "Applebot",
+   "operator": "Apple",
+   "kind": "search_crawler",
+   "match": "applebot/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "appzbot",
+   "name": "appzbot",
+   "operator": null,
+   "kind": "other_bot",
+   "match": "appzbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "aranet-searchbot",
+   "name": "Aranet-SearchBot",
+   "operator": null,
+   "kind": "ai_search",
+   "match": "aranet-searchbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "archive-it",
+   "name": "Archive-It",
+   "operator": "Internet Archive",
+   "kind": "search_crawler",
+   "match": "archive-it",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "archive-org-bot",
+   "name": "archive.org_bot",
+   "operator": "Internet Archive",
+   "kind": "search_crawler",
+   "match": "archive.org_bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "archivebox",
+   "name": "ArchiveBox",
+   "operator": "ArchiveBox",
+   "kind": "search_crawler",
+   "match": "archivebox",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "archiveteam-archivebot",
+   "name": "ArchiveTeam ArchiveBot",
+   "operator": "ArchiveTeam",
+   "kind": "search_crawler",
+   "match": "archiveteam archivebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "aria2",
+   "name": "aria2",
+   "operator": "aria2",
+   "kind": "other_bot",
+   "match": "aria2/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "atlassearchbot",
+   "name": "AtlasSearchBot",
+   "operator": "AtlasSearch",
+   "kind": "search_crawler",
+   "match": "atlassearchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "atlassian-bot",
+   "name": "atlassian-bot",
+   "operator": "Atlassian",
+   "kind": "ai_crawler",
+   "match": "atlassian-bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "atlaswiedzy",
+   "name": "atlaswiedzy",
+   "operator": "Atlas Wiedzy",
+   "kind": "ai_crawler",
+   "match": "atlaswiedzy/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "augment-webfetch",
+   "name": "Augment-WebFetch",
+   "operator": "Augment Code",
+   "kind": "ai_agent",
+   "match": "augment-webfetch/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "autozellabot",
+   "name": "AutozellaBot",
+   "operator": "Autozella",
+   "kind": "other_bot",
+   "match": "autozellabot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "awario",
+   "name": "Awario",
+   "operator": "Awario",
+   "kind": "other_bot",
+   "match": "awario",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "awariobot",
+   "name": "AwarioBot",
+   "operator": "Awario",
+   "kind": "search_crawler",
+   "match": "awariobot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "axiom-docbot",
+   "name": "Axiom-DocBot",
+   "operator": "Axiom",
+   "kind": "search_crawler",
+   "match": "axiom-docbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "axios",
+   "name": "axios",
+   "operator": "axios",
+   "kind": "other_bot",
+   "match": "axios",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "azureai-searchbot",
+   "name": "AzureAI-SearchBot",
+   "operator": "Microsoft",
+   "kind": "ai_crawler",
+   "match": "azureai-searchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "babel42bot",
+   "name": "Babel42Bot",
+   "operator": "Babel42",
+   "kind": "search_crawler",
+   "match": "babel42bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "baiduspider",
+   "name": "Baiduspider",
+   "operator": "Baidu",
+   "kind": "search_crawler",
+   "match": "baiduspider",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "barkreleasesbot",
+   "name": "barkReleasesBot",
+   "operator": "bark",
+   "kind": "search_crawler",
+   "match": "barkreleasesbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "barkrowler",
+   "name": "Barkrowler",
+   "operator": "Babbar",
+   "kind": "other_bot",
+   "match": "barkrowler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "bashbot",
+   "name": "BashBot",
+   "operator": null,
+   "kind": "search_crawler",
+   "match": "bashbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "bedrockbot",
+   "name": "bedrockbot",
+   "operator": "Amazon",
+   "kind": "ai_crawler",
+   "match": "bedrockbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "belleairecrawler",
+   "name": "BelleaireCrawler",
+   "operator": "Belleaire",
+   "kind": "search_crawler",
+   "match": "belleairecrawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "benchrankbot",
+   "name": "BenchRankBot",
+   "operator": "BenchRank",
+   "kind": "other_bot",
+   "match": "benchrankbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "better-uptime-bot",
+   "name": "Better Uptime Bot",
+   "operator": "BetterStack",
+   "kind": "other_bot",
+   "match": "better uptime bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "bic-probe",
+   "name": "BIC-Probe",
+   "operator": "pracharvedam.ai",
+   "kind": "ai_crawler",
+   "match": "bic-probe",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "bingbot",
+   "name": "bingbot",
+   "operator": "Microsoft",
+   "kind": "search_crawler",
+   "match": "bingbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "bingpreview",
+   "name": "BingPreview",
+   "operator": "Microsoft",
+   "kind": "other_bot",
+   "match": "bingpreview",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "bingvideopreview",
+   "name": "BingVideoPreview",
+   "operator": "Microsoft",
+   "kind": "other_bot",
+   "match": "bingvideopreview",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "bitdiscovery",
+   "name": "bitdiscovery",
+   "operator": "Tenable.asm",
+   "kind": "other_bot",
+   "match": "bitdiscovery",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "bitsightbot",
+   "name": "BitSightBot",
+   "operator": "BitSight",
+   "kind": "other_bot",
+   "match": "bitsightbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "bixelbot",
+   "name": "BixelBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "bixelbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "blackbox-exporter",
+   "name": "Blackbox Exporter",
+   "operator": "Prometheus",
+   "kind": "other_bot",
+   "match": "blackbox exporter/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "bne-es-bot",
+   "name": "bne.es_bot",
+   "operator": "Biblioteca Nacional de España",
+   "kind": "search_crawler",
+   "match": "bne.es_bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "botscent-check",
+   "name": "botscent-check",
+   "operator": "Botscent",
+   "kind": "other_bot",
+   "match": "botscent-check/",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "branchenbuchbot",
+   "name": "BranchenbuchBot",
+   "operator": "Branchenbuch",
+   "kind": "search_crawler",
+   "match": "branchenbuchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "bravebot",
+   "name": "Bravebot",
+   "operator": "Brave",
+   "kind": "search_crawler",
+   "match": "bravebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "brevva",
+   "name": "Brevva",
+   "operator": "Brevva",
+   "kind": "search_crawler",
+   "match": "brevva/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "brightbot",
+   "name": "Brightbot",
+   "operator": "Bright Data",
+   "kind": "ai_crawler",
+   "match": "brightbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "brightedge-crawler",
+   "name": "BrightEdge Crawler",
+   "operator": "BrightEdge",
+   "kind": "other_bot",
+   "match": "brightedge crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "buddybot",
+   "name": "BuddyBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "buddybot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "bun",
+   "name": "Bun",
+   "operator": "Oven",
+   "kind": "other_bot",
+   "match": "bun/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "bytespider",
+   "name": "Bytespider",
+   "operator": "ByteDance",
+   "kind": "ai_crawler",
+   "match": "bytespider",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "canicancelit-linkcheck",
+   "name": "CanICancelIt-LinkCheck",
+   "operator": "CanICancelIt",
+   "kind": "other_bot",
+   "match": "canicancelit-linkcheck",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "catchpoint",
+   "name": "Catchpoint",
+   "operator": "Catchpoint",
+   "kind": "other_bot",
+   "match": "catchpoint",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "ccbot",
+   "name": "CCBot",
+   "operator": "Common Crawl",
+   "kind": "ai_crawler",
+   "match": "ccbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "censysinspect",
+   "name": "CensysInspect",
+   "operator": "Censys",
+   "kind": "other_bot",
+   "match": "censysinspect",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "channel3bot",
+   "name": "Channel3Bot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "channel3bot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "chatglm-spider",
+   "name": "ChatGLM-Spider",
+   "operator": "Zhipu AI",
+   "kind": "ai_crawler",
+   "match": "chatglm-spider",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "chatgpt-agent",
+   "name": "ChatGPT Agent",
+   "operator": "OpenAI",
+   "kind": "ai_agent",
+   "match": "chatgpt agent",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "chatgpt-user",
+   "name": "ChatGPT-User",
+   "operator": "OpenAI",
+   "kind": "ai_agent",
+   "match": "chatgpt-user",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "checkly",
+   "name": "Checkly",
+   "operator": "Checkly",
+   "kind": "other_bot",
+   "match": "checkly",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "chrome-privacy-preserving-prefetch-proxy",
+   "name": "Chrome Privacy Preserving Prefetch Proxy",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "chrome privacy preserving prefetch proxy",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "citepackbot",
+   "name": "CitePackBot",
+   "operator": "CitePack",
+   "kind": "search_crawler",
+   "match": "citepackbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "claritybot",
+   "name": "ClarityBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "claritybot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "claude-agent",
+   "name": "Claude-Agent",
+   "operator": "Anthropic",
+   "kind": "ai_agent",
+   "match": "claude-agent",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "claude-code",
+   "name": "claude-code",
+   "operator": "Anthropic",
+   "kind": "ai_agent",
+   "match": "claude-code/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "claude-code-mcp-client",
+   "name": "claude-code-mcp-client",
+   "operator": "Anthropic",
+   "kind": "ai_agent",
+   "match": "claude-code-mcp-client",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "claude-searchbot",
+   "name": "Claude-SearchBot",
+   "operator": "Anthropic",
+   "kind": "ai_search",
+   "match": "claude-searchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "claude-user",
+   "name": "Claude-User",
+   "operator": "Anthropic",
+   "kind": "ai_agent",
+   "match": "claude-user",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "claude-web",
+   "name": "Claude-Web",
+   "operator": "Anthropic",
+   "kind": "ai_crawler",
+   "match": "claude-web",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "claudebot",
+   "name": "ClaudeBot",
+   "operator": "Anthropic",
+   "kind": "ai_crawler",
+   "match": "claudebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "clawifibot",
+   "name": "ClawifiBot",
+   "operator": "Clawifi",
+   "kind": "ai_crawler",
+   "match": "clawifibot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "clearscopebot",
+   "name": "Clearscopebot",
+   "operator": "Clearscope",
+   "kind": "other_bot",
+   "match": "clearscopebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "cledarabot",
+   "name": "CledaraBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "cledarabot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "cloudflare-ai-search",
+   "name": "Cloudflare-AI-Search",
+   "operator": "Cloudflare",
+   "kind": "ai_crawler",
+   "match": "cloudflare-ai-search",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "cloudflare-autorag",
+   "name": "Cloudflare-AutoRAG",
+   "operator": "Cloudflare",
+   "kind": "ai_crawler",
+   "match": "cloudflare-autorag",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "cloudflarebrowserrenderingcrawler",
+   "name": "CloudflareBrowserRenderingCrawler",
+   "operator": "Cloudflare",
+   "kind": "ai_agent",
+   "match": "cloudflarebrowserrenderingcrawler",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "cloudflareobservatory",
+   "name": "CloudflareObservatory",
+   "operator": "Cloudflare",
+   "kind": "other_bot",
+   "match": "cloudflareobservatory/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "clueweb-crawler",
+   "name": "ClueWeb-Crawler",
+   "operator": "Carnegie Mellon University",
+   "kind": "search_crawler",
+   "match": "clueweb-crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "coccoc",
+   "name": "coccoc",
+   "operator": "Coc Coc",
+   "kind": "search_crawler",
+   "match": "coccoc",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "code-docs-corpus",
+   "name": "code-docs-corpus",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "code-docs-corpus/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "codex",
+   "name": "Codex",
+   "operator": "OpenAI",
+   "kind": "ai_agent",
+   "match": "codex",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "codex-ycb2b",
+   "name": "Codex-YCB2B",
+   "operator": "OpenAI",
+   "kind": "ai_crawler",
+   "match": "codex-ycb2b",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "cohere-ai",
+   "name": "cohere-ai",
+   "operator": "Cohere",
+   "kind": "ai_crawler",
+   "match": "cohere-ai",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "cohere-training-data-crawler",
+   "name": "cohere-training-data-crawler",
+   "operator": "Cohere",
+   "kind": "ai_crawler",
+   "match": "cohere-training-data-crawler",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "companyfeedserver",
+   "name": "CompanyFeedServer",
+   "operator": "company-feed-server",
+   "kind": "search_crawler",
+   "match": "companyfeedserver",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "conarebot",
+   "name": "ConareBot",
+   "operator": "Conare",
+   "kind": "ai_crawler",
+   "match": "conarebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "consul-health-check",
+   "name": "Consul Health Check",
+   "operator": "HashiCorp",
+   "kind": "other_bot",
+   "match": "consul health check",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "context7-crawler",
+   "name": "Context7-Crawler",
+   "operator": "Upstash",
+   "kind": "ai_crawler",
+   "match": "context7-crawler/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "contextfetchbot",
+   "name": "ContextFetchBot",
+   "operator": "ContextFetch",
+   "kind": "search_crawler",
+   "match": "contextfetchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "contextrocketbot",
+   "name": "ContextRocketBot",
+   "operator": "ContextRocket",
+   "kind": "ai_crawler",
+   "match": "contextrocketbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "convertify",
+   "name": "Convertify",
+   "operator": "Convertify",
+   "kind": "other_bot",
+   "match": "convertify",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "cookiebot",
+   "name": "Cookiebot",
+   "operator": "Cookiebot",
+   "kind": "other_bot",
+   "match": "cookiebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "cookiehubscan",
+   "name": "CookieHubScan",
+   "operator": "CookieHub",
+   "kind": "other_bot",
+   "match": "cookiehubscan",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "cookiescript",
+   "name": "CookieScript",
+   "operator": "CookieScript",
+   "kind": "other_bot",
+   "match": "cookiescript",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "cortex-xpanse",
+   "name": "Cortex-Xpanse",
+   "operator": "Palo Alto Networks",
+   "kind": "other_bot",
+   "match": "cortex-xpanse",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "cotoyogi",
+   "name": "Cotoyogi",
+   "operator": "ROIS",
+   "kind": "ai_crawler",
+   "match": "cotoyogi",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "coveobot",
+   "name": "Coveobot",
+   "operator": "Coveo",
+   "kind": "search_crawler",
+   "match": "coveobot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "cragcrawler",
+   "name": "CragCrawler",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "cragcrawler",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "crawl-engine",
+   "name": "crawl-engine",
+   "operator": "Creasource",
+   "kind": "search_crawler",
+   "match": "crawl-engine",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "crawl4ai",
+   "name": "crawl4ai",
+   "operator": "Crawl4AI",
+   "kind": "other_bot",
+   "match": "crawl4ai",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "crawlcrawl-actors",
+   "name": "crawlcrawl-actors",
+   "operator": null,
+   "kind": "search_crawler",
+   "match": "crawlcrawl-actors",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "crawler-eb-germany",
+   "name": "crawler_eb_germany",
+   "operator": null,
+   "kind": "search_crawler",
+   "match": "crawler_eb_germany",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "crawlspace",
+   "name": "Crawlspace",
+   "operator": "Crawlspace",
+   "kind": "ai_crawler",
+   "match": "crawlspace",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "credbot",
+   "name": "CREDBot",
+   "operator": null,
+   "kind": "search_crawler",
+   "match": "credbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "curbcutscanner",
+   "name": "CurbCutScanner",
+   "operator": "CurbCut",
+   "kind": "other_bot",
+   "match": "curbcutscanner",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "curl",
+   "name": "curl",
+   "operator": "curl",
+   "kind": "other_bot",
+   "match": "curl/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "dareboost",
+   "name": "DareBoost",
+   "operator": "Dareboost",
+   "kind": "other_bot",
+   "match": "dareboost",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "datadog",
+   "name": "Datadog",
+   "operator": "Datadog",
+   "kind": "other_bot",
+   "match": "datadog",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "dataforseobot",
+   "name": "DataForSeoBot",
+   "operator": "DataForSeo",
+   "kind": "search_crawler",
+   "match": "dataforseobot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "datalenkcreatorresearch",
+   "name": "DatalenkCreatorResearch",
+   "operator": "Datalenk",
+   "kind": "search_crawler",
+   "match": "datalenkcreatorresearch",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "dataprovider",
+   "name": "Dataprovider",
+   "operator": "Dataprovider",
+   "kind": "search_crawler",
+   "match": "dataprovider",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "datenbank-crawler",
+   "name": "Datenbank Crawler",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "datenbank crawler",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "deepseek-harness",
+   "name": "deepseek-harness",
+   "operator": "DeepSeek",
+   "kind": "ai_agent",
+   "match": "deepseek-harness/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "deepseekbot",
+   "name": "DeepSeekBot",
+   "operator": "DeepSeek",
+   "kind": "ai_crawler",
+   "match": "deepseekbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "deno",
+   "name": "Deno",
+   "operator": "Deno",
+   "kind": "other_bot",
+   "match": "deno/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "designmd-extract-bot",
+   "name": "DesignMD-Extract-Bot",
+   "operator": "DesignMD",
+   "kind": "search_crawler",
+   "match": "designmd-extract-bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "detectify",
+   "name": "Detectify",
+   "operator": "Detectify",
+   "kind": "other_bot",
+   "match": "detectify",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "devin",
+   "name": "Devin",
+   "operator": "Cognition",
+   "kind": "ai_agent",
+   "match": "devin/",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "devparekhresearch",
+   "name": "DevParekhResearch",
+   "operator": "DevParekhResearch",
+   "kind": "search_crawler",
+   "match": "devparekhresearch",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "diffbot",
+   "name": "Diffbot",
+   "operator": "Diffbot",
+   "kind": "ai_crawler",
+   "match": "diffbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "diffbot-user",
+   "name": "Diffbot-User",
+   "operator": "Diffbot",
+   "kind": "ai_agent",
+   "match": "diffbot-user",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "digitalocean-uptime-probe",
+   "name": "DigitalOcean Uptime Probe",
+   "operator": "DigitalOcean",
+   "kind": "other_bot",
+   "match": "digitalocean uptime probe",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "discordbot",
+   "name": "Discordbot",
+   "operator": "Discord",
+   "kind": "other_bot",
+   "match": "discordbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "dittabot",
+   "name": "DittaBot",
+   "operator": "DittaBot",
+   "kind": "search_crawler",
+   "match": "dittabot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "dmbrowser",
+   "name": "DMBrowser",
+   "operator": "Doctom",
+   "kind": "other_bot",
+   "match": "dmbrowser",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "docs-ingest",
+   "name": "docs-ingest",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "-docs-ingest",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "docs-mirrors",
+   "name": "Docs-Mirrors",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "docs-mirrors-",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "docs-puller",
+   "name": "docs-puller",
+   "operator": "docs-puller",
+   "kind": "ai_crawler",
+   "match": "docs-puller",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "docs-reader",
+   "name": "docs-reader",
+   "operator": null,
+   "kind": "ai_agent",
+   "match": "docs-reader",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "dotbot",
+   "name": "DotBot",
+   "operator": "Moz",
+   "kind": "other_bot",
+   "match": "dotbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "dottpaceaudit",
+   "name": "DottpaceAudit",
+   "operator": "Dottpace",
+   "kind": "other_bot",
+   "match": "dottpaceaudit",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "doubaobot",
+   "name": "DoubaoBot",
+   "operator": "ByteDance",
+   "kind": "ai_crawler",
+   "match": "doubaobot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "double-ats-customer-discoverer",
+   "name": "double-ats-customer-discoverer",
+   "operator": "Double",
+   "kind": "other_bot",
+   "match": "double-ats-customer-discoverer",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "duckassistbot",
+   "name": "DuckAssistBot",
+   "operator": "DuckDuckGo",
+   "kind": "ai_agent",
+   "match": "duckassistbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "duckduckbot",
+   "name": "DuckDuckBot",
+   "operator": "DuckDuckGo",
+   "kind": "search_crawler",
+   "match": "duckduckbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "echobot-bot",
+   "name": "Echobot Bot",
+   "operator": "Echobox",
+   "kind": "other_bot",
+   "match": "echobot bot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "echoboxbot",
+   "name": "EchoboxBot",
+   "operator": "Echobox",
+   "kind": "other_bot",
+   "match": "echoboxbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "efficientrustcrawler",
+   "name": "EfficientRustCrawler",
+   "operator": "Xape",
+   "kind": "search_crawler",
+   "match": "efficientrustcrawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "elevenlabsbot",
+   "name": "ElevenlabsBot",
+   "operator": "ElevenLabs",
+   "kind": "ai_crawler",
+   "match": "elevenlabsbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "elevenlabscrawler",
+   "name": "ElevenlabsCrawler",
+   "operator": "ElevenLabs",
+   "kind": "ai_crawler",
+   "match": "elevenlabscrawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "erniebot",
+   "name": "ERNIEBot",
+   "operator": "Baidu",
+   "kind": "ai_crawler",
+   "match": "erniebot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "ev-crawler",
+   "name": "ev-crawler",
+   "operator": "Headline",
+   "kind": "search_crawler",
+   "match": "ev-crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "every-api",
+   "name": "every-api",
+   "operator": "every-api",
+   "kind": "ai_crawler",
+   "match": "every-api/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "exabot",
+   "name": "ExaBot",
+   "operator": "Exa",
+   "kind": "ai_search",
+   "match": "exabot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "exasearchbot",
+   "name": "ExaSearchBot",
+   "operator": "Exa",
+   "kind": "ai_search",
+   "match": "exasearchbot/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "exauser",
+   "name": "ExaUser",
+   "operator": "Exa",
+   "kind": "ai_agent",
+   "match": "exauser/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "exit1-website-monitor",
+   "name": "Exit1-Website-Monitor",
+   "operator": "Exit1",
+   "kind": "other_bot",
+   "match": "exit1-website-monitor",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "facebookbot",
+   "name": "FacebookBot",
+   "operator": "Meta",
+   "kind": "other_bot",
+   "match": "facebookbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "facebookexternalhit",
+   "name": "facebookexternalhit",
+   "operator": "Meta",
+   "kind": "other_bot",
+   "match": "facebookexternalhit",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "facebot",
+   "name": "Facebot",
+   "operator": "Meta",
+   "kind": "other_bot",
+   "match": "facebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "factset-spyderbot",
+   "name": "Factset_spyderbot",
+   "operator": "FactSet",
+   "kind": "ai_crawler",
+   "match": "factset_spyderbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "fastcrawler",
+   "name": "FastCrawler",
+   "operator": "FastCrawler",
+   "kind": "search_crawler",
+   "match": "fastcrawler/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "feedfetcher-google",
+   "name": "FeedFetcher-Google",
+   "operator": "Google",
+   "kind": "search_crawler",
+   "match": "feedfetcher-google",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "firecrawl-search",
+   "name": "firecrawl-search",
+   "operator": "Firecrawl",
+   "kind": "ai_crawler",
+   "match": "firecrawl-search/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "firecrawlagent",
+   "name": "FirecrawlAgent",
+   "operator": "Firecrawl",
+   "kind": "ai_crawler",
+   "match": "firecrawlagent",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "firecrawllocal",
+   "name": "FirecrawlLocal",
+   "operator": "Firecrawl",
+   "kind": "ai_crawler",
+   "match": "firecrawllocal/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "flamingobot",
+   "name": "FlamingoBot",
+   "operator": "hackernews.pink",
+   "kind": "search_crawler",
+   "match": "flamingobot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "flashbrain",
+   "name": "FlashBrain",
+   "operator": "Flash Teams",
+   "kind": "ai_crawler",
+   "match": "flashbrain",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "foregenix",
+   "name": "Foregenix",
+   "operator": "Foregenix",
+   "kind": "other_bot",
+   "match": "foregenix",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "forgeyourpathaijobcrawler",
+   "name": "ForgeYourPathAiJobCrawler",
+   "operator": "ForgeYourPath",
+   "kind": "search_crawler",
+   "match": "forgeyourpathaijobcrawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "freeserpaibot",
+   "name": "FreeSerpAIBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "freeserpaibot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "friendlycrawler",
+   "name": "FriendlyCrawler",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "friendlycrawler",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "geisthaus-pagefetcher",
+   "name": "GeistHaus-PageFetcher",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "geisthaus-pagefetcher",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "gemini-deep-research",
+   "name": "Gemini-Deep-Research",
+   "operator": "Google",
+   "kind": "ai_agent",
+   "match": "gemini-deep-research",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "generalretrieval-research",
+   "name": "GeneralRetrieval-Research",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "generalretrieval-research",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "generalretrievalbot",
+   "name": "GeneralRetrievalBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "generalretrievalbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "ghost-inspector",
+   "name": "Ghost Inspector",
+   "operator": "Ghost Inspector",
+   "kind": "other_bot",
+   "match": "ghost inspector",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "go-http-client",
+   "name": "Go-http-client",
+   "operator": "Go",
+   "kind": "other_bot",
+   "match": "go-http-client",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-actions",
+   "name": "Google-Actions",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-actions",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-ads-conversions",
+   "name": "Google-Ads-Conversions",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-ads-conversions",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-adwords",
+   "name": "Google-Adwords",
+   "operator": "Google",
+   "kind": "search_crawler",
+   "match": "google-adwords",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-adwords-express",
+   "name": "Google-AdWords-Express",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-adwords-express",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-agent",
+   "name": "Google-Agent",
+   "operator": "Google",
+   "kind": "ai_agent",
+   "match": "google-agent",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-appointments",
+   "name": "Google-Appointments",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-appointments",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-apps-script",
+   "name": "Google-Apps-Script",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-apps-script",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-businesslinkverification",
+   "name": "Google-BusinessLinkVerification",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-businesslinkverification",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-cloud-scheduler",
+   "name": "Google-Cloud-Scheduler",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-cloud-scheduler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-cloud-tasks",
+   "name": "Google-Cloud-Tasks",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-cloud-tasks",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-cloudvertexbot",
+   "name": "Google-CloudVertexBot",
+   "operator": "Google",
+   "kind": "ai_crawler",
+   "match": "google-cloudvertexbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-cws",
+   "name": "Google-CWS",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-cws",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "google-display-ads-bot",
+   "name": "Google-Display-Ads-Bot",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-display-ads-bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-firebase",
+   "name": "Google-Firebase",
+   "operator": "Google",
+   "kind": "ai_agent",
+   "match": "google-firebase",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "google-food",
+   "name": "Google-Food",
+   "operator": "Google",
+   "kind": "search_crawler",
+   "match": "google-food",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-gemini-cli",
+   "name": "Google-Gemini-CLI",
+   "operator": "Google",
+   "kind": "ai_agent",
+   "match": "google-gemini-cli",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "google-gemininotebook",
+   "name": "Google-GeminiNotebook",
+   "operator": "Google",
+   "kind": "ai_agent",
+   "match": "google-gemininotebook",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "google-inspectiontool",
+   "name": "Google-InspectionTool",
+   "operator": "Google",
+   "kind": "search_crawler",
+   "match": "google-inspectiontool",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-jetski-antigravity",
+   "name": "Google-Jetski-Antigravity",
+   "operator": "Google",
+   "kind": "ai_agent",
+   "match": "google-jetski-antigravity",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-notebooklm",
+   "name": "Google-NotebookLM",
+   "operator": "Google",
+   "kind": "ai_agent",
+   "match": "google-notebooklm",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-pagerenderer",
+   "name": "Google-PageRenderer",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-pagerenderer",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-pinpoint",
+   "name": "Google-Pinpoint",
+   "operator": "Google",
+   "kind": "ai_agent",
+   "match": "google-pinpoint",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "google-read-aloud",
+   "name": "Google-Read-Aloud",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-read-aloud",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-safety",
+   "name": "Google-Safety",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-safety",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-search-console",
+   "name": "Google Search Console",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google search console",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-site-verification",
+   "name": "Google-Site-Verification",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-site-verification/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-structured-data-testing",
+   "name": "Google-Structured-Data-Testing",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "google-structured-data-testing",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-structured-data-testing-tool",
+   "name": "google-structured-data-testing-tool",
+   "operator": "Google",
+   "kind": "search_crawler",
+   "match": "google-structured-data-testing-tool",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "google-web-preview",
+   "name": "Google Web Preview",
+   "operator": "Google",
+   "kind": "search_crawler",
+   "match": "google web preview",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "googleagent-mariner",
+   "name": "GoogleAgent-Mariner",
+   "operator": "Google",
+   "kind": "ai_agent",
+   "match": "googleagent-mariner",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "googleagent-urlcontext",
+   "name": "GoogleAgent-URLContext",
+   "operator": "Google",
+   "kind": "ai_agent",
+   "match": "googleagent-urlcontext",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "googlebot",
+   "name": "Googlebot",
+   "operator": "Google",
+   "kind": "search_crawler",
+   "match": "googlebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "googlebot-image",
+   "name": "Googlebot-Image",
+   "operator": "Google",
+   "kind": "search_crawler",
+   "match": "googlebot-image",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "googlebot-video",
+   "name": "Googlebot-Video",
+   "operator": "Google",
+   "kind": "search_crawler",
+   "match": "googlebot-video",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "googledocs",
+   "name": "GoogleDocs",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "googledocs",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "googleimageproxy",
+   "name": "GoogleImageProxy",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "googleimageproxy",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "googlemessages",
+   "name": "googlemessages",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "googlemessages/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "googleother",
+   "name": "GoogleOther",
+   "operator": "Google",
+   "kind": "ai_crawler",
+   "match": "googleother",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "googleother-image",
+   "name": "GoogleOther-Image",
+   "operator": "Google",
+   "kind": "ai_crawler",
+   "match": "googleother-image",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "googleother-video",
+   "name": "GoogleOther-Video",
+   "operator": "Google",
+   "kind": "ai_crawler",
+   "match": "googleother-video",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "googleproducer",
+   "name": "GoogleProducer",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "googleproducer",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "googlestackdrivermonitoring-uptimechecks",
+   "name": "GoogleStackdriverMonitoring-UptimeChecks",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "googlestackdrivermonitoring-uptimechecks",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "gptbot",
+   "name": "GPTBot",
+   "operator": "OpenAI",
+   "kind": "ai_crawler",
+   "match": "gptbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "grafanasyntheticmonitoring",
+   "name": "GrafanaSyntheticMonitoring",
+   "operator": "Grafana Labs",
+   "kind": "other_bot",
+   "match": "grafanasyntheticmonitoring",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "grok-agent",
+   "name": "grok-agent",
+   "operator": "xAI",
+   "kind": "ai_agent",
+   "match": "grok-agent/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "grok-bot",
+   "name": "Grok Bot",
+   "operator": "xAI",
+   "kind": "ai_agent",
+   "match": "grok bot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "grokbot",
+   "name": "GrokBot",
+   "operator": "xAI",
+   "kind": "ai_crawler",
+   "match": "grokbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "growthxbot",
+   "name": "GrowthXBot",
+   "operator": "GrowthX",
+   "kind": "ai_crawler",
+   "match": "growthxbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "gtmetrix",
+   "name": "GTmetrix",
+   "operator": "GTmetrix",
+   "kind": "other_bot",
+   "match": "gtmetrix",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "gtmstackresearch",
+   "name": "GTMStackResearch",
+   "operator": "GTMStack",
+   "kind": "search_crawler",
+   "match": "gtmstackresearch",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "guzzlehttp",
+   "name": "GuzzleHttp",
+   "operator": "Guzzle",
+   "kind": "other_bot",
+   "match": "guzzlehttp/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "haiku-searchbot",
+   "name": "Haiku-SearchBot",
+   "operator": null,
+   "kind": "ai_search",
+   "match": "haiku-searchbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "harkbot",
+   "name": "HarkBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "harkbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "headlesschrome",
+   "name": "HeadlessChrome",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "headlesschrome",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "heap-page-source-monitor",
+   "name": "heap.page source monitor",
+   "operator": "heap.page",
+   "kind": "other_bot",
+   "match": "heap.page source monitor",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "heexybot",
+   "name": "Heexybot",
+   "operator": "Heexy",
+   "kind": "search_crawler",
+   "match": "heexybot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "henkbot",
+   "name": "HenkBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "henkbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "heritrix",
+   "name": "heritrix",
+   "operator": "image-meta.com",
+   "kind": "search_crawler",
+   "match": "heritrix",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "hetrixtools",
+   "name": "HetrixTools",
+   "operator": "HetrixTools",
+   "kind": "other_bot",
+   "match": "hetrixtools",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "hiringradarbot",
+   "name": "HiringRadarBot",
+   "operator": "HiringRadar",
+   "kind": "search_crawler",
+   "match": "hiringradarbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "honestclaw-scanner",
+   "name": "HonestClaw-Scanner",
+   "operator": "HonestClaw",
+   "kind": "other_bot",
+   "match": "honestclaw-scanner",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "httpie",
+   "name": "HTTPie",
+   "operator": "HTTPie",
+   "kind": "other_bot",
+   "match": "httpie/",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "httpx",
+   "name": "httpx",
+   "operator": "Python",
+   "kind": "other_bot",
+   "match": "httpx",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "httrack",
+   "name": "HTTrack",
+   "operator": "HTTrack",
+   "kind": "other_bot",
+   "match": "httrack",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "hubspot",
+   "name": "HubSpot",
+   "operator": "HubSpot",
+   "kind": "other_bot",
+   "match": "hubspot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "hypeline",
+   "name": "Hypeline",
+   "operator": "Hypeline",
+   "kind": "search_crawler",
+   "match": "hypeline",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "ia-archiver",
+   "name": "ia_archiver",
+   "operator": "Internet Archive",
+   "kind": "search_crawler",
+   "match": "ia_archiver",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "iaskbot",
+   "name": "iAskBot",
+   "operator": "iAsk",
+   "kind": "ai_search",
+   "match": "iaskbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "iaskspider",
+   "name": "iaskspider",
+   "operator": "iAsk",
+   "kind": "ai_search",
+   "match": "iaskspider",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "ibou-search",
+   "name": "ibou-search",
+   "operator": "Ibou",
+   "kind": "search_crawler",
+   "match": "ibou-search",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "iboubot",
+   "name": "IbouBot",
+   "operator": "IbouBot",
+   "kind": "search_crawler",
+   "match": "iboubot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "icc-crawler",
+   "name": "ICC-Crawler",
+   "operator": "NICT",
+   "kind": "ai_crawler",
+   "match": "icc-crawler/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "iframely",
+   "name": "Iframely",
+   "operator": "Iframely",
+   "kind": "other_bot",
+   "match": "iframely",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "imagelocbot",
+   "name": "imagelocbot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "imagelocbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "imagesiftbot",
+   "name": "ImagesiftBot",
+   "operator": "Imagesift",
+   "kind": "ai_crawler",
+   "match": "imagesiftbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "imagespider",
+   "name": "imageSpider",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "imagespider",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "img2dataset",
+   "name": "img2dataset",
+   "operator": "img2dataset",
+   "kind": "ai_crawler",
+   "match": "img2dataset",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "img2downloader",
+   "name": "img2downloader",
+   "operator": "img2dataset",
+   "kind": "ai_crawler",
+   "match": "img2downloader",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "impactvibedesignresearch",
+   "name": "ImpactVibeDesignResearch",
+   "operator": "ImpactVibe",
+   "kind": "search_crawler",
+   "match": "impactvibedesignresearch",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "infrastack-surface-reader",
+   "name": "InfraStack surface reader",
+   "operator": "InfraStack",
+   "kind": "ai_crawler",
+   "match": "infrastack surface reader",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "inkeep-crawler",
+   "name": "Inkeep-Crawler",
+   "operator": "Inkeep",
+   "kind": "ai_crawler",
+   "match": "inkeep-crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "inlorabot",
+   "name": "InloraBot",
+   "operator": "Inlora",
+   "kind": "search_crawler",
+   "match": "inlorabot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "intelvanebot",
+   "name": "IntelvaneBot",
+   "operator": "Intelvane",
+   "kind": "ai_crawler",
+   "match": "intelvanebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "internetmeasurement",
+   "name": "InternetMeasurement",
+   "operator": "DNS-OARC",
+   "kind": "other_bot",
+   "match": "internetmeasurement",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "interruptindexbot",
+   "name": "InterruptIndexBot",
+   "operator": "InterruptIndex",
+   "kind": "other_bot",
+   "match": "interruptindexbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "isscyberriskcrawler",
+   "name": "ISSCyberRiskCrawler",
+   "operator": "ISS",
+   "kind": "ai_crawler",
+   "match": "isscyberriskcrawler",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "itms",
+   "name": "iTMS",
+   "operator": "Apple",
+   "kind": "other_bot",
+   "match": "itms",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "java",
+   "name": "Java",
+   "operator": "OpenJDK",
+   "kind": "other_bot",
+   "match": "java/",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "java-http-client",
+   "name": "Java-http-client",
+   "operator": "OpenJDK",
+   "kind": "other_bot",
+   "match": "java-http-client/",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "jobcrawler",
+   "name": "jobcrawler",
+   "operator": null,
+   "kind": "search_crawler",
+   "match": "jobcrawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "jobsearchbot",
+   "name": "JobSearchBot",
+   "operator": "JobSearchBot",
+   "kind": "search_crawler",
+   "match": "jobsearchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "jscrawler",
+   "name": "jscrawler",
+   "operator": "jscrawler",
+   "kind": "search_crawler",
+   "match": "jscrawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "kagi-fetcher",
+   "name": "kagi-fetcher",
+   "operator": "Kagi",
+   "kind": "ai_agent",
+   "match": "kagi-fetcher",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "kagibot",
+   "name": "Kagibot",
+   "operator": "Kagi",
+   "kind": "search_crawler",
+   "match": "kagibot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "kakaobot",
+   "name": "KakaoBot",
+   "operator": "Kakao",
+   "kind": "search_crawler",
+   "match": "kakaobot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "kalleworks-monitor",
+   "name": "KalleWorks-Monitor",
+   "operator": "KalleWorks",
+   "kind": "other_bot",
+   "match": "kalleworks-monitor",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "kangaroo-bot",
+   "name": "Kangaroo Bot",
+   "operator": "Kangaroo LLM",
+   "kind": "ai_crawler",
+   "match": "kangaroo bot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "kapa-ai",
+   "name": "kapa.ai",
+   "operator": "kapa.ai",
+   "kind": "ai_crawler",
+   "match": "kapa.ai",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "keenablebot",
+   "name": "KeenableBot",
+   "operator": "Keenable",
+   "kind": "ai_search",
+   "match": "keenablebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "kern-osint-crawler",
+   "name": "KERN-OSINT-Crawler",
+   "operator": "KERN",
+   "kind": "search_crawler",
+   "match": "kern-osint-crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "khojifybot",
+   "name": "KhojifyBot",
+   "operator": "Khojify",
+   "kind": "ai_crawler",
+   "match": "khojifybot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "kimi-agent",
+   "name": "Kimi-Agent",
+   "operator": "Moonshot AI",
+   "kind": "ai_agent",
+   "match": "kimi-agent",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "kimi-searchbot",
+   "name": "Kimi-SearchBot",
+   "operator": "Moonshot AI",
+   "kind": "ai_search",
+   "match": "kimi-searchbot/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "kimi-user",
+   "name": "Kimi-User",
+   "operator": "Moonshot AI",
+   "kind": "ai_agent",
+   "match": "kimi-user/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "kimibot",
+   "name": "KimiBot",
+   "operator": "Moonshot AI",
+   "kind": "ai_crawler",
+   "match": "kimibot/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "kinsta-bot",
+   "name": "kinsta-bot",
+   "operator": "Kinsta",
+   "kind": "other_bot",
+   "match": "kinsta-bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "kiroserver",
+   "name": "KiroServer",
+   "operator": "Amazon",
+   "kind": "ai_agent",
+   "match": "kiroserver/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "klaviyoaibot",
+   "name": "KlaviyoAIBot",
+   "operator": "Klaviyo",
+   "kind": "ai_crawler",
+   "match": "klaviyoaibot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "kunatocrawler",
+   "name": "KunatoCrawler",
+   "operator": "Kunato",
+   "kind": "ai_crawler",
+   "match": "kunatocrawler",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "l9scan",
+   "name": "l9scan",
+   "operator": "LeakIX",
+   "kind": "other_bot",
+   "match": "l9scan/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "laion-huggingface-processor",
+   "name": "laion-huggingface-processor",
+   "operator": "LAION",
+   "kind": "ai_crawler",
+   "match": "laion-huggingface-processor",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "laiondownloader",
+   "name": "LAIONDownloader",
+   "operator": "LAION",
+   "kind": "ai_crawler",
+   "match": "laiondownloader",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "latency-app-bot",
+   "name": "latency.app/bot",
+   "operator": "Latency",
+   "kind": "other_bot",
+   "match": "latency.app/bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "launchreadycodebot",
+   "name": "LaunchReadyCodeBot",
+   "operator": "LaunchReadyCode",
+   "kind": "other_bot",
+   "match": "launchreadycodebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "leapwavevip",
+   "name": "LeapwaveVIP",
+   "operator": "Leapwave",
+   "kind": "ai_crawler",
+   "match": "leapwavevip",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "libwww-perl",
+   "name": "libwww-perl",
+   "operator": "Perl",
+   "kind": "other_bot",
+   "match": "libwww-perl",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "lighthouse",
+   "name": "Lighthouse",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "lighthouse",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "lightpanda",
+   "name": "Lightpanda",
+   "operator": "Lightpanda",
+   "kind": "other_bot",
+   "match": "lightpanda",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "liner-user",
+   "name": "Liner-User",
+   "operator": "Liner",
+   "kind": "ai_agent",
+   "match": "liner-user/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "linerbot",
+   "name": "LinerBot",
+   "operator": "Liner",
+   "kind": "ai_search",
+   "match": "linerbot/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "linguee-bot",
+   "name": "Linguee Bot",
+   "operator": "DeepL",
+   "kind": "other_bot",
+   "match": "linguee bot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "link-check",
+   "name": "link-check",
+   "operator": "link-check",
+   "kind": "other_bot",
+   "match": "link-check/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "linkchecker-pro",
+   "name": "linkchecker.pro",
+   "operator": "Webmasterworld",
+   "kind": "other_bot",
+   "match": "linkchecker.pro",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "linkedinbot",
+   "name": "LinkedInBot",
+   "operator": "LinkedIn",
+   "kind": "other_bot",
+   "match": "linkedinbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "linkupbot",
+   "name": "LinkupBot",
+   "operator": "Linkup",
+   "kind": "ai_search",
+   "match": "linkupbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "llm-code-docs-scraper",
+   "name": "llm-code-docs-scraper",
+   "operator": "llm-code-docs-scraper",
+   "kind": "ai_crawler",
+   "match": "llm-code-docs-scraper",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "llms-txt-check",
+   "name": "llms-txt-check",
+   "operator": "llms-txt-check",
+   "kind": "ai_crawler",
+   "match": "llms-txt-check/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "llms-txt-sync",
+   "name": "llms-txt-sync",
+   "operator": "llms-txt-sync",
+   "kind": "ai_crawler",
+   "match": "llms-txt-sync",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "llmstxtbot",
+   "name": "LlmsTxtBot",
+   "operator": "llms-txt",
+   "kind": "ai_crawler",
+   "match": "llmstxtbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "losclouds-monitor",
+   "name": "LosClouds-Monitor",
+   "operator": "LosClouds",
+   "kind": "other_bot",
+   "match": "losclouds-monitor",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "lua-resty-http",
+   "name": "lua-resty-http",
+   "operator": "OpenResty",
+   "kind": "other_bot",
+   "match": "lua-resty-http/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "lurantabot",
+   "name": "LurantaBot",
+   "operator": "Luranta",
+   "kind": "search_crawler",
+   "match": "lurantabot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "lychee",
+   "name": "lychee",
+   "operator": "lychee",
+   "kind": "other_bot",
+   "match": "lychee/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "lyonlbot",
+   "name": "LyonlBot",
+   "operator": "LyonlBot",
+   "kind": "search_crawler",
+   "match": "lyonlbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "machbot",
+   "name": "MachBot",
+   "operator": "Mach GTM",
+   "kind": "search_crawler",
+   "match": "machbot/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "manus-user",
+   "name": "Manus-User",
+   "operator": "Manus",
+   "kind": "ai_agent",
+   "match": "manus-user",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "markdown-link-check",
+   "name": "markdown-link-check",
+   "operator": "markdown-link-check",
+   "kind": "other_bot",
+   "match": "markdown-link-check/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "marketgoo",
+   "name": "MarketGoo",
+   "operator": "MarketGoo",
+   "kind": "other_bot",
+   "match": "marketgoo",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "matnx-com-bot",
+   "name": "matnx.com/bot",
+   "operator": "matnx",
+   "kind": "search_crawler",
+   "match": "matnx.com/bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "mbcrawler",
+   "name": "MBCrawler",
+   "operator": "Monitor Backlinks",
+   "kind": "other_bot",
+   "match": "mbcrawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "mdbrowse",
+   "name": "mdbrowse",
+   "operator": null,
+   "kind": "ai_agent",
+   "match": "mdbrowse",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "mediapartners",
+   "name": "Mediapartners",
+   "operator": "Google",
+   "kind": "search_crawler",
+   "match": "mediapartners",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "mediapartners-google",
+   "name": "Mediapartners-Google",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "mediapartners-google",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "meltwaternews",
+   "name": "MeltwaterNews",
+   "operator": "Meltwater",
+   "kind": "other_bot",
+   "match": "meltwaternews",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "merchantsecurityscanner",
+   "name": "MerchantSecurityScanner",
+   "operator": "Stripe",
+   "kind": "other_bot",
+   "match": "merchantsecurityscanner",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "meta-externalads",
+   "name": "meta-externalads",
+   "operator": "Meta",
+   "kind": "other_bot",
+   "match": "meta-externalads",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "meta-externalagent",
+   "name": "meta-externalagent",
+   "operator": "Meta",
+   "kind": "ai_crawler",
+   "match": "meta-externalagent",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "meta-externalfetcher",
+   "name": "meta-externalfetcher",
+   "operator": "Meta",
+   "kind": "ai_agent",
+   "match": "meta-externalfetcher",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "meta-webindexer",
+   "name": "meta-webindexer",
+   "operator": "Meta",
+   "kind": "search_crawler",
+   "match": "meta-webindexer",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "microsoftpreview",
+   "name": "MicrosoftPreview",
+   "operator": "Microsoft",
+   "kind": "other_bot",
+   "match": "microsoftpreview",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "minimaxagent",
+   "name": "MiniMaxAgent",
+   "operator": "MiniMax",
+   "kind": "ai_agent",
+   "match": "minimaxagent",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "mistralai-index",
+   "name": "MistralAI-Index",
+   "operator": "Mistral",
+   "kind": "ai_search",
+   "match": "mistralai-index/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "mistralai-training",
+   "name": "MistralAI-Training",
+   "operator": "Mistral AI",
+   "kind": "ai_crawler",
+   "match": "mistralai-training/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "mistralai-user",
+   "name": "MistralAI-User",
+   "operator": "Mistral",
+   "kind": "ai_agent",
+   "match": "mistralai-user",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "mj12bot",
+   "name": "MJ12bot",
+   "operator": "Majestic",
+   "kind": "other_bot",
+   "match": "mj12bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "modelcontextprotocol",
+   "name": "ModelContextProtocol",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "modelcontextprotocol",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "mojeekbot",
+   "name": "MojeekBot",
+   "operator": "Mojeek",
+   "kind": "search_crawler",
+   "match": "mojeekbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "monsidobot",
+   "name": "Monsidobot",
+   "operator": "Monsido",
+   "kind": "other_bot",
+   "match": "monsidobot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "moonshotbot",
+   "name": "MoonshotBot",
+   "operator": "Moonshot AI",
+   "kind": "ai_crawler",
+   "match": "moonshotbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "mozilla-tabstack",
+   "name": "Mozilla-Tabstack",
+   "operator": "Mozilla",
+   "kind": "ai_agent",
+   "match": "mozilla-tabstack/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "mozlila",
+   "name": "Mozlila",
+   "operator": null,
+   "kind": "other_bot",
+   "match": "mozlila/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "mranandportfolio",
+   "name": "MrAnandPortfolio",
+   "operator": "mranand.com",
+   "kind": "other_bot",
+   "match": "mranandportfolio",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "mwmbl",
+   "name": "mwmbl",
+   "operator": "Mwmbl",
+   "kind": "search_crawler",
+   "match": "mwmbl",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "mycentralaiscraperbot",
+   "name": "MyCentralAIScraperBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "mycentralaiscraperbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "nagetbot",
+   "name": "NagetBot",
+   "operator": "Naget",
+   "kind": "ai_crawler",
+   "match": "nagetbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "ncku-csie-webmining",
+   "name": "NCKU-CSIE-WebMining",
+   "operator": "NCKU CSIE",
+   "kind": "search_crawler",
+   "match": "ncku-csie-webmining",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "netcraftsurveyagent",
+   "name": "NetcraftSurveyAgent",
+   "operator": "Netcraft",
+   "kind": "other_bot",
+   "match": "netcraftsurveyagent",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "netestate-imprint-crawler",
+   "name": "netEstate Imprint Crawler",
+   "operator": "netEstate",
+   "kind": "ai_crawler",
+   "match": "netestate imprint crawler",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "nichestuffbot",
+   "name": "NicheStuffBot",
+   "operator": "NicheStuff",
+   "kind": "search_crawler",
+   "match": "nichestuffbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "nimbusblocklistsync",
+   "name": "NimbusBlocklistSync",
+   "operator": "Nimbus",
+   "kind": "other_bot",
+   "match": "nimbusblocklistsync",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "nmap",
+   "name": "nmap",
+   "operator": "Nmap",
+   "kind": "other_bot",
+   "match": "nmap",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "node-fetch",
+   "name": "node-fetch",
+   "operator": "Node.js",
+   "kind": "other_bot",
+   "match": "node-fetch",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "nofluffgraderbot",
+   "name": "NoFluffGraderBot",
+   "operator": "NoFluff Marketing",
+   "kind": "other_bot",
+   "match": "nofluffgraderbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "novaact",
+   "name": "NovaAct",
+   "operator": "Amazon",
+   "kind": "ai_agent",
+   "match": "novaact",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "oai-adsbot",
+   "name": "OAI-AdsBot",
+   "operator": "OpenAI",
+   "kind": "other_bot",
+   "match": "oai-adsbot/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "oai-searchbot",
+   "name": "OAI-SearchBot",
+   "operator": "OpenAI",
+   "kind": "ai_search",
+   "match": "oai-searchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "ohdear",
+   "name": "OhDear",
+   "operator": "Oh Dear",
+   "kind": "other_bot",
+   "match": "ohdear",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "okarabot",
+   "name": "OkaraBot",
+   "operator": "OkaraBot",
+   "kind": "search_crawler",
+   "match": "okarabot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "okhttp",
+   "name": "okhttp",
+   "operator": "Square",
+   "kind": "other_bot",
+   "match": "okhttp",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "okx-dolphin-crawler",
+   "name": "OKX-dolphin-crawler",
+   "operator": "OKX",
+   "kind": "other_bot",
+   "match": "okx-dolphin-crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "oldschoolbot",
+   "name": "OldSchoolBot",
+   "operator": "OldSchoolBot",
+   "kind": "search_crawler",
+   "match": "oldschoolbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "omgili",
+   "name": "omgili",
+   "operator": "Webz.io",
+   "kind": "ai_crawler",
+   "match": "omgili",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "omgilibot",
+   "name": "omgilibot",
+   "operator": "Webz.io",
+   "kind": "ai_crawler",
+   "match": "omgilibot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "omnichannelwebsiteingestionbot",
+   "name": "OmnichannelWebsiteIngestionBot",
+   "operator": "Neurotime",
+   "kind": "ai_crawler",
+   "match": "omnichannelwebsiteingestionbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "oncrawl",
+   "name": "oncrawl",
+   "operator": "OnCrawl",
+   "kind": "other_bot",
+   "match": "oncrawl",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "onetrust",
+   "name": "OneTrust",
+   "operator": "OneTrust",
+   "kind": "other_bot",
+   "match": "onetrust",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "openai-file-downloader",
+   "name": "OpenAI File Downloader",
+   "operator": "OpenAI",
+   "kind": "ai_agent",
+   "match": "openai file downloader",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "opencode",
+   "name": "opencode",
+   "operator": "opencode",
+   "kind": "ai_agent",
+   "match": "opencode",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "opencode-user",
+   "name": "OpenCode-User",
+   "operator": "SST",
+   "kind": "ai_agent",
+   "match": "opencode-user/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "optimize-pilot-research-bot",
+   "name": "Optimize Pilot Research Bot",
+   "operator": "Optimize Pilot",
+   "kind": "other_bot",
+   "match": "optimize pilot research bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "orbiq-research-lab",
+   "name": "ORBIQ Research Lab",
+   "operator": "ORBIQ",
+   "kind": "other_bot",
+   "match": "orbiq research lab",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "ozdocscrawler",
+   "name": "OzDocsCrawler",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "ozdocscrawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "pageburst",
+   "name": "pageburst",
+   "operator": "Pageburst",
+   "kind": "search_crawler",
+   "match": "pageburst",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "pagepeeker",
+   "name": "PagePeeker",
+   "operator": "PagePeeker",
+   "kind": "other_bot",
+   "match": "pagepeeker",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "pagepilot-siteaudit",
+   "name": "PagePilot-SiteAudit",
+   "operator": "PagePilot",
+   "kind": "other_bot",
+   "match": "pagepilot-siteaudit",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "pangubot",
+   "name": "PanguBot",
+   "operator": "Huawei",
+   "kind": "ai_crawler",
+   "match": "pangubot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "panscient",
+   "name": "Panscient",
+   "operator": "Panscient",
+   "kind": "ai_crawler",
+   "match": "panscient",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "perplexity-user",
+   "name": "Perplexity-User",
+   "operator": "Perplexity",
+   "kind": "ai_agent",
+   "match": "perplexity-user",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "perplexitybot",
+   "name": "PerplexityBot",
+   "operator": "Perplexity",
+   "kind": "ai_search",
+   "match": "perplexitybot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "perplexityuser",
+   "name": "PerplexityUser",
+   "operator": "Perplexity",
+   "kind": "ai_agent",
+   "match": "perplexityuser/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "persimmondesignresearch",
+   "name": "PersimmonDesignResearch",
+   "operator": "Persimmon Software",
+   "kind": "search_crawler",
+   "match": "persimmondesignresearch",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "petalbot",
+   "name": "PetalBot",
+   "operator": "Huawei",
+   "kind": "ai_crawler",
+   "match": "petalbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "phantomjs",
+   "name": "PhantomJS",
+   "operator": "PhantomJS",
+   "kind": "other_bot",
+   "match": "phantomjs",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "phindbot",
+   "name": "PhindBot",
+   "operator": "Phind",
+   "kind": "ai_search",
+   "match": "phindbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "pingdom",
+   "name": "Pingdom",
+   "operator": "SolarWinds",
+   "kind": "other_bot",
+   "match": "pingdom",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "pkgseer-documentation-crawler",
+   "name": "PkgSeer Documentation Crawler",
+   "operator": "PkgSeer",
+   "kind": "search_crawler",
+   "match": "pkgseer documentation crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "playstore-google",
+   "name": "PlayStore-Google",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "playstore-google",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "playwright",
+   "name": "Playwright",
+   "operator": "Microsoft",
+   "kind": "other_bot",
+   "match": "playwright",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "poggio-citations",
+   "name": "Poggio-Citations",
+   "operator": "Poggio",
+   "kind": "ai_crawler",
+   "match": "poggio-citations",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "poliasbot",
+   "name": "PoliasBot",
+   "operator": "Polias",
+   "kind": "search_crawler",
+   "match": "poliasbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "polon",
+   "name": "Polon",
+   "operator": "Polon",
+   "kind": "search_crawler",
+   "match": "polon/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "polycoresupabasedetector",
+   "name": "PolycoreSupabaseDetector",
+   "operator": "Polycore",
+   "kind": "search_crawler",
+   "match": "polycoresupabasedetector",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "polygazer",
+   "name": "polygazer",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "polygazer",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "poseidon-research-crawler",
+   "name": "Poseidon Research Crawler",
+   "operator": "Poseidon Research",
+   "kind": "ai_crawler",
+   "match": "poseidon research crawler",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "posthog-businessknowledge",
+   "name": "PostHog-BusinessKnowledge",
+   "operator": "PostHog",
+   "kind": "ai_crawler",
+   "match": "posthog-businessknowledge",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "posthogcrawler",
+   "name": "PostHogCrawler",
+   "operator": "PostHog",
+   "kind": "ai_crawler",
+   "match": "posthogcrawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "posthogimagefetcherbot",
+   "name": "PostHogImageFetcherBot",
+   "operator": "PostHog",
+   "kind": "other_bot",
+   "match": "posthogimagefetcherbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "postmanruntime",
+   "name": "PostmanRuntime",
+   "operator": "Postman",
+   "kind": "other_bot",
+   "match": "postmanruntime/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "powershell",
+   "name": "PowerShell",
+   "operator": "Microsoft",
+   "kind": "other_bot",
+   "match": "powershell/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "preflightbot",
+   "name": "PreflightBot",
+   "operator": "Preflight",
+   "kind": "other_bot",
+   "match": "preflightbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "pricingarchivebot",
+   "name": "PricingArchiveBot",
+   "operator": "pricing-archive",
+   "kind": "other_bot",
+   "match": "pricingarchivebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "pricingbrief-bot",
+   "name": "pricingbrief-bot",
+   "operator": "PricingBrief",
+   "kind": "other_bot",
+   "match": "pricingbrief-bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "pricingwatchbot",
+   "name": "PricingWatchBot",
+   "operator": "PricingWatchBot",
+   "kind": "other_bot",
+   "match": "pricingwatchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "projectdiscovery-nuclei",
+   "name": "projectdiscovery/nuclei",
+   "operator": "ProjectDiscovery",
+   "kind": "other_bot",
+   "match": "projectdiscovery/nuclei",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "promptingbot",
+   "name": "PromptingBot",
+   "operator": "PromptingBot",
+   "kind": "ai_crawler",
+   "match": "promptingbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "prospector",
+   "name": "prospector",
+   "operator": "Rebase",
+   "kind": "search_crawler",
+   "match": "prospector/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "ptst",
+   "name": "PTST",
+   "operator": "Catchpoint",
+   "kind": "other_bot",
+   "match": "ptst",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "pulsewatch-prober",
+   "name": "PulseWatch-Prober",
+   "operator": "PulseWatch",
+   "kind": "other_bot",
+   "match": "pulsewatch-prober",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "puppeteer",
+   "name": "Puppeteer",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "puppeteer",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "python-httpx",
+   "name": "python-httpx",
+   "operator": "Encode",
+   "kind": "other_bot",
+   "match": "python-httpx/",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "python-requests",
+   "name": "python-requests",
+   "operator": "Python",
+   "kind": "other_bot",
+   "match": "python-requests",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "python-urllib",
+   "name": "Python-urllib",
+   "operator": "Python",
+   "kind": "other_bot",
+   "match": "python-urllib/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "python-urllib3",
+   "name": "python-urllib3",
+   "operator": "urllib3",
+   "kind": "other_bot",
+   "match": "python-urllib3/",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "qlyzebot",
+   "name": "QlyzeBot",
+   "operator": "Qlyze",
+   "kind": "other_bot",
+   "match": "qlyzebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "qodercli",
+   "name": "qodercli",
+   "operator": "Alibaba",
+   "kind": "ai_agent",
+   "match": "qodercli",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "qualifiedbot",
+   "name": "QualifiedBot",
+   "operator": "Qualified",
+   "kind": "ai_crawler",
+   "match": "qualifiedbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "querit-searchbot",
+   "name": "Querit-SearchBot",
+   "operator": "Querit",
+   "kind": "search_crawler",
+   "match": "querit-searchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "queritbot",
+   "name": "QueritBot",
+   "operator": null,
+   "kind": "ai_search",
+   "match": "queritbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "quickstatusping",
+   "name": "QuickStatusPing",
+   "operator": "QuickStatus.dev",
+   "kind": "other_bot",
+   "match": "quickstatusping",
+   "source": "manual"
+  },
+  {
+   "id": "quillbot",
+   "name": "QuillBot",
+   "operator": "QuillBot",
+   "kind": "ai_crawler",
+   "match": "quillbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "qwantbot",
+   "name": "Qwantbot",
+   "operator": "Qwant",
+   "kind": "search_crawler",
+   "match": "qwantbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "qwenbot",
+   "name": "QwenBot",
+   "operator": "Alibaba",
+   "kind": "ai_crawler",
+   "match": "qwenbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "qwencode",
+   "name": "QwenCode",
+   "operator": "Alibaba",
+   "kind": "ai_agent",
+   "match": "qwencode/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "rag-customer-support-ingest",
+   "name": "rag-customer-support-ingest",
+   "operator": "rag-customer-support-ingest",
+   "kind": "ai_crawler",
+   "match": "rag-customer-support-ingest",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "rankydockybot",
+   "name": "RankyDockyBot",
+   "operator": "RankyDocky",
+   "kind": "other_bot",
+   "match": "rankydockybot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "reachbot",
+   "name": "ReachBot",
+   "operator": "ReachBot",
+   "kind": "search_crawler",
+   "match": "reachbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "realpressbot",
+   "name": "RealPressBot",
+   "operator": "real.press",
+   "kind": "search_crawler",
+   "match": "realpressbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "redcactibot",
+   "name": "redCactiBot",
+   "operator": "redCacti",
+   "kind": "search_crawler",
+   "match": "redcactibot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "ref-tools-crawler",
+   "name": "ref-tools-crawler",
+   "operator": "Ref",
+   "kind": "ai_crawler",
+   "match": "ref-tools-crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "reflectionbot",
+   "name": "Reflectionbot",
+   "operator": "Reflection AI",
+   "kind": "ai_crawler",
+   "match": "reflectionbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "regiebrainbot",
+   "name": "RegieBrainBot",
+   "operator": "Regie.ai",
+   "kind": "ai_crawler",
+   "match": "regiebrainbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "reqwest",
+   "name": "reqwest",
+   "operator": "reqwest",
+   "kind": "other_bot",
+   "match": "reqwest/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "researchbot",
+   "name": "ResearchBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "researchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "revnoxbot",
+   "name": "RevnoxBot",
+   "operator": "Revnox",
+   "kind": "search_crawler",
+   "match": "revnoxbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "rewebbot",
+   "name": "rewebbot",
+   "operator": "reweb",
+   "kind": "search_crawler",
+   "match": "rewebbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "rightaichoicebot",
+   "name": "RightAIChoiceBot",
+   "operator": "Right AI Choice",
+   "kind": "ai_crawler",
+   "match": "rightaichoicebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "rimetrystatusbot",
+   "name": "RimetryStatusBot",
+   "operator": "Rimetry",
+   "kind": "other_bot",
+   "match": "rimetrystatusbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "riverbot",
+   "name": "RiverBot",
+   "operator": null,
+   "kind": "search_crawler",
+   "match": "riverbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "ruxitsynthetic",
+   "name": "RuxitSynthetic",
+   "operator": "Dynatrace",
+   "kind": "other_bot",
+   "match": "ruxitsynthetic",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "sbintuitionsbot",
+   "name": "SBIntuitionsBot",
+   "operator": "SB Intuitions",
+   "kind": "ai_crawler",
+   "match": "sbintuitionsbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "scopy-docs-crawler",
+   "name": "scopy-docs-crawler",
+   "operator": "scopy",
+   "kind": "ai_crawler",
+   "match": "scopy-docs-crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "scrape-site",
+   "name": "scrape-site",
+   "operator": "scrape-site",
+   "kind": "search_crawler",
+   "match": "scrape-site/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "scrapibara",
+   "name": "scrapibara",
+   "operator": null,
+   "kind": "other_bot",
+   "match": "scrapibara",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "scrapy",
+   "name": "Scrapy",
+   "operator": "Scrapy",
+   "kind": "other_bot",
+   "match": "scrapy",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "screaming-frog-seo-spider",
+   "name": "Screaming Frog SEO Spider",
+   "operator": "Screaming Frog",
+   "kind": "other_bot",
+   "match": "screaming frog seo spider",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "scrybot",
+   "name": "ScryBot",
+   "operator": "ScryBot",
+   "kind": "search_crawler",
+   "match": "scrybot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "scryer",
+   "name": "Scryer",
+   "operator": "Scryer",
+   "kind": "other_bot",
+   "match": "scryer/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "searchatlas-bot",
+   "name": "SearchAtlas Bot",
+   "operator": "SearchAtlas",
+   "kind": "other_bot",
+   "match": "searchatlas bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "searchmisterbot",
+   "name": "SearchMisterBot",
+   "operator": null,
+   "kind": "search_crawler",
+   "match": "searchmisterbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "searclibot",
+   "name": "SearcliBot",
+   "operator": null,
+   "kind": "search_crawler",
+   "match": "searclibot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "sebot-wa",
+   "name": "SEBot-WA",
+   "operator": "SE Ranking",
+   "kind": "other_bot",
+   "match": "sebot-wa",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "securityheaders",
+   "name": "SecurityHeaders",
+   "operator": "Probely",
+   "kind": "other_bot",
+   "match": "securityheaders",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "seekport",
+   "name": "Seekport",
+   "operator": "Seekport",
+   "kind": "search_crawler",
+   "match": "seekport",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "selenium",
+   "name": "Selenium",
+   "operator": "Selenium",
+   "kind": "other_bot",
+   "match": "selenium",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "semrushbot",
+   "name": "SemrushBot",
+   "operator": "Semrush",
+   "kind": "other_bot",
+   "match": "semrushbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "semrushbot-ocob",
+   "name": "SemrushBot-OCOB",
+   "operator": "Semrush",
+   "kind": "other_bot",
+   "match": "semrushbot-ocob",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "semrushbot-swa",
+   "name": "SemrushBot-SWA",
+   "operator": "Semrush",
+   "kind": "other_bot",
+   "match": "semrushbot-swa",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "sentryuptimebot",
+   "name": "SentryUptimeBot",
+   "operator": "Sentry",
+   "kind": "other_bot",
+   "match": "sentryuptimebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "seo4ajax-com",
+   "name": "seo4ajax.com",
+   "operator": "Prerender.io",
+   "kind": "other_bot",
+   "match": "seo4ajax.com",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "seomasterbot",
+   "name": "SEOMasterBot",
+   "operator": "SEOMaster",
+   "kind": "other_bot",
+   "match": "seomasterbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "serankingbacklinksbot",
+   "name": "SERankingBacklinksBot",
+   "operator": "SE Ranking",
+   "kind": "other_bot",
+   "match": "serankingbacklinksbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "serpstatbot",
+   "name": "serpstatbot",
+   "operator": "Serpstat",
+   "kind": "other_bot",
+   "match": "serpstatbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "seznambot",
+   "name": "SeznamBot",
+   "operator": "Seznam",
+   "kind": "search_crawler",
+   "match": "seznambot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "shap-user",
+   "name": "Shap-User",
+   "operator": "Shap",
+   "kind": "ai_agent",
+   "match": "shap-user",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "shapbot",
+   "name": "ShapBot",
+   "operator": "Shap",
+   "kind": "ai_search",
+   "match": "shapbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "sidetrade-indexer-bot",
+   "name": "Sidetrade indexer bot",
+   "operator": "Sidetrade",
+   "kind": "ai_crawler",
+   "match": "sidetrade indexer bot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "site24x7",
+   "name": "Site24x7",
+   "operator": "Zoho",
+   "kind": "other_bot",
+   "match": "site24x7",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "siteauditbot",
+   "name": "SiteAuditBot",
+   "operator": "Semrush",
+   "kind": "other_bot",
+   "match": "siteauditbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "siteavailobservatory",
+   "name": "SiteavailObservatory",
+   "operator": "Siteavail",
+   "kind": "other_bot",
+   "match": "siteavailobservatory",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "siteimprove",
+   "name": "Siteimprove",
+   "operator": "Siteimprove",
+   "kind": "search_crawler",
+   "match": "siteimprove",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "skypeuripreview",
+   "name": "SkypeUriPreview",
+   "operator": "Microsoft",
+   "kind": "other_bot",
+   "match": "skypeuripreview",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "slack-imgproxy",
+   "name": "Slack-ImgProxy",
+   "operator": "Salesforce",
+   "kind": "other_bot",
+   "match": "slack-imgproxy",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "slackbot",
+   "name": "Slackbot",
+   "operator": "Salesforce",
+   "kind": "other_bot",
+   "match": "slackbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "slackbot-linkexpanding",
+   "name": "Slackbot-LinkExpanding",
+   "operator": "Slack",
+   "kind": "other_bot",
+   "match": "slackbot-linkexpanding",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "slimerjs",
+   "name": "SlimerJS",
+   "operator": "SlimerJS",
+   "kind": "other_bot",
+   "match": "slimerjs",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "slopsearch-linux-crawler",
+   "name": "slopsearch-linux-crawler",
+   "operator": "slopsearch",
+   "kind": "search_crawler",
+   "match": "slopsearch-linux-crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "slurp",
+   "name": "Slurp",
+   "operator": "Yahoo",
+   "kind": "search_crawler",
+   "match": "slurp",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "snap-url-preview-service",
+   "name": "Snap URL Preview Service",
+   "operator": "Snap",
+   "kind": "other_bot",
+   "match": "snap url preview service",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "snapchatads",
+   "name": "SnapchatAds",
+   "operator": "Snap",
+   "kind": "other_bot",
+   "match": "snapchatads",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "sofya-user",
+   "name": "Sofya-User",
+   "operator": null,
+   "kind": "ai_agent",
+   "match": "sofya-user",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "sofyabot",
+   "name": "SofyaBot",
+   "operator": "Sofya",
+   "kind": "search_crawler",
+   "match": "sofyabot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "sogou-web-spider",
+   "name": "Sogou web spider",
+   "operator": "Sogou",
+   "kind": "search_crawler",
+   "match": "sogou web spider",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "sokjan-crawler",
+   "name": "Sokjan Crawler",
+   "operator": "Sokjan",
+   "kind": "search_crawler",
+   "match": "sokjan crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "solvedearthpricebot",
+   "name": "SolvedEarthPriceBot",
+   "operator": "SolvedEarth",
+   "kind": "other_bot",
+   "match": "solvedearthpricebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "splunk-synthetics",
+   "name": "Splunk Synthetics",
+   "operator": "Splunk",
+   "kind": "other_bot",
+   "match": "splunk synthetics",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "stackclaritywatcher",
+   "name": "StackClarityWatcher",
+   "operator": "StackClarity",
+   "kind": "other_bot",
+   "match": "stackclaritywatcher",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "stackpick",
+   "name": "StackPick",
+   "operator": "StackPick",
+   "kind": "other_bot",
+   "match": "stackpick",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "statuscake",
+   "name": "StatusCake",
+   "operator": "StatusCake",
+   "kind": "other_bot",
+   "match": "statuscake",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "sterkinmatchesleadgen",
+   "name": "SterkinmatchesLeadgen",
+   "operator": "Sterkinmatches",
+   "kind": "search_crawler",
+   "match": "sterkinmatchesleadgen",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "storebot-google",
+   "name": "Storebot-Google",
+   "operator": "Google",
+   "kind": "other_bot",
+   "match": "storebot-google",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "straddlelibrarybot",
+   "name": "StraddleLibraryBot",
+   "operator": "Straddle",
+   "kind": "search_crawler",
+   "match": "straddlelibrarybot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "stripebot",
+   "name": "Stripebot",
+   "operator": "Stripe",
+   "kind": "other_bot",
+   "match": "stripebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "subbegonebot",
+   "name": "SubBegoneBot",
+   "operator": "SubBegone",
+   "kind": "search_crawler",
+   "match": "subbegonebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "swissaitalentbot",
+   "name": "swissAItalentBot",
+   "operator": "swissaitalent.ch",
+   "kind": "search_crawler",
+   "match": "swissaitalentbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "synapse-bot",
+   "name": "Synapse (bot",
+   "operator": "Matrix.org",
+   "kind": "other_bot",
+   "match": "synapse (bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "t2bot",
+   "name": "T2Bot",
+   "operator": "T2",
+   "kind": "search_crawler",
+   "match": "t2bot/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "taboolabot",
+   "name": "Taboolabot",
+   "operator": "Taboola",
+   "kind": "other_bot",
+   "match": "taboolabot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "taginspector",
+   "name": "TagInspector",
+   "operator": "Tag Inspector",
+   "kind": "search_crawler",
+   "match": "taginspector",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "talarionsearchbot",
+   "name": "TalarionSearchBot",
+   "operator": "Talarion",
+   "kind": "search_crawler",
+   "match": "talarionsearchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "tavilybot",
+   "name": "TavilyBot",
+   "operator": "Tavily",
+   "kind": "ai_search",
+   "match": "tavilybot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "telegrambot",
+   "name": "TelegramBot",
+   "operator": "Telegram",
+   "kind": "other_bot",
+   "match": "telegrambot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "terra-cotta",
+   "name": "Terra Cotta",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "terra cotta",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "terracotta",
+   "name": "TerraCotta",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "terracotta",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "thinkbot",
+   "name": "Thinkbot",
+   "operator": null,
+   "kind": "ai_search",
+   "match": "thinkbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "tiktokspider",
+   "name": "TikTokSpider",
+   "operator": "ByteDance",
+   "kind": "ai_crawler",
+   "match": "tiktokspider",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "timpibot",
+   "name": "Timpibot",
+   "operator": "Timpi",
+   "kind": "ai_crawler",
+   "match": "timpibot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "tongyibot",
+   "name": "TongyiBot",
+   "operator": "Alibaba",
+   "kind": "ai_crawler",
+   "match": "tongyibot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "toolchestbot",
+   "name": "ToolchestBot",
+   "operator": "Toolchest AI",
+   "kind": "ai_crawler",
+   "match": "toolchestbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "trainingdatafoundationbot",
+   "name": "TrainingDataFoundationBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "trainingdatafoundationbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "turnitin",
+   "name": "Turnitin",
+   "operator": "Turnitin",
+   "kind": "search_crawler",
+   "match": "turnitin",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "tutusoobot",
+   "name": "TutusooBot",
+   "operator": "Tutusoo",
+   "kind": "search_crawler",
+   "match": "tutusoobot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "twilioknowledge",
+   "name": "TwilioKnowledge",
+   "operator": "Twilio",
+   "kind": "ai_crawler",
+   "match": "twilioknowledge",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "twinagent",
+   "name": "TwinAgent",
+   "operator": null,
+   "kind": "ai_agent",
+   "match": "twinagent",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "twitterbot",
+   "name": "Twitterbot",
+   "operator": "X",
+   "kind": "other_bot",
+   "match": "twitterbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "unboundcompute-publicsnapshot",
+   "name": "UnboundCompute-PublicSnapshot",
+   "operator": "UnboundCompute",
+   "kind": "search_crawler",
+   "match": "unboundcompute-publicsnapshot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "undici",
+   "name": "undici",
+   "operator": "Node.js",
+   "kind": "other_bot",
+   "match": "undici",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "unfurlist",
+   "name": "Unfurlist",
+   "operator": "Doist",
+   "kind": "other_bot",
+   "match": "unfurlist",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "unstale-collector",
+   "name": "unstale-collector",
+   "operator": "unstale",
+   "kind": "ai_crawler",
+   "match": "unstale-collector",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "unstenciledbot",
+   "name": "UnstenciledBot",
+   "operator": "Unstenciled",
+   "kind": "search_crawler",
+   "match": "unstenciledbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "unusualagentaudit",
+   "name": "UnusualAgentAudit",
+   "operator": "unusual.ai",
+   "kind": "other_bot",
+   "match": "unusualagentaudit",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "uptimelensbot",
+   "name": "UptimeLensBot",
+   "operator": "UptimeLens",
+   "kind": "other_bot",
+   "match": "uptimelensbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "uptimerobot",
+   "name": "UptimeRobot",
+   "operator": "UptimeRobot",
+   "kind": "other_bot",
+   "match": "uptimerobot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "uptimewizardbot",
+   "name": "UptimeWizardBot",
+   "operator": "UptimeWizard",
+   "kind": "other_bot",
+   "match": "uptimewizardbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "url-crawler",
+   "name": "url-crawler",
+   "operator": null,
+   "kind": "search_crawler",
+   "match": "url-crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "usehardal-analytics-crawler",
+   "name": "usehardal-analytics-crawler",
+   "operator": "Hardal",
+   "kind": "search_crawler",
+   "match": "usehardal-analytics-crawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "uxxraybot",
+   "name": "UXXRAYBot",
+   "operator": "UXXRAY",
+   "kind": "other_bot",
+   "match": "uxxraybot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "vantagebot",
+   "name": "VantageBot",
+   "operator": "webapp-monitor",
+   "kind": "other_bot",
+   "match": "vantagebot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "vault-research-capture",
+   "name": "vault-research-capture",
+   "operator": null,
+   "kind": "ai_agent",
+   "match": "vault-research-capture",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "velenpublicwebcrawler",
+   "name": "VelenPublicWebCrawler",
+   "operator": "Velen",
+   "kind": "ai_crawler",
+   "match": "velenpublicwebcrawler",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "vendiditbot",
+   "name": "VendiditBot",
+   "operator": "Vendidit",
+   "kind": "search_crawler",
+   "match": "vendiditbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "vercel-edge-functions",
+   "name": "Vercel Edge Functions",
+   "operator": "Vercel",
+   "kind": "other_bot",
+   "match": "vercel edge functions",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "vercel-screenshot",
+   "name": "vercel-screenshot",
+   "operator": "Vercel",
+   "kind": "other_bot",
+   "match": "vercel-screenshot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "versionwatchbot",
+   "name": "VersionWatchBot",
+   "operator": "VersionWatch",
+   "kind": "other_bot",
+   "match": "versionwatchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "vioscaleaibot",
+   "name": "VioscaleAIBot",
+   "operator": "Vioscale",
+   "kind": "ai_crawler",
+   "match": "vioscaleaibot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "walsingham",
+   "name": "Walsingham",
+   "operator": "Walsingham",
+   "kind": "search_crawler",
+   "match": "walsingham/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "wardbot",
+   "name": "WARDBot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "wardbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "wellknownbot",
+   "name": "WellKnownBot",
+   "operator": "Wellknown-crawler",
+   "kind": "search_crawler",
+   "match": "wellknownbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "wget",
+   "name": "Wget",
+   "operator": "GNU",
+   "kind": "other_bot",
+   "match": "wget",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "whatsapp",
+   "name": "WhatsApp",
+   "operator": "Meta",
+   "kind": "other_bot",
+   "match": "whatsapp",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "whichapi-bot",
+   "name": "whichapi-bot",
+   "operator": "WhichAPI",
+   "kind": "ai_crawler",
+   "match": "whichapi-bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "wkhtmltopdf",
+   "name": "wkhtmltopdf",
+   "operator": "wkhtmltopdf",
+   "kind": "other_bot",
+   "match": "wkhtmltopdf",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "woorankreview",
+   "name": "woorankreview",
+   "operator": "WooRank",
+   "kind": "search_crawler",
+   "match": "woorankreview",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "worklynsearchbot",
+   "name": "WorklynSearchBot",
+   "operator": "Worklyn",
+   "kind": "search_crawler",
+   "match": "worklynsearchbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "wpbot",
+   "name": "wpbot",
+   "operator": null,
+   "kind": "ai_crawler",
+   "match": "wpbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "wpmu-dev",
+   "name": "WPMU DEV",
+   "operator": "WPMU DEV",
+   "kind": "search_crawler",
+   "match": "wpmu dev",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "wrtnbot",
+   "name": "WRTNBot",
+   "operator": "Wrtn",
+   "kind": "ai_crawler",
+   "match": "wrtnbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "wrzutka-bot",
+   "name": "Wrzutka-Bot",
+   "operator": "Wrzutka",
+   "kind": "search_crawler",
+   "match": "wrzutka-bot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "xai-grok",
+   "name": "xAI-Grok",
+   "operator": "xAI",
+   "kind": "ai_crawler",
+   "match": "xai-grok",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "xaiimageapifetch",
+   "name": "XaiImageApiFetch",
+   "operator": "xAI",
+   "kind": "ai_agent",
+   "match": "xaiimageapifetch",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "yandexaccessibilitybot",
+   "name": "YandexAccessibilityBot",
+   "operator": "Yandex",
+   "kind": "search_crawler",
+   "match": "yandexaccessibilitybot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "yandexadditional",
+   "name": "YandexAdditional",
+   "operator": "Yandex",
+   "kind": "ai_crawler",
+   "match": "yandexadditional",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "yandexadditionalbot",
+   "name": "YandexAdditionalBot",
+   "operator": "Yandex",
+   "kind": "ai_crawler",
+   "match": "yandexadditionalbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "yandexbot",
+   "name": "YandexBot",
+   "operator": "Yandex",
+   "kind": "search_crawler",
+   "match": "yandexbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "yandexrenderresourcesbot",
+   "name": "YandexRenderResourcesBot",
+   "operator": "Yandex",
+   "kind": "search_crawler",
+   "match": "yandexrenderresourcesbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "yandexuserproxy",
+   "name": "YandexUserproxy",
+   "operator": "Yandex",
+   "kind": "other_bot",
+   "match": "yandexuserproxy",
+   "source": "nalinbhardwaj/botscent"
+  },
+  {
+   "id": "yeti",
+   "name": "Yeti",
+   "operator": "Naver",
+   "kind": "search_crawler",
+   "match": "yeti/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "yibot",
+   "name": "YiBot",
+   "operator": "01.AI",
+   "kind": "ai_crawler",
+   "match": "yibot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "yisouspider",
+   "name": "YisouSpider",
+   "operator": "Yisou",
+   "kind": "search_crawler",
+   "match": "yisouspider",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "yiyanbot",
+   "name": "YiyanBot",
+   "operator": "Baidu",
+   "kind": "ai_crawler",
+   "match": "yiyanbot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "yoinka-events",
+   "name": "Yoinka-Events",
+   "operator": "Yoinka",
+   "kind": "search_crawler",
+   "match": "yoinka-events",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "youbot",
+   "name": "YouBot",
+   "operator": "You.com",
+   "kind": "ai_search",
+   "match": "youbot",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "zanistabot",
+   "name": "ZanistaBot",
+   "operator": "Zanista",
+   "kind": "ai_crawler",
+   "match": "zanistabot",
+   "source": "ai-robots-txt/ai.robots.txt"
+  },
+  {
+   "id": "zcode-webfetch",
+   "name": "ZCode-WebFetch",
+   "operator": "ZCode",
+   "kind": "ai_agent",
+   "match": "zcode-webfetch/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "zedsearch-bot",
+   "name": "zedsearch-bot",
+   "operator": null,
+   "kind": "ai_search",
+   "match": "zedsearch-bot/",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "zee-company-intelligence",
+   "name": "Zee Company Intelligence",
+   "operator": "Lazyweb",
+   "kind": "search_crawler",
+   "match": "zee company intelligence",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "zenaai-docresearch",
+   "name": "ZenaAI-DocResearch",
+   "operator": "Zena AI",
+   "kind": "ai_agent",
+   "match": "zenaai-docresearch",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "zetlyn",
+   "name": "Zetlyn",
+   "operator": "Zetlyn",
+   "kind": "search_crawler",
+   "match": "zetlyn",
+   "source": "PostHog/posthog"
+  },
+  {
+   "id": "zgrab",
+   "name": "zgrab",
+   "operator": "ZMap",
+   "kind": "other_bot",
+   "match": "zgrab",
+   "source": "PostHog/posthog"
+  }
+ ],
+ "generic": [
+  " daum[ /]",
+  " deusu/",
+  "(?:^|[^g])news(?!sapphire)",
+  "(?<! channel/)(?<!google/)google(?!(?:wv|app|/google| pixel| tv))",
+  "(?<! cu)bots?(?:\\b|_)",
+  "(?<!cam)scan",
+  "(?<!lib)http",
+  "-user/",
+  "24x7",
+  ";\\s\\w+;$",
+  "@[a-z][\\w-]+\\.",
+  "\\(\\)",
+  "\\.com\\b",
+  "\\b\\w+/1\\.0;",
+  "\\bbw/",
+  "\\bdlc\\b",
+  "\\bort/",
+  "\\bperl\\b",
+  "\\btime/",
+  "\\|",
+  "^[<\\(;]",
+  "^[\\w \\.\\-\\(?:\\):%]+(?:/v?\\d+(?:\\.\\d+)?(?:\\.\\d{1,10})*?)?(?:,|$)",
+  "^[\\w\\-]+/[\\w]+$",
+  "^[^ ]{50,}$",
+  "^\\d+\\b",
+  "^\\w*search\\b",
+  "^\\w+/[\\w\\(\\)]*$",
+  "^\\w+/\\d\\.\\d\\s\\([\\w@]+\\)$",
+  "^active",
+  "^ad muncher",
+  "^amaya",
+  "^apache/",
+  "^avsdevicesdk/",
+  "^azure",
+  "^biglotron",
+  "^blackbox exporter",
+  "^bot",
+  "^clamav[ /]",
+  "^claude-code/",
+  "^client/",
+  "^cobweb/",
+  "^codex",
+  "^custom",
+  "^ddg[_-]android",
+  "^discourse",
+  "^dispatch/\\d",
+  "^downcast/",
+  "^duckduckgo",
+  "^email",
+  "^exodusmovement",
+  "^facebook",
+  "^getright/",
+  "^gozilla/",
+  "^hobbit",
+  "^hotzonu",
+  "^hwcdn/",
+  "^igetter/",
+  "^jeode/",
+  "^jetty/",
+  "^jigsaw",
+  "^microsoft bits",
+  "^movabletype",
+  "^mozilla/\\d\\.\\d\\s[\\w\\.-]+$",
+  "^mozilla/\\d\\.\\d\\s\\((?:compatible;)?(?:\\s?[\\w\\d\\-.]+[\\s/]\\d+\\.\\d+)?\\)$",
+  "^navermailapp",
+  "^netsurf",
+  "^offline",
+  "^openai",
+  "^owler",
+  "^php",
+  "^postman",
+  "^ps_daily/",
+  "^python",
+  "^rank",
+  "^read",
+  "^reed",
+  "^remove\\.bg/",
+  "^rest",
+  "^rss",
+  "^snapchat",
+  "^sora ",
+  "^space bison",
+  "^stape/",
+  "^svn",
+  "^swcd ",
+  "^taringa",
+  "^thumbor/",
+  "^track",
+  "^w3c",
+  "^webbandit/",
+  "^webcopier",
+  "^wget",
+  "^whatsapp",
+  "^wordpress",
+  "^xenu link sleuth",
+  "^yahoo",
+  "^yandex",
+  "^zdm/\\d",
+  "^zoom marketplace/",
+  "abuse",
+  "advisor",
+  "agent\\b",
+  "analyzer",
+  "archive",
+  "ask jeeves/teoma",
+  "attracta",
+  "audit",
+  "bluecoat drtr",
+  "browsex",
+  "burpcollaborator",
+  "capture",
+  "catch",
+  "check\\b",
+  "checker",
+  "chrome-lighthouse",
+  "chromeframe",
+  "classifier",
+  "cloudflare",
+  "collapsify\\b",
+  "convertify",
+  "cookiehubverify/",
+  "crawl",
+  "cypress/",
+  "dareboost",
+  "datanyze",
+  "dejaclick",
+  "detect",
+  "discovery",
+  "dmbrowser",
+  "download",
+  "exaleadcloudview",
+  "feed",
+  "firephp",
+  "foregenix",
+  "functionize",
+  "grab",
+  "hardenize\\b",
+  "headless",
+  "hotjar",
+  "httrack",
+  "hubspot marketing grader",
+  "ibisbrowser",
+  "infrawatch",
+  "insight",
+  "inspect",
+  "iplabel",
+  "java(?!;)",
+  "library",
+  "linkcheck",
+  "linktiger",
+  "mail\\.ru/",
+  "marketgoo/",
+  "measure",
+  "monitor\\b",
+  "neustar wpm",
+  "node\\b",
+  "nutch",
+  "offbyone",
+  "openvas",
+  "optimize",
+  "pageburst",
+  "pagespeed",
+  "parser",
+  "phantomjs",
+  "pingdom",
+  "playwright",
+  "powermarks",
+  "preview",
+  "productfinder",
+  "prospectingstudio",
+  "proxy",
+  "ptst[ /]\\d",
+  "radar",
+  "readable/",
+  "retriever",
+  "rexx;",
+  "rigor",
+  "rss\\b",
+  "scrape",
+  "securityheaders",
+  "selenium",
+  "server",
+  "silktide",
+  "sindup/",
+  "sogou",
+  "sparkler/",
+  "speedcurve",
+  "spider",
+  "splash",
+  "statuscake",
+  "supercleaner",
+  "synapse",
+  "synthetic",
+  "testlocally",
+  "tools",
+  "torrent",
+  "transcoder",
+  "url",
+  "validator",
+  "virtuoso",
+  "wappalyzer",
+  "watchtowr",
+  "webglance",
+  "webkit2png",
+  "whatcms/",
+  "xtate/"
+ ]
+}

@@ -13,6 +13,10 @@ the QuickStatus.dev backend beyond what PAYLOAD.md and PRIVACY.md describe.
   QuickStatus.dev service installs this package unmodified, pinned to a commit of this repo, so
   it holds no service-specific code: the salt store, queue and geo file are passed in. `sources.json` there is a copy of `data/sources.json`
   (tests check). A change to the visitor id updates `data/visitor-id-vectors.json` and PRIVACY.md.
+- `data/agents.json`, `data/agents-prefilter.json`, `data/licenses/` and the package's copies are
+  generated: change `tools/agents_manual.json` or the pins, then run `python tools/build_agents.py`.
+  Take only names from ai.robots.txt. A new app that people browse in goes in
+  `data/user-agent-fixtures.json`.
 - Before a change is done: `node --test test/*.test.mjs` and, for `collector/`,
   `cd collector && pip install -e '.[test]' && pytest`.
 - Version lives in the `/*! ... v X.Y.Z` header of src/qs.js and in CHANGELOG.md; tags are `vX.Y.Z`.
