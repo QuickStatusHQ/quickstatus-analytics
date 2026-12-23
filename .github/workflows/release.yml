@@ -18,6 +18,8 @@ jobs:
       - name: Collector tests
         working-directory: collector
         run: pip install -e '.[test]' && pytest -q
+      - name: Bot lists match their pinned sources
+        run: python tools/build_agents.py --check
       - name: Size budget (3 KB gzipped)
         run: '[ "$(gzip -9c src/qs.js | wc -c)" -le 3072 ]'
   release:

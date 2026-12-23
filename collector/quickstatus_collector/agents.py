@@ -31,7 +31,10 @@ _NAMED = sorted(
 _GENERIC = re.compile("|".join(f"(?:{pattern})" for pattern in _DATA["generic"]), re.IGNORECASE | re.ASCII)
 
 
-def _starts_a_word(token: str, text: str) -> bool:
+def _names(token: str, text: str) -> bool:
+    """The token starts a word of the text, or the whole text when it begins with ^."""
+    if token[0] == "^":
+        return text.startswith(token[1:])
     at = text.find(token)
     while at >= 0:
         if at == 0 or not (token[0].isalnum() and text[at - 1].isalnum()):
@@ -45,7 +48,7 @@ def classify(user_agent: str | None) -> Agent | None:
     ua = (user_agent or "").strip()
     lowered = ua.lower()
     for token, agent in _NAMED:
-        if _starts_a_word(token, lowered):
+        if _names(token, lowered):
             return agent
     if len(ua) < 20 or not ua.startswith("Mozilla/") or _GENERIC.search(ua):
         return UNNAMED

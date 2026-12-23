@@ -1,8 +1,16 @@
 {
-  "comment": "Hand-made part of data/agents.json. kinds: names upstream gives no usable kind for, and corrections (they win over every source). skip: upstream names left out, by reason. skip_generic: isbot patterns left out, because they match apps people browse in.",
+  "comment": "Hand-made part of data/agents.json. add: names no source has. kinds: names upstream gives no usable kind for, and corrections (they win over every source). match: what to look for when it isn't the name itself; ^ means only at the start of the user agent, because the rest of it can name an app people browse in. skip: upstream names left out, by reason. skip_generic: isbot patterns left out, because they match apps people browse in or are everyday words an app name can contain. add_generic: words POST /e filters today that isbot has no pattern for.",
+  "add": [
+    "coccocbot",
+    "QuickStatusPing"
+  ],
   "kinds": {
+    "360Spider": {
+      "kind": "search_crawler",
+      "operator": "Qihoo 360"
+    },
     "AddSearchBot": {
-      "kind": "ai_search",
+      "kind": "other_bot",
       "operator": "AddSearch"
     },
     "adidxbot": {
@@ -65,9 +73,17 @@
       "kind": "other_bot",
       "operator": "Awario"
     },
+    "Baiduspider": {
+      "kind": "search_crawler",
+      "operator": "Baidu"
+    },
     "bedrockbot": {
       "kind": "ai_crawler",
       "operator": "Amazon"
+    },
+    "bingbot": {
+      "kind": "search_crawler",
+      "operator": "Microsoft"
     },
     "BingVideoPreview": {
       "kind": "other_bot",
@@ -76,6 +92,10 @@
     "BixelBot": {
       "kind": "ai_crawler",
       "operator": null
+    },
+    "Bravebot": {
+      "kind": "search_crawler",
+      "operator": "Brave"
     },
     "BuddyBot": {
       "kind": "ai_crawler",
@@ -113,6 +133,10 @@
       "kind": "ai_agent",
       "operator": "Cloudflare"
     },
+    "coccocbot": {
+      "kind": "search_crawler",
+      "operator": "Cốc Cốc"
+    },
     "Codex": {
       "kind": "ai_agent",
       "operator": "OpenAI"
@@ -148,6 +172,10 @@
     "DoubaoBot": {
       "kind": "ai_crawler",
       "operator": "ByteDance"
+    },
+    "DuckDuckBot": {
+      "kind": "search_crawler",
+      "operator": "DuckDuckGo"
     },
     "Echobot Bot": {
       "kind": "other_bot",
@@ -221,6 +249,10 @@
       "kind": "other_bot",
       "operator": "Google"
     },
+    "Googlebot": {
+      "kind": "search_crawler",
+      "operator": "Google"
+    },
     "Googlebot-Image": {
       "kind": "search_crawler",
       "operator": "Google"
@@ -269,6 +301,14 @@
       "kind": "ai_search",
       "operator": "iAsk"
     },
+    "ibou-search": {
+      "kind": "search_crawler",
+      "operator": "Ibou"
+    },
+    "IbouBot": {
+      "kind": "search_crawler",
+      "operator": "Ibou"
+    },
     "ICC-Crawler": {
       "kind": "ai_crawler",
       "operator": "NICT"
@@ -284,6 +324,14 @@
     "iTMS": {
       "kind": "other_bot",
       "operator": "Apple"
+    },
+    "Kagibot": {
+      "kind": "search_crawler",
+      "operator": "Kagi"
+    },
+    "KakaoBot": {
+      "kind": "search_crawler",
+      "operator": "Kakao"
     },
     "Kangaroo Bot": {
       "kind": "ai_crawler",
@@ -333,6 +381,10 @@
       "kind": "other_bot",
       "operator": "Google"
     },
+    "meta-webindexer": {
+      "kind": "ai_search",
+      "operator": "Meta"
+    },
     "MiniMaxAgent": {
       "kind": "ai_agent",
       "operator": "MiniMax"
@@ -341,6 +393,10 @@
       "kind": "ai_crawler",
       "operator": "Mistral AI"
     },
+    "MojeekBot": {
+      "kind": "search_crawler",
+      "operator": "Mojeek"
+    },
     "MoonshotBot": {
       "kind": "ai_crawler",
       "operator": "Moonshot AI"
@@ -348,6 +404,10 @@
     "Mozilla-Tabstack": {
       "kind": "ai_agent",
       "operator": "Mozilla"
+    },
+    "mwmbl": {
+      "kind": "search_crawler",
+      "operator": "Mwmbl"
     },
     "MyCentralAIScraperBot": {
       "kind": "ai_crawler",
@@ -381,6 +441,10 @@
       "kind": "ai_crawler",
       "operator": "Panscient"
     },
+    "PetalBot": {
+      "kind": "search_crawler",
+      "operator": "Huawei"
+    },
     "Poggio-Citations": {
       "kind": "ai_crawler",
       "operator": "Poggio"
@@ -392,6 +456,10 @@
     "QualifiedBot": {
       "kind": "ai_crawler",
       "operator": "Qualified"
+    },
+    "Querit-SearchBot": {
+      "kind": "ai_search",
+      "operator": null
     },
     "QueritBot": {
       "kind": "ai_search",
@@ -405,9 +473,17 @@
       "kind": "ai_crawler",
       "operator": "QuillBot"
     },
+    "Qwantbot": {
+      "kind": "search_crawler",
+      "operator": "Qwant"
+    },
     "QwenBot": {
       "kind": "ai_crawler",
       "operator": "Alibaba"
+    },
+    "Seekport": {
+      "kind": "search_crawler",
+      "operator": null
     },
     "SemrushBot-OCOB": {
       "kind": "other_bot",
@@ -417,13 +493,25 @@
       "kind": "other_bot",
       "operator": "Semrush"
     },
+    "SeznamBot": {
+      "kind": "search_crawler",
+      "operator": "Seznam"
+    },
     "Sidetrade indexer bot": {
       "kind": "ai_crawler",
       "operator": "Sidetrade"
     },
+    "Slurp": {
+      "kind": "search_crawler",
+      "operator": "Yahoo"
+    },
     "Sofya-User": {
       "kind": "ai_agent",
       "operator": null
+    },
+    "Sogou web spider": {
+      "kind": "search_crawler",
+      "operator": "Sogou"
     },
     "Terra Cotta": {
       "kind": "ai_crawler",
@@ -469,6 +557,14 @@
       "kind": "ai_crawler",
       "operator": "Yandex"
     },
+    "YandexBot": {
+      "kind": "search_crawler",
+      "operator": "Yandex"
+    },
+    "YandexRenderResourcesBot": {
+      "kind": "search_crawler",
+      "operator": "Yandex"
+    },
     "YandexUserproxy": {
       "kind": "other_bot",
       "operator": "Yandex"
@@ -481,6 +577,10 @@
       "kind": "ai_crawler",
       "operator": "01.AI"
     },
+    "YisouSpider": {
+      "kind": "search_crawler",
+      "operator": "Yisou"
+    },
     "YiyanBot": {
       "kind": "ai_crawler",
       "operator": "Baidu"
@@ -489,6 +589,12 @@
       "kind": "ai_crawler",
       "operator": "Zanista"
     }
+  },
+  "match": {
+    "codex": "^codex",
+    "googlemessages": "googlemessages",
+    "opencode": "^opencode",
+    "whatsapp": "^whatsapp"
   },
   "skip": {
     "robots.txt tokens, never sent as a user agent": [
@@ -509,7 +615,8 @@
       "desktop.hog.dev",
       "mobile.hog.dev",
       "agent.hog.dev",
-      "cloud.hog.dev"
+      "cloud.hog.dev",
+      "coccoc"
     ],
     "plain words, too likely to match something else": [
       "AGI Agent",
@@ -554,6 +661,32 @@
     ]
   },
   "skip_generic": [
-    "cursor/"
+    "cursor/",
+    "sogou",
+    "\\.com\\b",
+    "(?:^|[^g])news(?!sapphire)",
+    "advisor",
+    "capture",
+    "catch",
+    "discovery",
+    "download",
+    "feed",
+    "insight",
+    "library",
+    "measure",
+    "optimize",
+    "radar",
+    "rss\\b",
+    "server",
+    "tools",
+    "url"
+  ],
+  "add_generic": [
+    "uptime",
+    "quickstatus",
+    "python",
+    "libwww",
+    "embedly",
+    "feedfetcher"
   ]
 }

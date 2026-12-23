@@ -58,7 +58,7 @@
    "id": "adbeat",
    "name": "adbeat",
    "operator": "Adbeat",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "adbeat",
    "source": "PostHog/posthog"
   },
@@ -66,7 +66,7 @@
    "id": "addsearchbot",
    "name": "AddSearchBot",
    "operator": "AddSearch",
-   "kind": "ai_search",
+   "kind": "other_bot",
    "match": "addsearchbot",
    "source": "ai-robots-txt/ai.robots.txt"
   },
@@ -82,7 +82,7 @@
    "id": "ads-naver",
    "name": "Ads-Naver",
    "operator": "Naver",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "ads-naver",
    "source": "PostHog/posthog"
   },
@@ -90,7 +90,7 @@
    "id": "adsbot-google",
    "name": "AdsBot-Google",
    "operator": "Google",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "adsbot-google",
    "source": "PostHog/posthog"
   },
@@ -210,7 +210,7 @@
    "id": "algolia-crawler",
    "name": "Algolia Crawler",
    "operator": "Algolia",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "algolia crawler",
    "source": "PostHog/posthog"
   },
@@ -218,7 +218,7 @@
    "id": "algorand-platform-newspaper",
    "name": "algorand-platform-newspaper",
    "operator": "algorand.pxke.me",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "algorand-platform-newspaper",
    "source": "PostHog/posthog"
   },
@@ -226,7 +226,7 @@
    "id": "alterionlabs",
    "name": "AlterionLabs",
    "operator": "AlterionLabs",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "alterionlabs/",
    "source": "PostHog/posthog"
   },
@@ -314,7 +314,7 @@
    "id": "amazonselectionexplorerbot",
    "name": "AmazonSelectionExplorerBot",
    "operator": "Amazon",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "amazonselectionexplorerbot",
    "source": "PostHog/posthog"
   },
@@ -394,7 +394,7 @@
    "id": "appengine-google",
    "name": "AppEngine-Google",
    "operator": "Google",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "appengine-google",
    "source": "PostHog/posthog"
   },
@@ -426,7 +426,7 @@
    "id": "archive-it",
    "name": "Archive-It",
    "operator": "Internet Archive",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "archive-it",
    "source": "PostHog/posthog"
   },
@@ -434,7 +434,7 @@
    "id": "archive-org-bot",
    "name": "archive.org_bot",
    "operator": "Internet Archive",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "archive.org_bot",
    "source": "PostHog/posthog"
   },
@@ -442,7 +442,7 @@
    "id": "archivebox",
    "name": "ArchiveBox",
    "operator": "ArchiveBox",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "archivebox",
    "source": "PostHog/posthog"
   },
@@ -450,7 +450,7 @@
    "id": "archiveteam-archivebot",
    "name": "ArchiveTeam ArchiveBot",
    "operator": "ArchiveTeam",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "archiveteam archivebot",
    "source": "PostHog/posthog"
   },
@@ -466,7 +466,7 @@
    "id": "atlassearchbot",
    "name": "AtlasSearchBot",
    "operator": "AtlasSearch",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "atlassearchbot",
    "source": "PostHog/posthog"
   },
@@ -514,7 +514,7 @@
    "id": "awariobot",
    "name": "AwarioBot",
    "operator": "Awario",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "awariobot",
    "source": "PostHog/posthog"
   },
@@ -522,7 +522,7 @@
    "id": "axiom-docbot",
    "name": "Axiom-DocBot",
    "operator": "Axiom",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "axiom-docbot",
    "source": "PostHog/posthog"
   },
@@ -546,7 +546,7 @@
    "id": "babel42bot",
    "name": "Babel42Bot",
    "operator": "Babel42",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "babel42bot",
    "source": "PostHog/posthog"
   },
@@ -562,7 +562,7 @@
    "id": "barkreleasesbot",
    "name": "barkReleasesBot",
    "operator": "bark",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "barkreleasesbot",
    "source": "PostHog/posthog"
   },
@@ -578,7 +578,7 @@
    "id": "bashbot",
    "name": "BashBot",
    "operator": null,
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "bashbot",
    "source": "PostHog/posthog"
   },
@@ -594,7 +594,7 @@
    "id": "belleairecrawler",
    "name": "BelleaireCrawler",
    "operator": "Belleaire",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "belleairecrawler",
    "source": "PostHog/posthog"
   },
@@ -682,7 +682,7 @@
    "id": "bne-es-bot",
    "name": "bne.es_bot",
    "operator": "Biblioteca Nacional de España",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "bne.es_bot",
    "source": "PostHog/posthog"
   },
@@ -698,7 +698,7 @@
    "id": "branchenbuchbot",
    "name": "BranchenbuchBot",
    "operator": "Branchenbuch",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "branchenbuchbot",
    "source": "PostHog/posthog"
   },
@@ -714,7 +714,7 @@
    "id": "brevva",
    "name": "Brevva",
    "operator": "Brevva",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "brevva/",
    "source": "PostHog/posthog"
   },
@@ -842,7 +842,7 @@
    "id": "citepackbot",
    "name": "CitePackBot",
    "operator": "CitePack",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "citepackbot",
    "source": "PostHog/posthog"
   },
@@ -970,17 +970,17 @@
    "id": "clueweb-crawler",
    "name": "ClueWeb-Crawler",
    "operator": "Carnegie Mellon University",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "clueweb-crawler",
    "source": "PostHog/posthog"
   },
   {
-   "id": "coccoc",
-   "name": "coccoc",
-   "operator": "Coc Coc",
+   "id": "coccocbot",
+   "name": "coccocbot",
+   "operator": "Cốc Cốc",
    "kind": "search_crawler",
-   "match": "coccoc",
-   "source": "PostHog/posthog"
+   "match": "coccocbot",
+   "source": "manual"
   },
   {
    "id": "code-docs-corpus",
@@ -995,7 +995,7 @@
    "name": "Codex",
    "operator": "OpenAI",
    "kind": "ai_agent",
-   "match": "codex",
+   "match": "^codex",
    "source": "ai-robots-txt/ai.robots.txt"
   },
   {
@@ -1026,7 +1026,7 @@
    "id": "companyfeedserver",
    "name": "CompanyFeedServer",
    "operator": "company-feed-server",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "companyfeedserver",
    "source": "PostHog/posthog"
   },
@@ -1058,7 +1058,7 @@
    "id": "contextfetchbot",
    "name": "ContextFetchBot",
    "operator": "ContextFetch",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "contextfetchbot",
    "source": "PostHog/posthog"
   },
@@ -1122,7 +1122,7 @@
    "id": "coveobot",
    "name": "Coveobot",
    "operator": "Coveo",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "coveobot",
    "source": "PostHog/posthog"
   },
@@ -1138,7 +1138,7 @@
    "id": "crawl-engine",
    "name": "crawl-engine",
    "operator": "Creasource",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "crawl-engine",
    "source": "PostHog/posthog"
   },
@@ -1154,7 +1154,7 @@
    "id": "crawlcrawl-actors",
    "name": "crawlcrawl-actors",
    "operator": null,
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "crawlcrawl-actors",
    "source": "PostHog/posthog"
   },
@@ -1162,7 +1162,7 @@
    "id": "crawler-eb-germany",
    "name": "crawler_eb_germany",
    "operator": null,
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "crawler_eb_germany",
    "source": "PostHog/posthog"
   },
@@ -1178,7 +1178,7 @@
    "id": "credbot",
    "name": "CREDBot",
    "operator": null,
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "credbot",
    "source": "PostHog/posthog"
   },
@@ -1218,7 +1218,7 @@
    "id": "dataforseobot",
    "name": "DataForSeoBot",
    "operator": "DataForSeo",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "dataforseobot",
    "source": "PostHog/posthog"
   },
@@ -1226,7 +1226,7 @@
    "id": "datalenkcreatorresearch",
    "name": "DatalenkCreatorResearch",
    "operator": "Datalenk",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "datalenkcreatorresearch",
    "source": "PostHog/posthog"
   },
@@ -1234,7 +1234,7 @@
    "id": "dataprovider",
    "name": "Dataprovider",
    "operator": "Dataprovider",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "dataprovider",
    "source": "PostHog/posthog"
   },
@@ -1274,7 +1274,7 @@
    "id": "designmd-extract-bot",
    "name": "DesignMD-Extract-Bot",
    "operator": "DesignMD",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "designmd-extract-bot",
    "source": "PostHog/posthog"
   },
@@ -1298,7 +1298,7 @@
    "id": "devparekhresearch",
    "name": "DevParekhResearch",
    "operator": "DevParekhResearch",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "devparekhresearch",
    "source": "PostHog/posthog"
   },
@@ -1338,7 +1338,7 @@
    "id": "dittabot",
    "name": "DittaBot",
    "operator": "DittaBot",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "dittabot",
    "source": "PostHog/posthog"
   },
@@ -1450,7 +1450,7 @@
    "id": "efficientrustcrawler",
    "name": "EfficientRustCrawler",
    "operator": "Xape",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "efficientrustcrawler",
    "source": "PostHog/posthog"
   },
@@ -1482,7 +1482,7 @@
    "id": "ev-crawler",
    "name": "ev-crawler",
    "operator": "Headline",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "ev-crawler",
    "source": "PostHog/posthog"
   },
@@ -1562,7 +1562,7 @@
    "id": "fastcrawler",
    "name": "FastCrawler",
    "operator": "FastCrawler",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "fastcrawler/",
    "source": "PostHog/posthog"
   },
@@ -1570,7 +1570,7 @@
    "id": "feedfetcher-google",
    "name": "FeedFetcher-Google",
    "operator": "Google",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "feedfetcher-google",
    "source": "PostHog/posthog"
   },
@@ -1602,7 +1602,7 @@
    "id": "flamingobot",
    "name": "FlamingoBot",
    "operator": "hackernews.pink",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "flamingobot",
    "source": "PostHog/posthog"
   },
@@ -1626,7 +1626,7 @@
    "id": "forgeyourpathaijobcrawler",
    "name": "ForgeYourPathAiJobCrawler",
    "operator": "ForgeYourPath",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "forgeyourpathaijobcrawler",
    "source": "PostHog/posthog"
   },
@@ -1714,7 +1714,7 @@
    "id": "google-adwords",
    "name": "Google-Adwords",
    "operator": "Google",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "google-adwords",
    "source": "PostHog/posthog"
   },
@@ -1810,7 +1810,7 @@
    "id": "google-food",
    "name": "Google-Food",
    "operator": "Google",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "google-food",
    "source": "PostHog/posthog"
   },
@@ -1834,7 +1834,7 @@
    "id": "google-inspectiontool",
    "name": "Google-InspectionTool",
    "operator": "Google",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "google-inspectiontool",
    "source": "PostHog/posthog"
   },
@@ -1914,7 +1914,7 @@
    "id": "google-structured-data-testing-tool",
    "name": "google-structured-data-testing-tool",
    "operator": "Google",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "google-structured-data-testing-tool",
    "source": "PostHog/posthog"
   },
@@ -1922,7 +1922,7 @@
    "id": "google-web-preview",
    "name": "Google Web Preview",
    "operator": "Google",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "google web preview",
    "source": "PostHog/posthog"
   },
@@ -1987,7 +1987,7 @@
    "name": "googlemessages",
    "operator": "Google",
    "kind": "other_bot",
-   "match": "googlemessages/",
+   "match": "googlemessages",
    "source": "PostHog/posthog"
   },
   {
@@ -2090,7 +2090,7 @@
    "id": "gtmstackresearch",
    "name": "GTMStackResearch",
    "operator": "GTMStack",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "gtmstackresearch",
    "source": "PostHog/posthog"
   },
@@ -2138,7 +2138,7 @@
    "id": "heexybot",
    "name": "Heexybot",
    "operator": "Heexy",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "heexybot",
    "source": "PostHog/posthog"
   },
@@ -2154,7 +2154,7 @@
    "id": "heritrix",
    "name": "heritrix",
    "operator": "image-meta.com",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "heritrix",
    "source": "PostHog/posthog"
   },
@@ -2170,7 +2170,7 @@
    "id": "hiringradarbot",
    "name": "HiringRadarBot",
    "operator": "HiringRadar",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "hiringradarbot",
    "source": "PostHog/posthog"
   },
@@ -2218,7 +2218,7 @@
    "id": "hypeline",
    "name": "Hypeline",
    "operator": "Hypeline",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "hypeline",
    "source": "PostHog/posthog"
   },
@@ -2226,7 +2226,7 @@
    "id": "ia-archiver",
    "name": "ia_archiver",
    "operator": "Internet Archive",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "ia_archiver",
    "source": "PostHog/posthog"
   },
@@ -2257,7 +2257,7 @@
   {
    "id": "iboubot",
    "name": "IbouBot",
-   "operator": "IbouBot",
+   "operator": "Ibou",
    "kind": "search_crawler",
    "match": "iboubot",
    "source": "PostHog/posthog"
@@ -2322,7 +2322,7 @@
    "id": "impactvibedesignresearch",
    "name": "ImpactVibeDesignResearch",
    "operator": "ImpactVibe",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "impactvibedesignresearch",
    "source": "PostHog/posthog"
   },
@@ -2346,7 +2346,7 @@
    "id": "inlorabot",
    "name": "InloraBot",
    "operator": "Inlora",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "inlorabot",
    "source": "PostHog/posthog"
   },
@@ -2410,7 +2410,7 @@
    "id": "jobcrawler",
    "name": "jobcrawler",
    "operator": null,
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "jobcrawler",
    "source": "PostHog/posthog"
   },
@@ -2418,7 +2418,7 @@
    "id": "jobsearchbot",
    "name": "JobSearchBot",
    "operator": "JobSearchBot",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "jobsearchbot",
    "source": "PostHog/posthog"
   },
@@ -2426,7 +2426,7 @@
    "id": "jscrawler",
    "name": "jscrawler",
    "operator": "jscrawler",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "jscrawler",
    "source": "PostHog/posthog"
   },
@@ -2490,7 +2490,7 @@
    "id": "kern-osint-crawler",
    "name": "KERN-OSINT-Crawler",
    "operator": "KERN",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "kern-osint-crawler",
    "source": "PostHog/posthog"
   },
@@ -2746,7 +2746,7 @@
    "id": "lurantabot",
    "name": "LurantaBot",
    "operator": "Luranta",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "lurantabot",
    "source": "PostHog/posthog"
   },
@@ -2762,7 +2762,7 @@
    "id": "lyonlbot",
    "name": "LyonlBot",
    "operator": "LyonlBot",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "lyonlbot",
    "source": "PostHog/posthog"
   },
@@ -2770,7 +2770,7 @@
    "id": "machbot",
    "name": "MachBot",
    "operator": "Mach GTM",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "machbot/",
    "source": "PostHog/posthog"
   },
@@ -2802,7 +2802,7 @@
    "id": "matnx-com-bot",
    "name": "matnx.com/bot",
    "operator": "matnx",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "matnx.com/bot",
    "source": "PostHog/posthog"
   },
@@ -2826,7 +2826,7 @@
    "id": "mediapartners",
    "name": "Mediapartners",
    "operator": "Google",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "mediapartners",
    "source": "PostHog/posthog"
   },
@@ -2882,7 +2882,7 @@
    "id": "meta-webindexer",
    "name": "meta-webindexer",
    "operator": "Meta",
-   "kind": "search_crawler",
+   "kind": "ai_search",
    "match": "meta-webindexer",
    "source": "PostHog/posthog"
   },
@@ -3018,7 +3018,7 @@
    "id": "ncku-csie-webmining",
    "name": "NCKU-CSIE-WebMining",
    "operator": "NCKU CSIE",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "ncku-csie-webmining",
    "source": "PostHog/posthog"
   },
@@ -3042,7 +3042,7 @@
    "id": "nichestuffbot",
    "name": "NicheStuffBot",
    "operator": "NicheStuff",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "nichestuffbot",
    "source": "PostHog/posthog"
   },
@@ -3114,7 +3114,7 @@
    "id": "okarabot",
    "name": "OkaraBot",
    "operator": "OkaraBot",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "okarabot",
    "source": "PostHog/posthog"
   },
@@ -3138,7 +3138,7 @@
    "id": "oldschoolbot",
    "name": "OldSchoolBot",
    "operator": "OldSchoolBot",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "oldschoolbot",
    "source": "PostHog/posthog"
   },
@@ -3195,7 +3195,7 @@
    "name": "opencode",
    "operator": "opencode",
    "kind": "ai_agent",
-   "match": "opencode",
+   "match": "^opencode",
    "source": "ai-robots-txt/ai.robots.txt"
   },
   {
@@ -3234,7 +3234,7 @@
    "id": "pageburst",
    "name": "pageburst",
    "operator": "Pageburst",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "pageburst",
    "source": "PostHog/posthog"
   },
@@ -3298,7 +3298,7 @@
    "id": "persimmondesignresearch",
    "name": "PersimmonDesignResearch",
    "operator": "Persimmon Software",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "persimmondesignresearch",
    "source": "PostHog/posthog"
   },
@@ -3306,7 +3306,7 @@
    "id": "petalbot",
    "name": "PetalBot",
    "operator": "Huawei",
-   "kind": "ai_crawler",
+   "kind": "search_crawler",
    "match": "petalbot",
    "source": "PostHog/posthog"
   },
@@ -3338,7 +3338,7 @@
    "id": "pkgseer-documentation-crawler",
    "name": "PkgSeer Documentation Crawler",
    "operator": "PkgSeer",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "pkgseer documentation crawler",
    "source": "PostHog/posthog"
   },
@@ -3370,7 +3370,7 @@
    "id": "poliasbot",
    "name": "PoliasBot",
    "operator": "Polias",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "poliasbot",
    "source": "PostHog/posthog"
   },
@@ -3378,7 +3378,7 @@
    "id": "polon",
    "name": "Polon",
    "operator": "Polon",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "polon/",
    "source": "PostHog/posthog"
   },
@@ -3386,7 +3386,7 @@
    "id": "polycoresupabasedetector",
    "name": "PolycoreSupabaseDetector",
    "operator": "Polycore",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "polycoresupabasedetector",
    "source": "PostHog/posthog"
   },
@@ -3498,7 +3498,7 @@
    "id": "prospector",
    "name": "prospector",
    "operator": "Rebase",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "prospector/",
    "source": "PostHog/posthog"
   },
@@ -3586,7 +3586,7 @@
    "id": "querit-searchbot",
    "name": "Querit-SearchBot",
    "operator": "Querit",
-   "kind": "search_crawler",
+   "kind": "ai_search",
    "match": "querit-searchbot",
    "source": "PostHog/posthog"
   },
@@ -3658,7 +3658,7 @@
    "id": "reachbot",
    "name": "ReachBot",
    "operator": "ReachBot",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "reachbot",
    "source": "PostHog/posthog"
   },
@@ -3666,7 +3666,7 @@
    "id": "realpressbot",
    "name": "RealPressBot",
    "operator": "real.press",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "realpressbot",
    "source": "PostHog/posthog"
   },
@@ -3674,7 +3674,7 @@
    "id": "redcactibot",
    "name": "redCactiBot",
    "operator": "redCacti",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "redcactibot",
    "source": "PostHog/posthog"
   },
@@ -3722,7 +3722,7 @@
    "id": "revnoxbot",
    "name": "RevnoxBot",
    "operator": "Revnox",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "revnoxbot",
    "source": "PostHog/posthog"
   },
@@ -3730,7 +3730,7 @@
    "id": "rewebbot",
    "name": "rewebbot",
    "operator": "reweb",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "rewebbot",
    "source": "PostHog/posthog"
   },
@@ -3754,7 +3754,7 @@
    "id": "riverbot",
    "name": "RiverBot",
    "operator": null,
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "riverbot",
    "source": "PostHog/posthog"
   },
@@ -3786,7 +3786,7 @@
    "id": "scrape-site",
    "name": "scrape-site",
    "operator": "scrape-site",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "scrape-site/",
    "source": "PostHog/posthog"
   },
@@ -3818,7 +3818,7 @@
    "id": "scrybot",
    "name": "ScryBot",
    "operator": "ScryBot",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "scrybot",
    "source": "PostHog/posthog"
   },
@@ -3842,7 +3842,7 @@
    "id": "searchmisterbot",
    "name": "SearchMisterBot",
    "operator": null,
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "searchmisterbot",
    "source": "PostHog/posthog"
   },
@@ -3850,7 +3850,7 @@
    "id": "searclibot",
    "name": "SearcliBot",
    "operator": null,
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "searclibot",
    "source": "PostHog/posthog"
   },
@@ -4010,7 +4010,7 @@
    "id": "siteimprove",
    "name": "Siteimprove",
    "operator": "Siteimprove",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "siteimprove",
    "source": "PostHog/posthog"
   },
@@ -4058,7 +4058,7 @@
    "id": "slopsearch-linux-crawler",
    "name": "slopsearch-linux-crawler",
    "operator": "slopsearch",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "slopsearch-linux-crawler",
    "source": "PostHog/posthog"
   },
@@ -4098,7 +4098,7 @@
    "id": "sofyabot",
    "name": "SofyaBot",
    "operator": "Sofya",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "sofyabot",
    "source": "PostHog/posthog"
   },
@@ -4114,7 +4114,7 @@
    "id": "sokjan-crawler",
    "name": "Sokjan Crawler",
    "operator": "Sokjan",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "sokjan crawler",
    "source": "PostHog/posthog"
   },
@@ -4162,7 +4162,7 @@
    "id": "sterkinmatchesleadgen",
    "name": "SterkinmatchesLeadgen",
    "operator": "Sterkinmatches",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "sterkinmatchesleadgen",
    "source": "PostHog/posthog"
   },
@@ -4178,7 +4178,7 @@
    "id": "straddlelibrarybot",
    "name": "StraddleLibraryBot",
    "operator": "Straddle",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "straddlelibrarybot",
    "source": "PostHog/posthog"
   },
@@ -4194,7 +4194,7 @@
    "id": "subbegonebot",
    "name": "SubBegoneBot",
    "operator": "SubBegone",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "subbegonebot",
    "source": "PostHog/posthog"
   },
@@ -4202,7 +4202,7 @@
    "id": "swissaitalentbot",
    "name": "swissAItalentBot",
    "operator": "swissaitalent.ch",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "swissaitalentbot",
    "source": "PostHog/posthog"
   },
@@ -4218,7 +4218,7 @@
    "id": "t2bot",
    "name": "T2Bot",
    "operator": "T2",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "t2bot/",
    "source": "PostHog/posthog"
   },
@@ -4234,7 +4234,7 @@
    "id": "taginspector",
    "name": "TagInspector",
    "operator": "Tag Inspector",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "taginspector",
    "source": "PostHog/posthog"
   },
@@ -4242,7 +4242,7 @@
    "id": "talarionsearchbot",
    "name": "TalarionSearchBot",
    "operator": "Talarion",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "talarionsearchbot",
    "source": "PostHog/posthog"
   },
@@ -4330,7 +4330,7 @@
    "id": "turnitin",
    "name": "Turnitin",
    "operator": "Turnitin",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "turnitin",
    "source": "PostHog/posthog"
   },
@@ -4338,7 +4338,7 @@
    "id": "tutusoobot",
    "name": "TutusooBot",
    "operator": "Tutusoo",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "tutusoobot",
    "source": "PostHog/posthog"
   },
@@ -4370,7 +4370,7 @@
    "id": "unboundcompute-publicsnapshot",
    "name": "UnboundCompute-PublicSnapshot",
    "operator": "UnboundCompute",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "unboundcompute-publicsnapshot",
    "source": "PostHog/posthog"
   },
@@ -4402,7 +4402,7 @@
    "id": "unstenciledbot",
    "name": "UnstenciledBot",
    "operator": "Unstenciled",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "unstenciledbot",
    "source": "PostHog/posthog"
   },
@@ -4442,7 +4442,7 @@
    "id": "url-crawler",
    "name": "url-crawler",
    "operator": null,
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "url-crawler",
    "source": "PostHog/posthog"
   },
@@ -4450,7 +4450,7 @@
    "id": "usehardal-analytics-crawler",
    "name": "usehardal-analytics-crawler",
    "operator": "Hardal",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "usehardal-analytics-crawler",
    "source": "PostHog/posthog"
   },
@@ -4490,7 +4490,7 @@
    "id": "vendiditbot",
    "name": "VendiditBot",
    "operator": "Vendidit",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "vendiditbot",
    "source": "PostHog/posthog"
   },
@@ -4530,7 +4530,7 @@
    "id": "walsingham",
    "name": "Walsingham",
    "operator": "Walsingham",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "walsingham/",
    "source": "PostHog/posthog"
   },
@@ -4546,7 +4546,7 @@
    "id": "wellknownbot",
    "name": "WellKnownBot",
    "operator": "Wellknown-crawler",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "wellknownbot",
    "source": "PostHog/posthog"
   },
@@ -4563,7 +4563,7 @@
    "name": "WhatsApp",
    "operator": "Meta",
    "kind": "other_bot",
-   "match": "whatsapp",
+   "match": "^whatsapp",
    "source": "PostHog/posthog"
   },
   {
@@ -4586,7 +4586,7 @@
    "id": "woorankreview",
    "name": "woorankreview",
    "operator": "WooRank",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "woorankreview",
    "source": "PostHog/posthog"
   },
@@ -4594,7 +4594,7 @@
    "id": "worklynsearchbot",
    "name": "WorklynSearchBot",
    "operator": "Worklyn",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "worklynsearchbot",
    "source": "PostHog/posthog"
   },
@@ -4610,7 +4610,7 @@
    "id": "wpmu-dev",
    "name": "WPMU DEV",
    "operator": "WPMU DEV",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "wpmu dev",
    "source": "PostHog/posthog"
   },
@@ -4626,7 +4626,7 @@
    "id": "wrzutka-bot",
    "name": "Wrzutka-Bot",
    "operator": "Wrzutka",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "wrzutka-bot",
    "source": "PostHog/posthog"
   },
@@ -4650,7 +4650,7 @@
    "id": "yandexaccessibilitybot",
    "name": "YandexAccessibilityBot",
    "operator": "Yandex",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "yandexaccessibilitybot",
    "source": "PostHog/posthog"
   },
@@ -4730,7 +4730,7 @@
    "id": "yoinka-events",
    "name": "Yoinka-Events",
    "operator": "Yoinka",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "yoinka-events",
    "source": "PostHog/posthog"
   },
@@ -4770,7 +4770,7 @@
    "id": "zee-company-intelligence",
    "name": "Zee Company Intelligence",
    "operator": "Lazyweb",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "zee company intelligence",
    "source": "PostHog/posthog"
   },
@@ -4786,7 +4786,7 @@
    "id": "zetlyn",
    "name": "Zetlyn",
    "operator": "Zetlyn",
-   "kind": "search_crawler",
+   "kind": "other_bot",
    "match": "zetlyn",
    "source": "PostHog/posthog"
   },
@@ -4802,7 +4802,6 @@
  "generic": [
   " daum[ /]",
   " deusu/",
-  "(?:^|[^g])news(?!sapphire)",
   "(?<! channel/)(?<!google/)google(?!(?:wv|app|/google| pixel| tv))",
   "(?<! cu)bots?(?:\\b|_)",
   "(?<!cam)scan",
@@ -4812,7 +4811,6 @@
   ";\\s\\w+;$",
   "@[a-z][\\w-]+\\.",
   "\\(\\)",
-  "\\.com\\b",
   "\\b\\w+/1\\.0;",
   "\\bbw/",
   "\\bdlc\\b",
@@ -4900,7 +4898,6 @@
   "^zdm/\\d",
   "^zoom marketplace/",
   "abuse",
-  "advisor",
   "agent\\b",
   "analyzer",
   "archive",
@@ -4910,8 +4907,6 @@
   "bluecoat drtr",
   "browsex",
   "burpcollaborator",
-  "capture",
-  "catch",
   "check\\b",
   "checker",
   "chrome-lighthouse",
@@ -4927,11 +4922,8 @@
   "datanyze",
   "dejaclick",
   "detect",
-  "discovery",
   "dmbrowser",
-  "download",
   "exaleadcloudview",
-  "feed",
   "firephp",
   "foregenix",
   "functionize",
@@ -4943,23 +4935,19 @@
   "hubspot marketing grader",
   "ibisbrowser",
   "infrawatch",
-  "insight",
   "inspect",
   "iplabel",
   "java(?!;)",
-  "library",
   "linkcheck",
   "linktiger",
   "mail\\.ru/",
   "marketgoo/",
-  "measure",
   "monitor\\b",
   "neustar wpm",
   "node\\b",
   "nutch",
   "offbyone",
   "openvas",
-  "optimize",
   "pageburst",
   "pagespeed",
   "parser",
@@ -4972,19 +4960,15 @@
   "prospectingstudio",
   "proxy",
   "ptst[ /]\\d",
-  "radar",
   "readable/",
   "retriever",
   "rexx;",
   "rigor",
-  "rss\\b",
   "scrape",
   "securityheaders",
   "selenium",
-  "server",
   "silktide",
   "sindup/",
-  "sogou",
   "sparkler/",
   "speedcurve",
   "spider",
@@ -4994,10 +4978,8 @@
   "synapse",
   "synthetic",
   "testlocally",
-  "tools",
   "torrent",
   "transcoder",
-  "url",
   "validator",
   "virtuoso",
   "wappalyzer",
@@ -5005,6 +4987,12 @@
   "webglance",
   "webkit2png",
   "whatcms/",
-  "xtate/"
+  "xtate/",
+  "uptime",
+  "quickstatus",
+  "python",
+  "libwww",
+  "embedly",
+  "feedfetcher"
  ]
 }

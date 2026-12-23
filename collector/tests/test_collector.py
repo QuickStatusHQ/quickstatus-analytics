@@ -85,6 +85,12 @@ def test_an_ai_utm_source_names_the_source_when_there_is_no_referrer(utm_source,
     assert item["utm"] == {"source": utm_source}
 
 
+@pytest.mark.parametrize("query", ["ref=chatgpt.com", "source=chatgpt.com"])
+def test_ref_and_source_name_an_ai_assistant_like_utm_source(query):
+    beacon = parse_beacon({"s": "k3x9mpq2wa", "u": f"https://example.com/?{query}"})
+    assert enrich(beacon, ip=IP, user_agent=UA, salt=b"x" * 32, ts_ms=0)["source"] == "ChatGPT"
+
+
 @pytest.mark.parametrize("path", sorted((REPO / "schema" / "examples").glob("*.json")), ids=lambda p: p.name)
 def test_accepts_every_schema_example(path):
     parse_beacon(json.loads(path.read_text()))

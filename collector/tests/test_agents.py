@@ -9,6 +9,7 @@ from pathlib import Path
 import pytest
 
 from quickstatus_collector.agents import KINDS, classify
+from quickstatus_collector.events import BOT_RE, is_bot
 
 REPO = Path(__file__).resolve().parents[2]
 DATA = REPO / "data"
@@ -23,7 +24,7 @@ def reported(user_agent: str) -> bool:
     ua = user_agent.lower()
     for word in PREFILTER["ignore"]:
         ua = ua.replace(word, "")
-    return any(token in ua for token in PREFILTER["tokens"])
+    return any(ua.startswith(token[1:]) if token[0] == "^" else token in ua for token in PREFILTER["tokens"])
 
 
 @pytest.mark.parametrize("name", FIXTURES["people"])
@@ -38,9 +39,18 @@ def test_bots_get_their_name_and_kind(bot):
     assert classify(bot["user_agent"]) == (bot["id"], bot["kind"])
 
 
+@pytest.mark.parametrize("word", BOT_RE.pattern.replace(r"(?<!cu)bot\b", "bot").split("|"))
+def test_every_bot_that_e_filters_today_is_still_a_bot(word):
+    ua = f"{FIXTURES['people']['Chrome, macOS']} {word}"
+    assert is_bot(ua)
+    # The one difference: WhatsApp's in-app browser is a person, its link preview isn't.
+    assert (classify(ua) is None) == (word == "whatsapp")
+
+
 def test_every_listed_agent_is_recognised_and_passes_the_prefilter():
     for agent in LISTS["agents"]:
-        ua = f"Mozilla/5.0 (compatible; {agent['match']}1.0)"
+        match = agent["match"]
+        ua = f"{match[1:]}/1.0" if match[0] == "^" else f"Mozilla/5.0 (compatible; {match}1.0)"
         assert classify(ua) is not None and reported(ua), agent["id"]
 
 
@@ -55,7 +65,8 @@ def test_only_names_come_from_ai_robots_txt():
     manual = {name.lower() for name in json.loads((REPO / "tools" / "agents_manual.json").read_text())["kinds"]}
     for agent in LISTS["agents"]:
         if agent["source"] == "ai-robots-txt/ai.robots.txt":
-            assert agent["match"] == agent["name"].lower() and agent["match"] in manual, agent["id"]
+            name = agent["name"].lower()
+            assert agent["match"].lstrip("^") == name and name in manual, agent["id"]
 
 
 def test_every_source_has_its_license_and_the_package_ships_the_same_files():

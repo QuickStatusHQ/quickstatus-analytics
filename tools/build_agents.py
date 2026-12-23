@@ -27,11 +27,13 @@ AI_ROBOTS, BOTSCENT, POSTHOG, ISBOT = (
 POSTHOG_BOTS = "products/web_analytics/backend/hogql_queries/bot_definitions.py"
 LICENSES = {AI_ROBOTS: "LICENSE", BOTSCENT: "LICENSE", POSTHOG: "LICENSE", ISBOT: "LICENSE"}
 
-# Upstream kind -> ours. An upstream kind that is in neither table fails the build. None: too
-# broad to map (a "crawler" can be search or AI), so each name needs an entry in agents_manual.json.
+# Upstream kind -> ours. PostHog's search_crawler is a catch-all (Turnitin, job boards, lead
+# lists), so the real search engines are listed in agents_manual.json. An upstream kind that is in
+# neither table fails the build. None: too broad to map (a "crawler" can be search or AI), so each
+# name needs an entry in agents_manual.json.
 POSTHOG_KINDS = {
     "ai_assistant": "ai_agent", "ai_search": "ai_search", "ai_crawler": "ai_crawler",
-    "search_crawler": "search_crawler", "seo_crawler": "other_bot", "social_crawler": "other_bot",
+    "search_crawler": "other_bot", "seo_crawler": "other_bot", "social_crawler": "other_bot",
     "monitoring": "other_bot", "http_client": "other_bot", "headless_browser": "other_bot",
 }
 BOTSCENT_KINDS = {
@@ -98,7 +100,7 @@ def build_agents(robots: str, tokens: str, names: str, posthog: str) -> list[dic
     rows = [(*row, POSTHOG) for row in posthog_names(posthog)]
     rows += [(*row, BOTSCENT) for row in botscent_names(tokens, names)]
     rows += [(name, None, None, AI_ROBOTS) for name in json.loads(robots)]
-    rows += [("QuickStatusPing", None, None, "manual")]
+    rows += [(name, None, None, "manual") for name in MANUAL["add"]]
     agents: dict[str, dict] = {}
     unknown = []
     for match, kind, operator, source in rows:
@@ -114,7 +116,7 @@ def build_agents(robots: str, tokens: str, names: str, posthog: str) -> list[dic
         agents[key] = {
             "id": slug(key), "name": match.strip("/-"),
             "operator": None if operator == "Unknown" else operator, "kind": kind,
-            "match": match.lower(), "source": source,
+            "match": MANUAL["match"].get(key, match.lower()), "source": source,
         }
     if unknown:
         raise BuildError("no kind; add to agents_manual.json (kinds or skip): " + ", ".join(unknown))
@@ -140,7 +142,8 @@ def to_python(pattern: str) -> str:
 
 
 def build_prefilter(agents: list[dict]) -> dict:
-    """Lowercase substrings for edge recipes. A token that contains another one is left out."""
+    """Lowercase substrings for edge recipes; ^ means the user agent starts with it. A token that
+    contains another one is left out."""
     tokens: list[str] = []
     for token in sorted({*GENERIC_TOKENS, *(agent["match"] for agent in agents)}, key=lambda t: (len(t), t)):
         if not any(shorter in token for shorter in tokens):
@@ -157,7 +160,7 @@ def build() -> dict[Path, str]:
         fetch(AI_ROBOTS, "robots.json"), fetch(BOTSCENT, "registry/tokens.json"),
         fetch(BOTSCENT, "registry/names.json"), fetch(POSTHOG, POSTHOG_BOTS))
     generic = [to_python(pattern) for pattern in json.loads(fetch(ISBOT, "src/patterns.json"))
-               if pattern not in MANUAL["skip_generic"]]
+               if pattern not in MANUAL["skip_generic"]] + MANUAL["add_generic"]
     files = {
         "agents.json": dump({"sources": PINS, "agents": agents, "generic": generic}),
         "agents-prefilter.json": dump(build_prefilter(agents)),

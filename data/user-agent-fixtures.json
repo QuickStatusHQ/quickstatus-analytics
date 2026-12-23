@@ -39,7 +39,14 @@
   "Claude, desktop": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Claude/0.7.1 Chrome/130.0.0.0 Electron/33.0.0 Safari/537.36",
   "ChatGPT, desktop": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) ChatGPT/1.2024.332 Chrome/130.0.0.0 Electron/33.0.0 Safari/537.36",
   "Smart TV": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 7.0) AppleWebKit/537.36 (KHTML, like Gecko) 94.0.4606.31/7.0 TV Safari/537.36",
-  "Kindle": "Mozilla/5.0 (X11; U; Linux armv7l like Android; en-us) AppleWebKit/531.2+ (KHTML, like Gecko) Version/5.0 Safari/533.2+ Kindle/3.0+"
+  "Kindle": "Mozilla/5.0 (X11; U; Linux armv7l like Android; en-us) AppleWebKit/531.2+ (KHTML, like Gecko) Version/5.0 Safari/533.2+ Kindle/3.0+",
+  "Cốc Cốc, Windows": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.7830.5 CocCoc/148.0.141 Safari/537.36",
+  "WhatsApp app": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 WhatsApp/23.20.79",
+  "Codex, desktop": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.1 Chrome/142.0.0.0 Electron/39.0.0 Safari/537.36",
+  "OpenCode, desktop": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) OpenCode/1.0.0 Chrome/142.0.0.0 Electron/39.0.0 Safari/537.36",
+  "App named after a domain": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Example.com",
+  "WeChat, Android": "Mozilla/5.0 (Linux; Android 14; SM-S921B Build/UP1A.231005.007; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/126.0.6478.188 Mobile Safari/537.36 XWEB/1260117 MMWEBSDK/20240501 MMWEBID/1214 MicroMessenger/8.0.50.2701(0x2800325B) WeChat/arm64 Weixin NetType/WIFI Language/en ABI/arm64 Process/tools",
+  "Sogou, Android": "Mozilla/5.0 (Linux; Android 9; NX569J Build/PQ3A.190505.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/68.0.3440.106 Mobile Safari/537.36 AWP/2.0 SogouMSE,SogouMobileBrowser/5.21.8"
  },
  "bots": [
   {
@@ -131,6 +138,126 @@
    "kind": "other_bot",
    "id": "",
    "user_agent": "Mozilla/5.0 (compatible; NewThing-Bot/1.0; +https://example.com)"
+  },
+  {
+   "kind": "search_crawler",
+   "id": "coccocbot",
+   "user_agent": "Mozilla/5.0 (compatible; coccocbot-web/1.0; +http://help.coccoc.com/searchengine)"
+  },
+  {
+   "kind": "search_crawler",
+   "id": "duckduckbot",
+   "user_agent": "DuckDuckBot/1.1; (+http://duckduckgo.com/duckduckbot.html)"
+  },
+  {
+   "kind": "search_crawler",
+   "id": "yandexbot",
+   "user_agent": "Mozilla/5.0 (compatible; YandexBot/3.0; +http://yandex.com/bots)"
+  },
+  {
+   "kind": "search_crawler",
+   "id": "baiduspider",
+   "user_agent": "Mozilla/5.0 (compatible; Baiduspider/2.0; +http://www.baidu.com/search/spider.html)"
+  },
+  {
+   "kind": "search_crawler",
+   "id": "slurp",
+   "user_agent": "Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)"
+  },
+  {
+   "kind": "ai_agent",
+   "id": "codex",
+   "user_agent": "codex_cli_rs/0.46.0 (Mac OS 15.6.1; arm64) iTerm.app/3.5.14"
+  },
+  {
+   "kind": "ai_agent",
+   "id": "opencode",
+   "user_agent": "opencode/1.0.0"
+  },
+  {
+   "kind": "other_bot",
+   "id": "whatsapp",
+   "user_agent": "WhatsApp/2.23.20.0 A"
+  },
+  {
+   "kind": "other_bot",
+   "id": "googlemessages",
+   "user_agent": "GoogleMessages"
+  },
+  {
+   "kind": "other_bot",
+   "id": "facebookexternalhit",
+   "user_agent": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)"
+  },
+  {
+   "kind": "other_bot",
+   "id": "slackbot-linkexpanding",
+   "user_agent": "Slackbot-LinkExpanding 1.0 (+https://api.slack.com/robots)"
+  },
+  {
+   "kind": "other_bot",
+   "id": "telegrambot",
+   "user_agent": "TelegramBot (like TwitterBot)"
+  },
+  {
+   "kind": "other_bot",
+   "id": "discordbot",
+   "user_agent": "Mozilla/5.0 (compatible; Discordbot/2.0; +https://discordapp.com)"
+  },
+  {
+   "kind": "other_bot",
+   "id": "turnitin",
+   "user_agent": "Turnitin (https://bit.ly/2UvnfoQ)"
+  },
+  {
+   "kind": "other_bot",
+   "id": "adsbot-google",
+   "user_agent": "AdsBot-Google (+http://www.google.com/adsbot.html)"
+  },
+  {
+   "kind": "other_bot",
+   "id": "adsbot-google-mobile",
+   "user_agent": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36 (compatible; AdsBot-Google-Mobile; +http://www.google.com/mobile/adsbot.html)"
+  },
+  {
+   "kind": "other_bot",
+   "id": "mediapartners-google",
+   "user_agent": "Mediapartners-Google"
+  },
+  {
+   "kind": "other_bot",
+   "id": "python-requests",
+   "user_agent": "python-requests/2.32.3"
+  },
+  {
+   "kind": "other_bot",
+   "id": "go-http-client",
+   "user_agent": "Go-http-client/2.0"
+  },
+  {
+   "kind": "other_bot",
+   "id": "",
+   "user_agent": "Mozilla/5.0 (compatible; Embedly/0.2; +http://support.embed.ly/)"
+  },
+  {
+   "kind": "other_bot",
+   "id": "",
+   "user_agent": "Mozilla/5.0 (compatible; SomeUptime Monitor/2.0; +https://example.com)"
+  },
+  {
+   "kind": "other_bot",
+   "id": "lighthouse",
+   "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Chrome-Lighthouse"
+  },
+  {
+   "kind": "other_bot",
+   "id": "gtmetrix",
+   "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36 GTmetrix"
+  },
+  {
+   "kind": "other_bot",
+   "id": "bingpreview",
+   "user_agent": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/534+ (KHTML, like Gecko) BingPreview/1.0b"
   },
   {
    "kind": "other_bot",
