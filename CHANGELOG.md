@@ -40,3 +40,9 @@
   from a route handler instead of a rewrite, and answers `502`, uncached, when the script can't
   be fetched). The release workflow runs the
   tests in a separate job with a read-only token.
+- A visit with no referrer whose `utm_source` (or `ref` or `source`) is an AI assistant's host
+  (`chatgpt.com`) gets that assistant as its source, instead of counting as direct.
+- Bot and AI agent lists (`data/agents.json`, `data/agents-prefilter.json`), built by
+  `tools/build_agents.py` from pinned commits of ai.robots.txt, botscent, PostHog and isbot, with
+  their licenses in `data/licenses/`. `quickstatus_collector.agents.classify()` names the agent
+  behind a user agent. `POST /e` doesn't use it yet: bots are still only counted.

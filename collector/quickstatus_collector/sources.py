@@ -47,5 +47,12 @@ def source_for(host: str | None) -> str | None:
     return host
 
 
+def ai_source_for(utm_source: str | None) -> str | None:
+    """The AI assistant a `utm_source` names by its host (ChatGPT tags its links
+    `utm_source=chatgpt.com`, and its apps send no referrer)."""
+    name, ai = SOURCES.get(_strip(utm_source or ""), (None, False))
+    return name if ai else None
+
+
 def is_ai_source(name: str | None) -> bool:
     return bool(name) and name in AI_SOURCES

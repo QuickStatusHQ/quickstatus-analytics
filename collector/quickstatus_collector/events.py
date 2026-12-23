@@ -13,7 +13,7 @@ from dataclasses import dataclass
 from typing import Any
 from urllib.parse import parse_qs, urlsplit
 
-from .sources import source_for
+from .sources import ai_source_for, source_for
 
 PAGEVIEW = "pageview"
 ENGAGE = "engage"
@@ -271,7 +271,7 @@ def enrich(
         "host": host,
         "path": path,
         "ref": ref,
-        "source": source_for(ref) if ref else None,
+        "source": source_for(ref) if ref else ai_source_for(utm.get("source")),
         "utm": utm,
         "country": country,
         "region": region,

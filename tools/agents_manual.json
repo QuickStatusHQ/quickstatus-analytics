@@ -1,0 +1,692 @@
+{
+  "comment": "Hand-made part of data/agents.json. add: names no source has. kinds: names upstream gives no usable kind for, and corrections (they win over every source). match: what to look for when it isn't the name itself; ^ means only at the start of the user agent, because the rest of it can name an app people browse in. skip: upstream names left out, by reason. skip_generic: isbot patterns left out, because they match apps people browse in or are everyday words an app name can contain. add_generic: words POST /e filters today that isbot has no pattern for.",
+  "add": [
+    "coccocbot",
+    "QuickStatusPing"
+  ],
+  "kinds": {
+    "360Spider": {
+      "kind": "search_crawler",
+      "operator": "Qihoo 360"
+    },
+    "AddSearchBot": {
+      "kind": "other_bot",
+      "operator": "AddSearch"
+    },
+    "adidxbot": {
+      "kind": "other_bot",
+      "operator": "Microsoft"
+    },
+    "AdsBot-Google-Mobile": {
+      "kind": "other_bot",
+      "operator": "Google"
+    },
+    "Agent-NovaAct": {
+      "kind": "ai_agent",
+      "operator": "Amazon"
+    },
+    "AgentDataBot": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "AI2Bot-DeepResearchEval": {
+      "kind": "ai_crawler",
+      "operator": "Ai2"
+    },
+    "Ai2Bot-Dolma": {
+      "kind": "ai_crawler",
+      "operator": "Ai2"
+    },
+    "aiHitBot": {
+      "kind": "ai_crawler",
+      "operator": "aiHit"
+    },
+    "AmazonBuyForMe": {
+      "kind": "ai_agent",
+      "operator": "Amazon"
+    },
+    "Andibot": {
+      "kind": "ai_search",
+      "operator": "Andi"
+    },
+    "ApifyBot": {
+      "kind": "ai_crawler",
+      "operator": "Apify"
+    },
+    "ApifyWebsiteContentCrawler": {
+      "kind": "ai_crawler",
+      "operator": "Apify"
+    },
+    "APIs-Google": {
+      "kind": "other_bot",
+      "operator": "Google"
+    },
+    "Applebot": {
+      "kind": "search_crawler",
+      "operator": "Apple"
+    },
+    "Aranet-SearchBot": {
+      "kind": "ai_search",
+      "operator": null
+    },
+    "Awario": {
+      "kind": "other_bot",
+      "operator": "Awario"
+    },
+    "Baiduspider": {
+      "kind": "search_crawler",
+      "operator": "Baidu"
+    },
+    "bedrockbot": {
+      "kind": "ai_crawler",
+      "operator": "Amazon"
+    },
+    "bingbot": {
+      "kind": "search_crawler",
+      "operator": "Microsoft"
+    },
+    "BingVideoPreview": {
+      "kind": "other_bot",
+      "operator": "Microsoft"
+    },
+    "BixelBot": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "Bravebot": {
+      "kind": "search_crawler",
+      "operator": "Brave"
+    },
+    "BuddyBot": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "Channel3Bot": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "ChatGLM-Spider": {
+      "kind": "ai_crawler",
+      "operator": "Zhipu AI"
+    },
+    "ChatGPT Agent": {
+      "kind": "ai_agent",
+      "operator": "OpenAI"
+    },
+    "ClarityBot": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "Claude-Agent": {
+      "kind": "ai_agent",
+      "operator": "Anthropic"
+    },
+    "Claude-Code": {
+      "kind": "ai_agent",
+      "operator": "Anthropic"
+    },
+    "CledaraBot": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "CloudflareBrowserRenderingCrawler": {
+      "kind": "ai_agent",
+      "operator": "Cloudflare"
+    },
+    "coccocbot": {
+      "kind": "search_crawler",
+      "operator": "Cốc Cốc"
+    },
+    "Codex": {
+      "kind": "ai_agent",
+      "operator": "OpenAI"
+    },
+    "cohere-training-data-crawler": {
+      "kind": "ai_crawler",
+      "operator": "Cohere"
+    },
+    "Cotoyogi": {
+      "kind": "ai_crawler",
+      "operator": "ROIS"
+    },
+    "CragCrawler": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "Crawlspace": {
+      "kind": "ai_crawler",
+      "operator": "Crawlspace"
+    },
+    "Datenbank Crawler": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "DeepSeekBot": {
+      "kind": "ai_crawler",
+      "operator": "DeepSeek"
+    },
+    "Diffbot-User": {
+      "kind": "ai_agent",
+      "operator": "Diffbot"
+    },
+    "DoubaoBot": {
+      "kind": "ai_crawler",
+      "operator": "ByteDance"
+    },
+    "DuckDuckBot": {
+      "kind": "search_crawler",
+      "operator": "DuckDuckGo"
+    },
+    "Echobot Bot": {
+      "kind": "other_bot",
+      "operator": "Echobox"
+    },
+    "EchoboxBot": {
+      "kind": "other_bot",
+      "operator": "Echobox"
+    },
+    "ElevenlabsBot": {
+      "kind": "ai_crawler",
+      "operator": "ElevenLabs"
+    },
+    "ERNIEBot": {
+      "kind": "ai_crawler",
+      "operator": "Baidu"
+    },
+    "ExaBot": {
+      "kind": "ai_search",
+      "operator": "Exa"
+    },
+    "ExaSearchBot": {
+      "kind": "ai_search",
+      "operator": "Exa"
+    },
+    "ExaUser": {
+      "kind": "ai_agent",
+      "operator": "Exa"
+    },
+    "Factset_spyderbot": {
+      "kind": "ai_crawler",
+      "operator": "FactSet"
+    },
+    "FreeSerpAIBot": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "FriendlyCrawler": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "GeistHaus-PageFetcher": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "GeneralRetrievalBot": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "Google-CWS": {
+      "kind": "other_bot",
+      "operator": "Google"
+    },
+    "Google-Firebase": {
+      "kind": "ai_agent",
+      "operator": "Google"
+    },
+    "Google-Gemini-CLI": {
+      "kind": "ai_agent",
+      "operator": "Google"
+    },
+    "Google-GeminiNotebook": {
+      "kind": "ai_agent",
+      "operator": "Google"
+    },
+    "Google-Pinpoint": {
+      "kind": "ai_agent",
+      "operator": "Google"
+    },
+    "Google-Site-Verification": {
+      "kind": "other_bot",
+      "operator": "Google"
+    },
+    "Googlebot": {
+      "kind": "search_crawler",
+      "operator": "Google"
+    },
+    "Googlebot-Image": {
+      "kind": "search_crawler",
+      "operator": "Google"
+    },
+    "Googlebot-Video": {
+      "kind": "search_crawler",
+      "operator": "Google"
+    },
+    "GoogleOther-Image": {
+      "kind": "ai_crawler",
+      "operator": "Google"
+    },
+    "GoogleOther-Video": {
+      "kind": "ai_crawler",
+      "operator": "Google"
+    },
+    "GoogleProducer": {
+      "kind": "other_bot",
+      "operator": "Google"
+    },
+    "Grok Bot": {
+      "kind": "ai_agent",
+      "operator": "xAI"
+    },
+    "GrokBot": {
+      "kind": "ai_crawler",
+      "operator": "xAI"
+    },
+    "Haiku-SearchBot": {
+      "kind": "ai_search",
+      "operator": null
+    },
+    "HarkBot": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "HenkBot": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "iAskBot": {
+      "kind": "ai_search",
+      "operator": "iAsk"
+    },
+    "iaskspider": {
+      "kind": "ai_search",
+      "operator": "iAsk"
+    },
+    "ibou-search": {
+      "kind": "search_crawler",
+      "operator": "Ibou"
+    },
+    "IbouBot": {
+      "kind": "search_crawler",
+      "operator": "Ibou"
+    },
+    "ICC-Crawler": {
+      "kind": "ai_crawler",
+      "operator": "NICT"
+    },
+    "imageSpider": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "ISSCyberRiskCrawler": {
+      "kind": "ai_crawler",
+      "operator": "ISS"
+    },
+    "iTMS": {
+      "kind": "other_bot",
+      "operator": "Apple"
+    },
+    "Kagibot": {
+      "kind": "search_crawler",
+      "operator": "Kagi"
+    },
+    "KakaoBot": {
+      "kind": "search_crawler",
+      "operator": "Kakao"
+    },
+    "Kangaroo Bot": {
+      "kind": "ai_crawler",
+      "operator": "Kangaroo LLM"
+    },
+    "Kimi-Agent": {
+      "kind": "ai_agent",
+      "operator": "Moonshot AI"
+    },
+    "Kimi-SearchBot": {
+      "kind": "ai_search",
+      "operator": "Moonshot AI"
+    },
+    "Kimi-User": {
+      "kind": "ai_agent",
+      "operator": "Moonshot AI"
+    },
+    "KimiBot": {
+      "kind": "ai_crawler",
+      "operator": "Moonshot AI"
+    },
+    "KlaviyoAIBot": {
+      "kind": "ai_crawler",
+      "operator": "Klaviyo"
+    },
+    "KunatoCrawler": {
+      "kind": "ai_crawler",
+      "operator": "Kunato"
+    },
+    "LAIONDownloader": {
+      "kind": "ai_crawler",
+      "operator": "LAION"
+    },
+    "Liner-User": {
+      "kind": "ai_agent",
+      "operator": "Liner"
+    },
+    "LinerBot": {
+      "kind": "ai_search",
+      "operator": "Liner"
+    },
+    "Linguee Bot": {
+      "kind": "other_bot",
+      "operator": "DeepL"
+    },
+    "Mediapartners-Google": {
+      "kind": "other_bot",
+      "operator": "Google"
+    },
+    "meta-webindexer": {
+      "kind": "ai_search",
+      "operator": "Meta"
+    },
+    "MiniMaxAgent": {
+      "kind": "ai_agent",
+      "operator": "MiniMax"
+    },
+    "MistralAI-Training": {
+      "kind": "ai_crawler",
+      "operator": "Mistral AI"
+    },
+    "MojeekBot": {
+      "kind": "search_crawler",
+      "operator": "Mojeek"
+    },
+    "MoonshotBot": {
+      "kind": "ai_crawler",
+      "operator": "Moonshot AI"
+    },
+    "Mozilla-Tabstack": {
+      "kind": "ai_agent",
+      "operator": "Mozilla"
+    },
+    "mwmbl": {
+      "kind": "search_crawler",
+      "operator": "Mwmbl"
+    },
+    "MyCentralAIScraperBot": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "netEstate Imprint Crawler": {
+      "kind": "ai_crawler",
+      "operator": "netEstate"
+    },
+    "NovaAct": {
+      "kind": "ai_agent",
+      "operator": "Amazon"
+    },
+    "OAI-AdsBot": {
+      "kind": "other_bot",
+      "operator": "OpenAI"
+    },
+    "omgilibot": {
+      "kind": "ai_crawler",
+      "operator": "Webz.io"
+    },
+    "opencode": {
+      "kind": "ai_agent",
+      "operator": "opencode"
+    },
+    "PanguBot": {
+      "kind": "ai_crawler",
+      "operator": "Huawei"
+    },
+    "Panscient": {
+      "kind": "ai_crawler",
+      "operator": "Panscient"
+    },
+    "PetalBot": {
+      "kind": "search_crawler",
+      "operator": "Huawei"
+    },
+    "Poggio-Citations": {
+      "kind": "ai_crawler",
+      "operator": "Poggio"
+    },
+    "Poseidon Research Crawler": {
+      "kind": "ai_crawler",
+      "operator": "Poseidon Research"
+    },
+    "QualifiedBot": {
+      "kind": "ai_crawler",
+      "operator": "Qualified"
+    },
+    "Querit-SearchBot": {
+      "kind": "ai_search",
+      "operator": null
+    },
+    "QueritBot": {
+      "kind": "ai_search",
+      "operator": null
+    },
+    "QuickStatusPing": {
+      "kind": "other_bot",
+      "operator": "QuickStatus.dev"
+    },
+    "QuillBot": {
+      "kind": "ai_crawler",
+      "operator": "QuillBot"
+    },
+    "Qwantbot": {
+      "kind": "search_crawler",
+      "operator": "Qwant"
+    },
+    "QwenBot": {
+      "kind": "ai_crawler",
+      "operator": "Alibaba"
+    },
+    "Seekport": {
+      "kind": "search_crawler",
+      "operator": null
+    },
+    "SemrushBot-OCOB": {
+      "kind": "other_bot",
+      "operator": "Semrush"
+    },
+    "SemrushBot-SWA": {
+      "kind": "other_bot",
+      "operator": "Semrush"
+    },
+    "SeznamBot": {
+      "kind": "search_crawler",
+      "operator": "Seznam"
+    },
+    "Sidetrade indexer bot": {
+      "kind": "ai_crawler",
+      "operator": "Sidetrade"
+    },
+    "Slurp": {
+      "kind": "search_crawler",
+      "operator": "Yahoo"
+    },
+    "Sofya-User": {
+      "kind": "ai_agent",
+      "operator": null
+    },
+    "Sogou web spider": {
+      "kind": "search_crawler",
+      "operator": "Sogou"
+    },
+    "Terra Cotta": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "TerraCotta": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "Thinkbot": {
+      "kind": "ai_search",
+      "operator": null
+    },
+    "TongyiBot": {
+      "kind": "ai_crawler",
+      "operator": "Alibaba"
+    },
+    "TwinAgent": {
+      "kind": "ai_agent",
+      "operator": null
+    },
+    "WARDBot": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "wpbot": {
+      "kind": "ai_crawler",
+      "operator": null
+    },
+    "WRTNBot": {
+      "kind": "ai_crawler",
+      "operator": "Wrtn"
+    },
+    "xAI-Grok": {
+      "kind": "ai_crawler",
+      "operator": "xAI"
+    },
+    "YandexAdditional": {
+      "kind": "ai_crawler",
+      "operator": "Yandex"
+    },
+    "YandexAdditionalBot": {
+      "kind": "ai_crawler",
+      "operator": "Yandex"
+    },
+    "YandexBot": {
+      "kind": "search_crawler",
+      "operator": "Yandex"
+    },
+    "YandexRenderResourcesBot": {
+      "kind": "search_crawler",
+      "operator": "Yandex"
+    },
+    "YandexUserproxy": {
+      "kind": "other_bot",
+      "operator": "Yandex"
+    },
+    "Yeti": {
+      "kind": "search_crawler",
+      "operator": "Naver"
+    },
+    "YiBot": {
+      "kind": "ai_crawler",
+      "operator": "01.AI"
+    },
+    "YisouSpider": {
+      "kind": "search_crawler",
+      "operator": "Yisou"
+    },
+    "YiyanBot": {
+      "kind": "ai_crawler",
+      "operator": "Baidu"
+    },
+    "ZanistaBot": {
+      "kind": "ai_crawler",
+      "operator": "Zanista"
+    }
+  },
+  "match": {
+    "codex": "^codex",
+    "googlemessages": "googlemessages",
+    "opencode": "^opencode",
+    "whatsapp": "^whatsapp"
+  },
+  "skip": {
+    "robots.txt tokens, never sent as a user agent": [
+      "__usage_ai-training",
+      "Google-Extended",
+      "Applebot-Extended",
+      "Webzio-Extended"
+    ],
+    "also in the user agent of apps people browse in": [
+      "Viber",
+      "Pinterest",
+      "Bluesky",
+      "Asana",
+      "Blackboard",
+      "Cursor",
+      "GrokAppAndroid",
+      "GitHubCopilot",
+      "desktop.hog.dev",
+      "mobile.hog.dev",
+      "agent.hog.dev",
+      "cloud.hog.dev",
+      "coccoc"
+    ],
+    "plain words, too likely to match something else": [
+      "AGI Agent",
+      "AgentTimes",
+      "Anomura",
+      "bigsur.ai",
+      "CartAI Agentic Commerce",
+      "CloudVertexBot",
+      "Code",
+      "Dot",
+      "HatchFeed",
+      "Hunyuan",
+      "Instinct",
+      "LCC",
+      "Muse",
+      "nbot",
+      "newsai",
+      "NotebookLM",
+      "OpenAI",
+      "Operator",
+      "Payhawk Invoice Fetching Agent",
+      "panscient.com",
+      "quillbot.com",
+      "Scout",
+      "Spider",
+      "SunriseTranscriptionReach",
+      "Trae",
+      "UseAI",
+      "YaK",
+      "oast",
+      "charlotte",
+      "node",
+      "Ruby"
+    ],
+    "covered by the same name without a version": [
+      "Brightbot 1.0",
+      "MistralAI-User/1.0",
+      "iaskspider/2.0"
+    ],
+    "the shape of a user agent, not a name": [
+      ") AppleWebKit/537.36 Chrome/"
+    ]
+  },
+  "skip_generic": [
+    "cursor/",
+    "sogou",
+    "\\.com\\b",
+    "(?:^|[^g])news(?!sapphire)",
+    "advisor",
+    "capture",
+    "catch",
+    "discovery",
+    "download",
+    "feed",
+    "insight",
+    "library",
+    "measure",
+    "optimize",
+    "radar",
+    "rss\\b",
+    "server",
+    "tools",
+    "url"
+  ],
+  "add_generic": [
+    "uptime",
+    "quickstatus",
+    "python",
+    "libwww",
+    "embedly",
+    "feedfetcher"
+  ]
+}
