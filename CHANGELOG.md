@@ -46,3 +46,7 @@
   `tools/build_agents.py` from pinned commits of ai.robots.txt, botscent, PostHog and isbot, with
   their licenses in `data/licenses/`. `quickstatus_collector.agents.classify()` names the agent
   behind a user agent. `POST /e` doesn't use it yet: bots are still only counted.
+- `POST /a` takes page requests by AI agents and bots from a site's own server or CDN, and
+  `GET /a/prefilter.json` serves the list that says which requests to report. Only the agent's
+  name and the page go on the queue. **PRIVACY.md changes with it:** see "AI agents and bots" for
+  what is sent and kept.

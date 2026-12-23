@@ -1,7 +1,8 @@
 """The collector: `POST /e` answers 202 at once, drops bots, turns the beacon into a queue
 message with `events.enrich()` and buffers it; a background task sends the buffer every second.
+`POST /a` does the same for the agent and bot requests an edge recipe reports (agent_hits.py).
 
-The IP address and user agent are used in memory in `collect()` and nowhere else. They are not
+The IP address and user agent are used in memory in `collect()` and `collect_agents()` and nowhere else. They are not
 in the queue message, not stored, and not logged (uvicorn's access log is switched off at
 startup, because it would print the client address).
 
@@ -21,17 +22,21 @@ import secrets
 import time
 from contextlib import asynccontextmanager
 from datetime import UTC, date, datetime
+from pathlib import Path
 from typing import Any, Awaitable, Callable
 
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse, Response
 
-from .events import BeaconError, enrich, is_bot, parse_beacon
+from . import agent_hits
+from .events import PUBLIC_ID_RE, BeaconError, enrich, is_bot, parse_beacon
 from .geo import EMPTY, Geo
 
 log = logging.getLogger("quickstatus_collector")
 
 BODY_MAX = 4 * 1024
+AGENT_BODY_MAX = 128 * 1024
+PREFILTER = Path(__file__).with_name("agents-prefilter.json").read_bytes()
 FLUSH_SECONDS = 1.0
 FLUSH_AT = 500
 BUFFER_MAX = 20_000
@@ -161,17 +166,17 @@ class IpLimiter:
             self.hits.pop(key, None)
         return window
 
-    def ok(self, key: str) -> bool:
-        """Would one more request be allowed? Records nothing."""
-        return len(self._window(key, time.monotonic())) < self.limit
+    def ok(self, key: str, count: int = 1) -> bool:
+        """Would `count` more requests be allowed? Records nothing."""
+        return len(self._window(key, time.monotonic())) + count <= self.limit
 
-    def add(self, key: str) -> None:
-        self.hits.setdefault(key, []).append(time.monotonic())
+    def add(self, key: str, count: int = 1) -> None:
+        self.hits.setdefault(key, []).extend([time.monotonic()] * count)
 
-    def allow(self, key: str) -> bool:
-        if not self.ok(key):
+    def allow(self, key: str, count: int = 1) -> bool:
+        if not self.ok(key, count):
             return False
-        self.add(key)
+        self.add(key, count)
         return True
 
 
@@ -248,6 +253,8 @@ class Collector:
         self.limiter = IpLimiter()
         self.proxy_limiter = IpLimiter(PROXY_IP_LIMIT)
         self.edge_limiter = IpLimiter(PROXY_EDGE_LIMIT)
+        # Its own, so a crawl can't use up the limit of the page views from the same proxy address.
+        self.agent_limiter = IpLimiter(PROXY_IP_LIMIT)
         self._flush_lock = asyncio.Lock()
         self._flush_task: asyncio.Task | None = None
 
@@ -274,8 +281,46 @@ class Collector:
             await asyncio.sleep(FLUSH_SECONDS)
             await self.flush_once()
 
+    def _flush_if_full(self) -> None:
+        if len(self.buffer.items) >= FLUSH_AT and (self._flush_task is None or self._flush_task.done()):
+            self._flush_task = asyncio.create_task(self.flush_once())
+
+    async def collect_agents(self, request: Request) -> Response:
+        """No CORS headers: only servers call this, and the key must never be in a page."""
+        site = request.headers.get("x-qs-site") or ""
+        key = (request.headers.get("x-qs-key") or "").strip()
+        if not key:
+            return JSONResponse({"detail": "X-QS-Key is required"}, status_code=401)
+        if not PUBLIC_ID_RE.match(site):
+            return JSONResponse({"detail": "X-QS-Site must be a site id"}, status_code=400)
+        body = await _read_body(request, AGENT_BODY_MAX)
+        if body is None:
+            return JSONResponse({"detail": "body too large"}, status_code=413)
+        try:
+            hits = agent_hits.parse_hits(json.loads(body))
+        except RecursionError:
+            return JSONResponse({"detail": "body must be a JSON list of objects"}, status_code=400)
+        except ValueError as exc:
+            return JSONResponse({"detail": str(exc)[:200]}, status_code=400)
+        if len(hits) > agent_hits.HITS_MAX:
+            return JSONResponse({"detail": f"at most {agent_hits.HITS_MAX} hits a request"}, status_code=413)
+        if not hits:
+            return Response(status_code=202)
+        if not self.agent_limiter.allow(f"{limit_key(edge_ip(request))} {site}", len(hits)):
+            return Response(status_code=429)
+        ts_ms = int(datetime.now(UTC).timestamp() * 1000)
+        for hit in hits:
+            item = agent_hits.message(hit, site=site, key=key, ts_ms=ts_ms)
+            if item is not None:
+                self.buffer.add(item)
+        signed = sum(agent_hits.is_signed(hit) for hit in hits)
+        if signed:
+            log.info("%d of %d agent hits carried signature headers", signed, len(hits))
+        self._flush_if_full()
+        return Response(status_code=202)
+
     async def collect(self, request: Request) -> Response:
-        body = await _read_body(request)
+        body = await _read_body(request, BODY_MAX)
         if body is None:
             return JSONResponse({"detail": "body too large"}, status_code=413, headers=CORS)
         try:
@@ -315,19 +360,18 @@ class Collector:
             return Response(status_code=202, headers=CORS)
         salt = await self.salt(now)
         self.buffer.add(enrich(beacon, ip=ip, user_agent=user_agent, salt=salt, ts_ms=ts_ms, geo=self.geo(ip)))
-        if len(self.buffer.items) >= FLUSH_AT and (self._flush_task is None or self._flush_task.done()):
-            self._flush_task = asyncio.create_task(self.flush_once())
+        self._flush_if_full()
         return Response(status_code=202, headers=CORS)
 
 
-async def _read_body(request: Request) -> bytes | None:
+async def _read_body(request: Request, max_bytes: int) -> bytes | None:
     declared = request.headers.get("content-length")
-    if declared and declared.isdigit() and int(declared) > BODY_MAX:
+    if declared and declared.isdigit() and int(declared) > max_bytes:
         return None
     raw = bytearray()
     async for chunk in request.stream():
         raw.extend(chunk)
-        if len(raw) > BODY_MAX:
+        if len(raw) > max_bytes:
             return None
     return bytes(raw)
 
@@ -351,6 +395,14 @@ def create_app(collector: Collector, *, title: str = "QuickStatus.dev collector"
         if request.method == "OPTIONS":
             return Response(status_code=204, headers=CORS)
         return await collector.collect(request)
+
+    @app.post("/a")
+    async def collect_agents(request: Request) -> Response:
+        return await collector.collect_agents(request)
+
+    @app.get("/a/prefilter.json")
+    async def prefilter() -> Response:
+        return Response(PREFILTER, media_type="application/json", headers={"Cache-Control": "public, max-age=86400"})
 
     @app.get("/health")
     async def health() -> dict:

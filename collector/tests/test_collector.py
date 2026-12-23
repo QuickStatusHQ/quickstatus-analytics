@@ -31,6 +31,14 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML,
 IP = "198.51.100.7"
 
 
+AGENT_HEADERS = {"X-QS-Site": "k3x9mpq2wa", "X-QS-Key": "a-site-key", "X-Forwarded-For": "203.0.113.9"}
+
+
+def agent_hit(user_agent="Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ChatGPT-User/1.0; +https://openai.com/bot)",
+              url="https://www.example.com/docs?token=secret#part", **extra) -> dict:
+    return {"url": url, "user_agent": user_agent, "ip": IP, **extra}
+
+
 def from_spec(salt: bytes, site: str, ip: str, user_agent: str) -> bytes:
     """PRIVACY.md, written out independently of the package."""
     data = b""
@@ -191,12 +199,16 @@ async def test_no_log_line_holds_the_client_ip(collector, caplog):
                 content=json.dumps({"s": "k3x9mpq2wa", "u": "https://example.com/"}),
                 headers={"user-agent": UA, "x-forwarded-for": IP},
             )
-        assert response.status_code == 202
+            agents = await client.post(
+                f"http://127.0.0.1:{port}/a", json=[agent_hit(signature="sig1=:c2VjcmV0:")], headers=AGENT_HEADERS)
+        assert response.status_code == agents.status_code == 202
         server_side = [r for r in caplog.records if not r.name.startswith(("httpx", "httpcore"))]
         logged = "\n".join(f"{r.name} {r.getMessage()} {r.args}" for r in server_side)
         assert IP not in logged and "Mozilla" not in logged, logged
         await collector.flush_once()
-        assert IP not in json.dumps(collector.sent) and "Mozilla" not in json.dumps(collector.sent)
+        for kept in (logged, json.dumps(collector.sent)):
+            assert not any(text in kept for text in (IP, "Mozilla", "c2VjcmV0", AGENT_HEADERS["X-QS-Key"]))
+        assert len(collector.sent[0]) == 2
     finally:
         access.removeHandler(caplog.handler)
         server.should_exit = True
@@ -404,3 +416,76 @@ def test_proxy_recipes_drop_cookies_on_both_routes(name):
     """The script route too: a session cookie has no business at quickstatus.dev."""
     text = (REPO / "examples" / name).read_text()
     assert text.lower().count("cookie") >= 2 and text.lower().count("authorization") >= 2
+
+
+# --- POST /a: agent hits from an edge recipe --------------------------------------------------
+
+
+def test_an_agent_hit_becomes_a_message_with_its_name_and_page_only(collector):
+    with TestClient(create_app(collector)) as client:
+        assert client.post("/a", json=[agent_hit(signature="s", future_field=1)], headers=AGENT_HEADERS).status_code == 202
+        (item,) = collector.buffer.items
+    assert isinstance(item.pop("ts"), int)
+    assert item == {
+        "site": "k3x9mpq2wa", "host": "www.example.com", "path": "/docs", "agent": "chatgpt-user", "bucket": "ai_agent",
+        "confidence": "likely", "key": hashlib.sha256(b"a-site-key").hexdigest(),
+    }
+
+
+def test_agent_hits_drop_people_and_keep_bots_no_list_names(collector):
+    hits = [agent_hit(UA), agent_hit("Mozilla/5.0 (compatible; NewThing-Bot/1.0; +https://example.com)")]
+    with TestClient(create_app(collector)) as client:
+        assert client.post("/a", json=[agent_hit(UA)], headers=AGENT_HEADERS).status_code == 202
+        assert client.post("/a", json=[], headers=AGENT_HEADERS).status_code == 202
+        assert not collector.buffer.items
+        assert client.post("/a", json=hits, headers=AGENT_HEADERS).status_code == 202
+        (item,) = collector.buffer.items
+    assert (item["agent"], item["bucket"]) == ("", "other_bot")
+
+
+@pytest.mark.parametrize(("status", "body", "headers"), [
+    (401, [agent_hit()], {"X-QS-Key": ""}),
+    (401, [agent_hit()], {"X-QS-Key": "  "}),
+    (400, [agent_hit()], {"X-QS-Site": "NOT A SITE"}),
+    (400, agent_hit(), {}),
+    (400, ["x"], {}),
+    (400, [agent_hit(), {"url": "https://example.com/"}], {}),
+    (400, [agent_hit(url="ftp://example.com/")], {}),
+    (400, [agent_hit(url="https://[bad/")], {}),
+    (400, [agent_hit(url="https://example.com/\x00")], {}),
+    (413, [agent_hit()] * 51, {}),
+    (413, [agent_hit("x" * 200_000)], {}),
+])
+def test_a_refused_agent_request_queues_nothing(collector, status, body, headers):
+    with TestClient(create_app(collector)) as client:
+        assert client.post("/a", json=body, headers={**AGENT_HEADERS, **headers}).status_code == status
+        for broken in ("", "{", "[" * 4000):
+            assert client.post("/a", content=broken, headers=AGENT_HEADERS).status_code == 400
+        assert not collector.buffer.items
+
+
+def test_agent_hits_are_limited_by_hits_and_never_use_up_the_page_view_limits(collector):
+    beacon = json.dumps({"s": "k3x9mpq2wa", "u": "https://example.com/", "w": 1440})
+    with TestClient(create_app(collector)) as client:
+        def post(site="k3x9mpq2wa", hits=50):
+            return client.post("/a", json=[agent_hit()] * hits, headers={**AGENT_HEADERS, "X-QS-Site": site}).status_code
+
+        assert [post() for _ in range(PROXY_IP_LIMIT // 50)] == [202] * (PROXY_IP_LIMIT // 50)
+        assert post(hits=1) == 429 and post(site="othersite01") == 202
+        assert client.post("/e", content=beacon, headers={
+            "user-agent": UA, "x-qs-proxy": "1", "x-forwarded-for": f"{IP}, 203.0.113.9"}).status_code == 202
+
+
+def test_pages_cannot_call_the_agent_route(collector):
+    """The key must stay on a server, so a browser gets no CORS permission."""
+    with TestClient(create_app(collector)) as client:
+        response = client.post("/a", json=[agent_hit()], headers={**AGENT_HEADERS, "Origin": "https://example.com"})
+        assert "access-control-allow-origin" not in response.headers
+        assert client.options("/a").status_code == 405
+
+
+def test_the_prefilter_is_served_with_a_one_day_cache(collector):
+    with TestClient(create_app(collector)) as client:
+        response = client.get("/a/prefilter.json")
+    assert response.json() == json.loads((REPO / "data" / "agents-prefilter.json").read_text())
+    assert response.headers["cache-control"] == "public, max-age=86400"
