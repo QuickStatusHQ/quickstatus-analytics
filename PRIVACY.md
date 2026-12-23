@@ -13,6 +13,8 @@ The collector that receives it, the only server code that sees an IP address or 
   anonymous id, a country/region/city, and a browser, OS and device name. They are then
   discarded. They are never written to the queue, the database or logs (the web server's access
   log is switched off, because it would print the client address).
+- If the site owner reports AI agents and bots from their server or CDN, the same holds for the
+  addresses and user agents of those requests: see [AI agents and bots](#ai-agents-and-bots).
 - The anonymous id changes every day and can't be linked across days, because the salt that
   makes it is deleted after two days.
 - The URL query is reduced in the browser to `utm_*`, `ref` and `source` before anything is
@@ -69,16 +71,40 @@ referrer URL), source name (from the referrer host, or, when there is no referre
 device type, OS, browser, and for custom events a value and currency. See `schema/` and
 PAYLOAD.md for the browser side.
 
-## Bots
+## AI agents and bots
 
-Requests whose user agent looks automated (crawlers, previews, HTTP libraries, headless
-browsers, uptime monitors) are counted as a number per site per day and nothing else is kept.
+**From the script.** When a browser that runs our script has a user agent that looks automated
+(crawlers, previews, HTTP libraries, headless browsers, uptime monitors), it is counted as a
+number per site per day and nothing else is kept.
+
+**From an edge recipe, if the site owner installs one.** Most agents never run a script, so the
+site's own server or CDN can report their page requests to `POST /a`:
+
+- It reports a request only when its user agent matches a public list of bot names and words
+  ([`data/agents-prefilter.json`](data/agents-prefilter.json)). A request from an ordinary browser
+  doesn't match and is not reported.
+- For each reported request it sends the page URL without its query, the user agent, the IP address,
+  and the `Signature`, `Signature-Input` and `Signature-Agent` headers if the agent sent them.
+- The collector uses the user agent to find the agent's name in
+  [`data/agents.json`](data/agents.json). If it turns out to be a person's browser or app, nothing
+  is counted. The IP address and signatures are not used today; they are sent so that a later
+  version can check that an agent is who it says it is.
+- The IP address, user agent and signatures are then discarded. Like a visitor's, they are never
+  written to the queue, the database or logs. We log how many requests carried a signature, not
+  the signatures.
+
+What is kept is a count per site, day, page path (without query and fragment), agent name, kind of
+agent (such as AI agent, AI crawler or search engine) and how sure we are of the name. There is no
+row per request, no time of day and no visitor id. After 90 days the paths are removed and only the
+day's count per agent is left. On a day with very many different pages, some are counted without
+their path.
 
 ## Retention
 
 Raw events and sessions are kept for at most 90 days (deleted by dropping whole days), and less
 on plans with shorter retention. Daily totals per page, referrer, country and so on are kept for
-the plan's retention. Deleting a site deletes its events, sessions and totals.
+the plan's retention, and so are the counts of AI agents and bots from edge recipes (their page
+paths for at most 90 days). Deleting a site deletes its events, sessions, totals and agent counts.
 
 ## Where it runs
 

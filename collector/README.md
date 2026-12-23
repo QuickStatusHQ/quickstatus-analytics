@@ -1,8 +1,8 @@
 # quickstatus-collector
 
-The part of QuickStatus.dev analytics that receives `POST /e` from `qs.js`. It is the only
-server code that sees a visitor's IP address or user agent, and it is what QuickStatus.dev runs,
-unmodified.
+The part of QuickStatus.dev analytics that receives `POST /e` from `qs.js`, and `POST /a` from
+edge recipes. It is the only server code that sees a visitor's IP address or user agent, and it
+is what QuickStatus.dev runs, unmodified.
 
 What happens to a request, in order (`quickstatus_collector/app.py`, `Collector.collect`):
 
@@ -41,7 +41,32 @@ app = create_app(Collector(salt=DailySalt(load_salt).get, send=send_to_queue, ge
 [`tools/build_agents.py`](../tools/build_agents.py) from the upstream commits in
 `tools/agents_pins.json`, plus `tools/agents_manual.json`; don't edit them by hand. A `match` or
 prefilter token that begins with `^` counts only at the start of the user agent. `POST /e`
-doesn't use it yet.
+doesn't use it yet; `POST /a` does.
+
+## Agent hits
+
+`POST /a` (`agent_hits.py`) takes page requests that a site's own server or CDN saw, because most
+agents never run `qs.js`. `GET /a/prefilter.json` is the list that says which ones to report. Call
+it from a server only: the key is a secret.
+
+```http
+POST /a
+X-QS-Site: k3x9mpq2wa
+X-QS-Key: the site's key
+Content-Type: application/json
+
+[{"url": "https://example.com/pricing", "user_agent": "Mozilla/5.0 (compatible; GPTBot/1.2; …)",
+  "ip": "203.0.113.7", "signature": "…", "signature_input": "…", "signature_agent": "…"}]
+```
+
+- `url` and `user_agent` are required. Leave the query out of `url`; the collector drops it anyway. `ip` and the `signature` fields (the request headers of the
+  same names) are optional, text or `null`, and not used yet. Unknown fields are ignored.
+- At most 50 hits and 128 KB a request (`413`), and 600 hits in 10 seconds per sender and site,
+  5,000 per sender across sites (`429`). A missing key is `401`, a malformed body or site id `400`.
+- `202` means accepted, not counted: a person's user agent is dropped, and a wrong key is only
+  noticed by the service that reads the queue, because the collector has no database.
+- The queue message holds `site`, `ts`, `host`, `path`, `agent` (empty for a bot no list names),
+  `bucket` (the kind), `confidence` and `key` (the key's SHA-256).
 
 Tests: `pip install -e '.[test]' && pytest`. They check the visitor id against
 [`data/visitor-id-vectors.json`](../data/visitor-id-vectors.json) and an independent
