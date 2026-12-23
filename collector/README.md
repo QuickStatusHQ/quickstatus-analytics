@@ -60,9 +60,9 @@ Content-Type: application/json
 ```
 
 - `url` and `user_agent` are required. Leave the query out of `url`; the collector drops it anyway. `ip` and the `signature` fields (the request headers of the
-  same names) are optional and not used yet. Unknown fields are ignored.
-- At most 50 hits and 128 KB a request (`413`), and 600 hits in 10 seconds per sender and site
-  (`429`). A missing key is `401`, a malformed body or site id `400`.
+  same names) are optional, text or `null`, and not used yet. Unknown fields are ignored.
+- At most 50 hits and 128 KB a request (`413`), and 600 hits in 10 seconds per sender and site,
+  5,000 per sender across sites (`429`). A missing key is `401`, a malformed body or site id `400`.
 - `202` means accepted, not counted: a person's user agent is dropped, and a wrong key is only
   noticed by the service that reads the queue, because the collector has no database.
 - The queue message holds `site`, `ts`, `host`, `path`, `agent` (empty for a bot no list names),

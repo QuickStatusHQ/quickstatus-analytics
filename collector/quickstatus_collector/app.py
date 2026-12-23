@@ -173,19 +173,19 @@ class IpLimiter:
     def add(self, key: str, count: int = 1) -> None:
         self.hits.setdefault(key, []).extend([time.monotonic()] * count)
 
-    def allow(self, key: str, count: int = 1) -> bool:
-        if not self.ok(key, count):
+    def allow(self, key: str) -> bool:
+        if not self.ok(key):
             return False
-        self.add(key, count)
+        self.add(key)
         return True
 
 
-def allow_all(*checks: tuple[IpLimiter, str]) -> bool:
+def allow_all(*checks: tuple[IpLimiter, str], count: int = 1) -> bool:
     """Every limit must have room; only then is the request recorded against each of them."""
-    if not all(limiter.ok(key) for limiter, key in checks):
+    if not all(limiter.ok(key, count) for limiter, key in checks):
         return False
     for limiter, key in checks:
-        limiter.add(key)
+        limiter.add(key, count)
     return True
 
 
@@ -253,8 +253,9 @@ class Collector:
         self.limiter = IpLimiter()
         self.proxy_limiter = IpLimiter(PROXY_IP_LIMIT)
         self.edge_limiter = IpLimiter(PROXY_EDGE_LIMIT)
-        # Its own, so a crawl can't use up the limit of the page views from the same proxy address.
+        # Their own, so a crawl can't use up the limits of the page views from the same proxy address.
         self.agent_limiter = IpLimiter(PROXY_IP_LIMIT)
+        self.agent_edge_limiter = IpLimiter(PROXY_EDGE_LIMIT)
         self._flush_lock = asyncio.Lock()
         self._flush_task: asyncio.Task | None = None
 
@@ -306,7 +307,10 @@ class Collector:
             return JSONResponse({"detail": f"at most {agent_hits.HITS_MAX} hits a request"}, status_code=413)
         if not hits:
             return Response(status_code=202)
-        if not self.agent_limiter.allow(f"{limit_key(edge_ip(request))} {site}", len(hits)):
+        edge_key = limit_key(edge_ip(request))
+        if not allow_all(
+            (self.agent_limiter, f"{edge_key} {site}"), (self.agent_edge_limiter, edge_key), count=len(hits)
+        ):
             return Response(status_code=429)
         ts_ms = int(datetime.now(UTC).timestamp() * 1000)
         for hit in hits:

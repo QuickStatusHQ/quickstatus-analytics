@@ -453,6 +453,9 @@ def test_agent_hits_drop_people_and_keep_bots_no_list_names(collector):
     (400, [agent_hit(url="ftp://example.com/")], {}),
     (400, [agent_hit(url="https://[bad/")], {}),
     (400, [agent_hit(url="https://example.com/\x00")], {}),
+    (400, [agent_hit(url=f"https://{'a' * 254}/")], {}),
+    (400, [agent_hit(ip=["203.0.113.7"])], {}),
+    (400, [agent_hit(signature=5)], {}),
     (413, [agent_hit()] * 51, {}),
     (413, [agent_hit("x" * 200_000)], {}),
 ])
@@ -474,6 +477,44 @@ def test_agent_hits_are_limited_by_hits_and_never_use_up_the_page_view_limits(co
         assert post(hits=1) == 429 and post(site="othersite01") == 202
         assert client.post("/e", content=beacon, headers={
             "user-agent": UA, "x-qs-proxy": "1", "x-forwarded-for": f"{IP}, 203.0.113.9"}).status_code == 202
+
+
+def test_one_sender_has_a_ceiling_across_made_up_sites(collector):
+    beacon = json.dumps({"s": "k3x9mpq2wa", "u": "https://example.com/", "w": 1440})
+    with TestClient(create_app(collector)) as client:
+        def post(site, sender="203.0.113.9"):
+            headers = {**AGENT_HEADERS, "X-QS-Site": site, "X-Forwarded-For": sender}
+            return client.post("/a", json=[agent_hit()] * 50, headers=headers).status_code
+
+        requests = PROXY_EDGE_LIMIT // 50
+        assert [post(f"madeupsite{i}") for i in range(requests)] == [202] * requests
+        assert post("onemoresite") == 429 and post("onemoresite", sender="203.0.113.10") == 202
+        assert client.post("/e", content=beacon, headers={
+            "user-agent": UA, "x-qs-proxy": "1", "x-forwarded-for": f"{IP}, 203.0.113.9"}).status_code == 202
+
+
+async def test_a_huge_hostname_cannot_block_the_page_views_behind_it(collector):
+    delivered: list[dict] = []
+
+    async def queue_with_a_size_cap(batch):
+        if len(json.dumps(batch)) > collector.max_message_bytes:
+            raise ValueError("message too large")
+        delivered.extend(batch)
+
+    collector.send = queue_with_a_size_cap
+    transport = httpx.ASGITransport(app=create_app(collector))
+    async with httpx.AsyncClient(transport=transport, base_url="http://collector") as client:
+        body = json.dumps([agent_hit(url=f"https://{'é' * 60_000}.com/")], ensure_ascii=False).encode()
+        await client.post("/a", content=body, headers=AGENT_HEADERS)
+        await client.post("/e", json={"s": "k3x9mpq2wa", "u": "https://example.com/"}, headers={"user-agent": UA, "x-forwarded-for": IP})
+    await collector.flush_once()
+    assert [item["name"] for item in delivered] == ["pageview"]
+
+
+@pytest.mark.parametrize("extra", [{"ip": None, "signature": None}, {"ip": "203.0.113.7", "signature_agent": "https://a.example"}])
+def test_optional_hit_fields_may_be_text_or_null(collector, extra):
+    with TestClient(create_app(collector)) as client:
+        assert client.post("/a", json=[agent_hit(**extra)], headers=AGENT_HEADERS).status_code == 202
 
 
 def test_pages_cannot_call_the_agent_route(collector):

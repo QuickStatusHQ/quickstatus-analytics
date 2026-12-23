@@ -14,6 +14,8 @@ from .events import UNSAFE_RE, BeaconError, split_url
 HITS_MAX = 50
 # Real ones are under 500 characters; the patterns run over every character.
 USER_AGENT_MAX = 1000
+# The DNS limit. A longer one could make a message the queue refuses.
+HOST_MAX = 253
 SIGNATURE_FIELDS = ("signature", "signature_input", "signature_agent")
 
 
@@ -29,8 +31,13 @@ def parse_hits(data: Any) -> list[dict[str, Any]]:
         parts = urlsplit(url)
         if parts.scheme not in ("http", "https") or not parts.hostname:
             raise BeaconError("url must be an http(s) URL")
+        if len(parts.hostname) > HOST_MAX:
+            raise BeaconError(f"the hostname in url must be at most {HOST_MAX} characters")
         if not isinstance(hit.get("user_agent"), str):
             raise BeaconError("user_agent must be a string")
+        for name in ("ip", *SIGNATURE_FIELDS):
+            if not isinstance(hit.get(name), str | None):
+                raise BeaconError(f"{name} must be a string or null")
     return data
 
 
