@@ -6,9 +6,11 @@ issue.
 
 ## What the script is designed to guarantee
 
-**Nothing stored on the device.** No cookies, no `localStorage` or `sessionStorage` writes, no
-IndexedDB. The only storage access is reading `localStorage.qs_ignore`, a switch the site owner
-sets in their own browser.
+**Nothing stored on a visitor's device.** No cookies, no `sessionStorage`, no IndexedDB. The only
+storage access is `localStorage.qs_ignore`, which stops counting one browser. The script reads it on
+every page. It writes or removes it only when a page is opened with `#qs-ignore` or `#qs-count` in its
+address, and shows a message when it does. Anyone can send a visitor such a link; all it can do is
+leave that browser out of the count, or put it back.
 
 **No fingerprinting.** The script reads the URL, `document.referrer`, the viewport width,
 visibility and scroll position. It does not read canvas, WebGL, audio, fonts, plugins, screen

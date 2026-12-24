@@ -9,6 +9,9 @@ The collector that receives it, the only server code that sees an IP address or 
 
 - No cookies, no `localStorage` or `sessionStorage` ids, no fingerprinting (canvas, fonts,
   audio, hardware).
+- The script stores one thing, and only for someone who asks: opening a page with `#qs-ignore` in its
+  address saves `qs_ignore` = `1` in that browser's `localStorage`, which stops counting it.
+  `#qs-count` removes it. It is the same for everyone, so it identifies nobody, and it is never sent.
 - The visitor's IP address and user agent are used in memory by the collector to make a daily
   anonymous id, a country/region/city, and a browser, OS and device name. They are then
   discarded. They are never written to the queue, the database or logs (the web server's access
@@ -113,6 +116,7 @@ processing yet.
 
 ## Consent
 
-Because no cookies or device storage are used and no personal data is stored, many site owners
-run this without a consent banner. That is a legal judgement for you and your counsel; this
-document is the technical description to give them.
+Because no cookies are used, nothing is stored on the device of anyone who hasn't opened the
+`#qs-ignore` link, and no personal data is stored, many site owners run this without a consent
+banner. That is a legal judgement for you and your counsel; this document is the technical
+description to give them.

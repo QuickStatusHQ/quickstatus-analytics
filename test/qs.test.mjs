@@ -7,14 +7,17 @@ import vm from "node:vm";
 const SOURCE = readFileSync(new URL("../src/qs.js", import.meta.url), "utf8");
 const SCHEMA = JSON.parse(readFileSync(new URL("../schema/event.v1.json", import.meta.url), "utf8"));
 
-function browser({ url = "https://www.example.com/pricing?utm_source=hn&email=a@b.c#top", attrs = {}, referrer = "https://news.ycombinator.com/", webdriver = false, storage = {}, prerendering = false } = {}) {
+// `storage: null` is a browser that blocks storage.
+function browser({ url = "https://www.example.com/pricing?utm_source=hn&email=a@b.c#top", attrs = {}, referrer = "https://news.ycombinator.com/", webdriver = false, storage = {}, prerendering = false, base = null } = {}) {
   const sent = [];
+  const messages = [];
   const listeners = {};
   const docListeners = {};
   const parsed = new URL(url);
   const location = {
     protocol: parsed.protocol, host: parsed.host, hostname: parsed.hostname,
     pathname: parsed.pathname, search: parsed.search, hash: parsed.hash,
+    get href() { return `${this.protocol}//${this.host}${this.pathname}${this.search}${this.hash}`; },
   };
   const allAttrs = { site: "k3x9mpq2wa", ...attrs };
   const document = {
@@ -27,15 +30,24 @@ function browser({ url = "https://www.example.com/pricing?utm_source=hn&email=a@
     addEventListener: (type, fn) => { (docListeners[type] ||= []).push(fn); },
     removeEventListener: () => {},
   };
-  const history = {
-    pushState(_state, _title, next) {
-      const u = new URL(next, `${location.protocol}//${location.host}`);
-      location.pathname = u.pathname; location.search = u.search; location.hash = u.hash;
-    },
+  const go = (_state, _title, next) => {
+    // Browsers resolve the address against <base> and refuse another origin.
+    const u = new URL(next, base || location.href);
+    if (u.host !== location.host) throw new Error("SecurityError");
+    location.pathname = u.pathname; location.search = u.search; location.hash = u.hash;
   };
+  const history = { state: null, pushState: go, replaceState: go };
   const window = {
     innerWidth: 1440, innerHeight: 800, scrollY: 0,
-    localStorage: { getItem: (k) => storage[k] ?? null },
+    get localStorage() {
+      if (!storage) throw new Error("SecurityError");
+      return {
+        getItem: (k) => storage[k] ?? null,
+        setItem: (k, v) => { storage[k] = v; },
+        removeItem: (k) => { delete storage[k]; },
+      };
+    },
+    alert: (text) => { messages.push(text); },
     addEventListener: (type, fn) => { (listeners[type] ||= []).push(fn); },
     console,
   };
@@ -46,7 +58,7 @@ function browser({ url = "https://www.example.com/pricing?utm_source=hn&email=a@
   const context = vm.createContext({ window, document, navigator, location, history, Date, Math, JSON, RegExp, Object, isFinite, URL });
   window.document = document;
   return {
-    sent, window, document, location, history,
+    sent, messages, window, document, location, history,
     run() { vm.runInContext(SOURCE, context); return this; },
     hide() { document.visibilityState = "hidden"; (docListeners.visibilitychange || []).forEach((fn) => fn()); },
     activate() {
@@ -250,4 +262,67 @@ test("event names are trimmed before the reserved check", () => {
   b.window.qs(" engage ");
   b.window.qs("  Sign   up ");
   assert.deepEqual(b.sent.map((x) => x.body.n), ["pageview", "Sign up"]);
+});
+
+const names = (b) => b.sent.map((x) => x.body.n);
+
+test("#qs-ignore stops counting this browser, and #qs-count undoes it", () => {
+  const storage = {};
+  const b = browser({ url: "https://www.example.com/pricing?plan=pro#qs-ignore", storage }).run();
+  b.window.qs("Signup");
+  assert.deepEqual(b.sent, []);
+  assert.deepEqual(b.messages, ["QuickStatus.dev no longer counts this browser on www.example.com."]);
+  assert.deepEqual(names(browser({ storage }).run()), [], "the next page isn't counted either");
+
+  const back = browser({ url: "https://www.example.com/#qs-count", storage }).run();
+  assert.deepEqual(names(back), ["pageview"]);
+  assert.deepEqual(back.messages, ["QuickStatus.dev counts this browser on www.example.com."]);
+  const next = browser({ storage }).run();
+  assert.deepEqual([names(next), next.messages], [["pageview"], []]);
+});
+
+test("the own-visits link leaves the address, so copying it can't opt visitors out", () => {
+  for (const [url, base] of [
+    ["https://www.example.com/pricing?plan=pro"],
+    ["https://www.example.com//pricing"],
+    ["https://www.example.com/pricing", "https://cdn.example.net/"],
+  ]) {
+    assert.equal(browser({ url: `${url}#qs-ignore`, base }).run().location.href, url);
+  }
+});
+
+test("own-visits links work on a page that is already open", () => {
+  const b = browser({ url: "https://www.example.com/pricing" });
+  withClock((tick) => {
+    b.run();
+    tick(5000);
+    b.location.hash = "#qs-ignore"; b.fire("popstate");
+    tick(5000);
+    b.hide();
+  });
+  assert.deepEqual(names(b), ["pageview"], "nothing is sent after the message");
+  b.location.hash = "#qs-count"; b.fire("popstate");
+  assert.deepEqual(names(b), ["pageview", "pageview"]);
+});
+
+test("no message when the browser blocks storage", () => {
+  const b = browser({ url: "https://www.example.com/#qs-ignore", storage: null }).run();
+  assert.deepEqual([b.messages, names(b)], [[], ["pageview"]]);
+});
+
+test("a prerendered page applies the own-visits link only when it is opened", () => {
+  const storage = {};
+  const b = browser({ url: "https://www.example.com/#qs-ignore", storage, prerendering: true }).run();
+  assert.deepEqual([b.messages, storage], [[], {}]);
+  b.activate();
+  assert.deepEqual([b.messages.length, storage, b.sent], [1, { qs_ignore: "1" }, []]);
+});
+
+test("the script writes nothing to storage without an own-visits link", () => {
+  for (const hash of ["", "#top", "#qs-ignored", "#/qs-ignore"]) {
+    const storage = {};
+    const b = browser({ url: `https://www.example.com/${hash}`, attrs: { hash: "true" }, storage }).run();
+    b.window.qs("Signup");
+    assert.deepEqual([storage, b.messages, names(b)], [{}, [], ["pageview", "Signup"]], hash);
+  }
 });

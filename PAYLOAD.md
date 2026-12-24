@@ -44,6 +44,7 @@ The request also carries what every browser request carries: the IP address and 
 Nothing is sent on `localhost`, `127.0.0.1`, `*.localhost`, `*.local`, `*.test` or `file:` pages
 (unless `data-local="true"`), when `navigator.webdriver` is true or the page runs in Cypress,
 Nightmare or PhantomJS, on paths matching
-`data-exclude`, or when `localStorage.qs_ignore` is `"1"` (a switch site owners set in their own
-browser by running `localStorage.qs_ignore = "1"` in the developer console on their site; the
-script reads it and never writes storage).
+`data-exclude`, or when `localStorage.qs_ignore` is `"1"`. Site owners set that in their own browser by
+opening a page with `#qs-ignore` in its address, and remove it with `#qs-count`
+([README](README.md#your-own-visits)). The script writes nothing else to storage, and sends nothing
+about either link.
