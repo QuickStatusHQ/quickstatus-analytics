@@ -1,8 +1,8 @@
 """Beacon validation, user agent and URL parsing, the visitor id, and the queue message.
 
-This is every step that sees a visitor's IP address or user agent. `enrich()` returns the only
-thing that leaves the collector, and it holds neither. PRIVACY.md describes the same steps in
-prose; schema/event.v1.json is the payload the browser sends.
+With geo.py and bot_rules.py, this is every step that sees a visitor's IP address or user agent.
+`enrich()` returns the only thing that leaves the collector, and it holds neither. PRIVACY.md
+describes the same steps in prose; schema/event.v1.json is the payload the browser sends.
 """
 
 from __future__ import annotations

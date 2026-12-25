@@ -13,9 +13,10 @@ The collector that receives it, the only server code that sees an IP address or 
   address: `qs_ignore` = `1` in `localStorage`, which stops counting that browser. `#qs-count` removes
   it. The value is the same for everyone, so it identifies nobody, and it is never sent.
 - The visitor's IP address and user agent are used in memory by the collector to make a daily
-  anonymous id, a country/region/city, and a browser, OS and device name. They are then
-  discarded. They are never written to the queue, the database or logs (the web server's access
-  log is switched off, because it would print the client address).
+  anonymous id, a country/region/city, and a browser, OS and device name, and to
+  [recognise bots](#ai-agents-and-bots). They are then discarded. They are never written to the
+  queue, the database or logs (the web server's access log is switched off, because it would print
+  the client address).
 - If the site owner reports AI agents and bots from their server or CDN, the same holds for the
   addresses and user agents of those requests: see [AI agents and bots](#ai-agents-and-bots).
 - The anonymous id changes every day and can't be linked across days, because the salt that
@@ -79,6 +80,22 @@ PAYLOAD.md for the browser side.
 **From the script.** When a browser that runs our script has a user agent that looks automated
 (crawlers, previews, HTTP libraries, headless browsers, uptime monitors), it is counted as a
 number per site per day and nothing else is kept.
+
+**From a script that drives an ordinary browser.** Its user agent looks like a person's, so the
+filter above misses it. We are testing two signs. A visit that shows one is still counted like any
+other:
+
+- **Its headers don't fit its user agent.** Chrome and Edge send `Sec-CH-UA`, `Sec-CH-UA-Mobile` and
+  `Sec-CH-UA-Platform` with every request. The collector checks that they are there, that they name
+  the same operating system as the user agent, and that a browser calling itself Firefox or Safari
+  doesn't send Chrome's.
+- **Its IP address belongs to a company that rents servers.** The collector looks the address up in a
+  file on its own disk and compares the network's number with the list in
+  [`bot_rules.py`](collector/quickstatus_collector/bot_rules.py).
+
+Both happen in memory. For a visit that shows a sign we log the sign's name, the site id and the time,
+which lets us find the stored event and check that the signs don't catch people. We don't log the
+IP address, its network, the user agent or the headers. The log is deleted after 14 days.
 
 **From an edge recipe, if the site owner installs one.** Most agents never run a script, so the
 site's own server or CDN can report their page requests to `POST /a`:

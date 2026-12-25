@@ -1,7 +1,7 @@
 """IP -> (country code, region, city) from an MMDB city database (DB-IP "IP to City Lite" or
-MaxMind GeoLite2-City; neither may be bundled here, so you bring the file). Only these three
-names are read; the IP is looked up and not kept. Without a file or the `maxminddb` package,
-every lookup returns (None, None, None)."""
+MaxMind GeoLite2-City), and IP -> network number from an ASN database (DB-IP "IP to ASN Lite" or
+GeoLite2-ASN). None may be bundled here, so you bring the files. The IP is looked up and not
+kept. Without a file or the `maxminddb` package, every lookup returns (None, None, None) or None."""
 
 from __future__ import annotations
 
@@ -33,16 +33,21 @@ def from_record(record: Any) -> Geo:
     return (code if isinstance(code, str) else None, region, _name(record.get("city")))
 
 
-def mmdb_lookup(path: str | None) -> Callable[[str], Geo]:
-    """A lookup function for the file at `path`, opened once."""
-    reader = None
-    if path and path.strip():
-        try:
-            import maxminddb  # type: ignore[import-not-found]
+def _open(path: str | None, without_it: str) -> Any:
+    if not path or not path.strip():
+        return None
+    try:
+        import maxminddb  # type: ignore[import-not-found]
 
-            reader = maxminddb.open_database(path.strip())
-        except Exception:
-            log.warning("geo database not available at %s; locations will be Unknown", path)
+        return maxminddb.open_database(path.strip())
+    except Exception:
+        log.warning("database not available at %s; %s", path, without_it)
+        return None
+
+
+def mmdb_lookup(path: str | None) -> Callable[[str], Geo]:
+    """A lookup function for the city file at `path`, opened once."""
+    reader = _open(path, "locations will be Unknown")
 
     def lookup(ip: str) -> Geo:
         if reader is None or not ip:
@@ -51,5 +56,20 @@ def mmdb_lookup(path: str | None) -> Callable[[str], Geo]:
             return from_record(reader.get(ip))
         except Exception:
             return EMPTY
+
+    return lookup
+
+
+def asn_lookup(path: str | None) -> Callable[[str], int | None]:
+    """A lookup function for the ASN file at `path`, opened once: the number of an IP's network."""
+    reader = _open(path, "networks will be unknown")
+
+    def lookup(ip: str) -> int | None:
+        if reader is None or not ip:
+            return None
+        try:
+            return reader.get(ip)["autonomous_system_number"]
+        except Exception:
+            return None
 
     return lookup

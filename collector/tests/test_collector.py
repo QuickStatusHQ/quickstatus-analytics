@@ -180,7 +180,9 @@ async def test_flush_keeps_events_when_the_queue_fails(collector):
 
 
 async def test_no_log_line_holds_the_client_ip(collector, caplog):
-    """A real uvicorn server with its access log on, as a careless deploy would start it."""
+    """A real uvicorn server with its access log on, as a careless deploy would start it. The visit
+    matches two bot rules, which are logged."""
+    collector.asn = lambda _ip: 16509
     access = logging.getLogger("uvicorn.access")
     access.disabled = False
     with socket.socket() as probe:
@@ -205,6 +207,7 @@ async def test_no_log_line_holds_the_client_ip(collector, caplog):
         server_side = [r for r in caplog.records if not r.name.startswith(("httpx", "httpcore"))]
         logged = "\n".join(f"{r.name} {r.getMessage()} {r.args}" for r in server_side)
         assert IP not in logged and "Mozilla" not in logged, logged
+        assert logged.count("bot rule") == 2 and "16509" not in logged, logged
         await collector.flush_once()
         for kept in (logged, json.dumps(collector.sent)):
             assert not any(text in kept for text in (IP, "Mozilla", "c2VjcmV0", AGENT_HEADERS["X-QS-Key"]))
