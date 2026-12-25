@@ -12,7 +12,8 @@ the QuickStatus.dev backend beyond what PAYLOAD.md and PRIVACY.md describe.
   change, including the test vectors.
 - `collector/quickstatus_collector/` is the server code that sees IPs and user agents. The
   QuickStatus.dev service installs this package unmodified, pinned to a commit of this repo, so
-  it holds no service-specific code: the salt store, queue and geo file are passed in. `sources.json` there is a copy of `data/sources.json`
+  it holds no service-specific code: the salt store, the queue and the location and network files are
+  passed in. `sources.json` there is a copy of `data/sources.json`
   (tests check). A change to the visitor id updates `data/visitor-id-vectors.json` and PRIVACY.md.
 - `data/agents.json`, `data/agents-prefilter.json`, `data/licenses/` and the package's copies are
   generated: change `tools/agents_manual.json` or the pins, then run `python tools/build_agents.py`.

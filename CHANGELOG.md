@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- The collector looks for two signs of a script behind an ordinary user agent: browser headers that
+  don't fit it, and an address that belongs to a company that rents servers. For now it only logs the
+  sign, the site and the time, and still counts the visit. **PRIVACY.md changes with it:** see "AI
+  agents and bots". `Collector` takes an optional `asn` lookup, and `geo.asn_lookup()` makes one from a
+  DB-IP or MaxMind file. The script doesn't change.
+
 ## 0.2.0 (2026-12-25)
 
 - Opening a page with `#qs-ignore` in its address stops counting that browser, and `#qs-count` undoes

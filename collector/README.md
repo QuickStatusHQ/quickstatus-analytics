@@ -16,7 +16,9 @@ What happens to a request, in order (`quickstatus_collector/app.py`, `Collector.
    The `X-Forwarded-For` entries read must be IP addresses (`400` otherwise); IPv6 is limited
    by its /64; and a client IP named through a proxy has its own entry per proxy address, so
    it can't use up the limit of that IP's direct requests.
-3. Bots are recognised from the user agent (`events.is_bot`) and counted as a number only.
+3. Bots are recognised from the user agent (`events.is_bot`) and counted as a number only. A
+   script that drives a browser behind an ordinary user agent shows other signs
+   (`bot_rules.matches`). For now those are only logged, and the visit still counts.
 4. `events.enrich` makes the queue message: the daily visitor id (`events.visitor_id`, see
    [PRIVACY.md](../PRIVACY.md)), country/region/city, browser, OS, device, path, referrer host,
    source and UTM tags. The message holds no IP and no user agent.
@@ -25,15 +27,17 @@ What happens to a request, in order (`quickstatus_collector/app.py`, `Collector.
 The access log of the web server is switched off at startup, because it would print the client
 address.
 
-The service plugs in the three things that are its own: where the daily salt comes from (a store
-shared by every collector, which deletes salts after two days), where messages are sent, and an
-optional MMDB geo file.
+The service plugs in what is its own: where the daily salt comes from (a store shared by every
+collector, which deletes salts after two days), where messages are sent, and two optional MMDB
+files, for the location and the network of an address.
 
 ```python
 from quickstatus_collector import Collector, DailySalt, create_app
-from quickstatus_collector.geo import mmdb_lookup
+from quickstatus_collector.geo import asn_lookup, mmdb_lookup
 
-app = create_app(Collector(salt=DailySalt(load_salt).get, send=send_to_queue, geo=mmdb_lookup(path)))
+app = create_app(Collector(
+    salt=DailySalt(load_salt).get, send=send_to_queue, geo=mmdb_lookup(city_file), asn=asn_lookup(asn_file),
+))
 ```
 
 `quickstatus_collector.agents.classify(user_agent)` names a bot or AI agent. Its lists

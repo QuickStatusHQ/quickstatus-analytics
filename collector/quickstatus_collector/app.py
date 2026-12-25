@@ -6,8 +6,8 @@ The IP address and user agent are used in memory in `collect()` and `collect_age
 in the queue message, not stored, and not logged (uvicorn's access log is switched off at
 startup, because it would print the client address).
 
-The host service plugs in three things: where the daily salt comes from, where messages go,
-and an optional geo lookup.
+The host service plugs in where the daily salt comes from, where messages go, and optional
+lookups of an address's location and network (geo.py).
 
     app = create_app(Collector(salt=DailySalt(load_from_db).get, send=queue_send))
 """
@@ -28,7 +28,7 @@ from typing import Any, Awaitable, Callable
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse, Response
 
-from . import agent_hits
+from . import agent_hits, bot_rules
 from .events import PUBLIC_ID_RE, BeaconError, enrich, is_bot, parse_beacon
 from .geo import EMPTY, Geo
 
@@ -64,6 +64,7 @@ CORS = {
 SaltSource = Callable[[datetime], Awaitable[bytes]]
 Sink = Callable[[list[dict[str, Any]]], Awaitable[None]]
 GeoLookup = Callable[[str], Geo]
+AsnLookup = Callable[[str], int | None]
 
 
 def silence_access_log() -> None:
@@ -243,11 +244,13 @@ class Collector:
         salt: SaltSource,
         send: Sink,
         geo: GeoLookup | None = None,
+        asn: AsnLookup | None = None,
         max_message_bytes: int = 256 * 1024,
     ) -> None:
         self.salt = salt
         self.send = send
         self.geo = geo or (lambda _ip: EMPTY)
+        self.asn = asn or (lambda _ip: None)
         self.max_message_bytes = max_message_bytes
         self.buffer = Buffer()
         self.limiter = IpLimiter()
@@ -362,6 +365,8 @@ class Collector:
             # Bots are only counted per site per day.
             self.buffer.add({"site": beacon.site, "ts": ts_ms, "bot": 1})
             return Response(status_code=202, headers=CORS)
+        for rule in bot_rules.matches(user_agent, request.headers, proxied=edge != ip, asn=self.asn(ip)):
+            log.info("bot rule %s: site %s, ts %d", rule, beacon.site, ts_ms)
         salt = await self.salt(now)
         self.buffer.add(enrich(beacon, ip=ip, user_agent=user_agent, salt=salt, ts_ms=ts_ms, geo=self.geo(ip)))
         self._flush_if_full()
