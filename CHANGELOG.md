@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 (unreleased)
+## 0.2.0 (2026-12-25)
 
 - Opening a page with `#qs-ignore` in its address stops counting that browser, and `#qs-count` undoes
   it. Both show a message. Before, this took a command in the developer console. The setting is the
