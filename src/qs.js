@@ -1,7 +1,6 @@
-/*! QuickStatus.dev analytics v0.1.0 | MIT | github.com/QuickStatusHQ/quickstatus-analytics */
-// Cookieless page views, custom events and engaged time. No cookies, no localStorage ids, no
-// fingerprinting. Every field sent is listed in PAYLOAD.md; what the server does with it is in
-// PRIVACY.md.
+/*! QuickStatus.dev analytics v0.2.0 | MIT | github.com/QuickStatusHQ/quickstatus-analytics */
+// No cookies, no ids in storage, no fingerprinting. PAYLOAD.md lists every field sent, PRIVACY.md
+// what the server does with it.
 (function () {
   "use strict";
 
@@ -12,9 +11,9 @@
   var script = d.currentScript;
   // Loaded twice: only the first tag counts, with its data-site.
   if (w.qs && w.qs.loaded) return;
-  var attr = function (name) {
+  function attr(name) {
     return script ? script.getAttribute("data-" + name) : null;
-  };
+  }
 
   var site = attr("site");
   var api = attr("api") || "https://a.quickstatus.dev/e";
@@ -26,11 +25,11 @@
     .map(function (p) { return p.trim(); })
     .filter(Boolean)
     .map(function (p) {
-      // "/admin/*" style globs: * matches anything except "/", ** anything.
+      // Globs: * matches anything except "/", ** anything.
       var re = p.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*\*/g, "\u0000").replace(/\*/g, "[^/]*").replace(/\u0000/g, ".*");
       return new RegExp("^" + re + "$");
     });
-  // Only these query parameters leave the browser; everything else in the URL query is dropped.
+  // Only these query parameters leave the browser.
   var KEEP = /^(utm_(source|medium|campaign|content|term)|ref|source)$/;
 
   function ignored() {
@@ -66,9 +65,14 @@
     return m ? m[0] + "/" : null;
   }
 
-  function send(body) {
+  function send(name, body, url) {
+    body.s = site;
+    body.n = name;
+    body.u = url || pageUrl();
+    body.r = referrer();
+    body.w = w.innerWidth;
     var data = JSON.stringify(body);
-    // A string body goes out as text/plain, so there is no CORS preflight.
+    // A string goes out as text/plain, so without a CORS preflight.
     if (nav.sendBeacon) {
       try {
         if (nav.sendBeacon(api, data)) return;
@@ -80,13 +84,7 @@
     }
   }
 
-  function payload(name, extra, url) {
-    var body = { s: site, n: name, u: url || pageUrl(), r: referrer(), w: w.innerWidth };
-    if (extra) for (var k in extra) if (Object.prototype.hasOwnProperty.call(extra, k)) body[k] = extra[k];
-    return body;
-  }
-
-  // --- engaged time and scroll depth, per page ---------------------------------------------
+  // --- engaged time and scroll depth -----------------------------------------------------
   var engaged = 0;
   var visibleSince = d.visibilityState === "visible" ? Date.now() : 0;
   var maxScroll = 0;
@@ -100,15 +98,14 @@
     return Math.min(100, Math.round(((w.scrollY || root.scrollTop) + w.innerHeight) / height * 100));
   }
 
-  // Engaged time since the last engage or page view, for the page being left. `live` is false
-  // once the location shows the next page (popstate, hashchange).
+  // For the page being left. `live` is false once the address is the next page's.
   function flushEngagement(live) {
     if (visibleSince) {
       engaged += Date.now() - visibleSince;
       visibleSince = d.visibilityState === "visible" ? Date.now() : 0;
     }
     if (currentPage && engaged >= 1000 && !currentIgnored) {
-      send(payload("engage", { e: engaged, d: live ? Math.max(maxScroll, scrollDepth()) : maxScroll }, currentPage));
+      send("engage", { e: engaged, d: live ? Math.max(maxScroll, scrollDepth()) : maxScroll }, currentPage);
     }
     engaged = 0;
   }
@@ -124,11 +121,28 @@
   }, { passive: true });
 
   // --- page views ------------------------------------------------------------------------
-  // A prerendered page sends nothing until it is opened.
-  var held = d.prerendering ? [] : null;
+  // Calls made before load (README, Custom events) or while prerendered wait here.
+  var held = (w.qs && w.qs.q) || [];
+
+  // #qs-ignore in the address stops counting this browser, #qs-count undoes it. The only write to
+  // storage, and the message shows only if it worked.
+  function ownVisits() {
+    var stop = loc.hash === "#qs-ignore";
+    if (!stop && loc.hash !== "#qs-count") return;
+    try {
+      // So a copied address doesn't opt visitors out.
+      history.replaceState(history.state, "", loc.href.split("#")[0]);
+      if (stop) w.localStorage.setItem("qs_ignore", "1");
+      else w.localStorage.removeItem("qs_ignore");
+      // For a page that was already open.
+      currentPage = null;
+      w.alert("QuickStatus.dev " + (stop ? "no longer " : "") + "counts this browser on " + loc.host + ".");
+    } catch (e) { /* storage blocked */ }
+  }
 
   function pageview() {
     if (held) return;
+    ownVisits();
     var page = pageUrl();
     if (page === currentPage) return;
     if (currentPage) flushEngagement(false);
@@ -137,7 +151,7 @@
     engaged = 0;
     maxScroll = scrollDepth();
     visibleSince = d.visibilityState === "visible" ? Date.now() : 0;
-    if (!currentIgnored) send(payload("pageview", null, page));
+    if (!currentIgnored) send("pageview", {}, page);
   }
 
   function track(name, options) {
@@ -147,14 +161,13 @@
     // "engage" is reserved for engaged time.
     if (name === "engage" || ignored()) return;
     var extra = {};
-    // Value × 100: { value: 49, currency: "EUR" } sends 4900. A negative value or a bad currency
-    // is left out; the event still counts.
+    // Value × 100: 49 sends 4900. A negative value or bad currency is left out, not the event.
     if (options && typeof options.value === "number" && isFinite(options.value) && options.value >= 0) {
       extra.v = Math.round(options.value * 100);
       var c = typeof options.currency === "string" ? options.currency.toUpperCase() : "";
       if (/^[A-Z]{3}$/.test(c)) extra.c = c;
     }
-    send(payload(name, extra));
+    send(name, extra);
   }
 
   if (!manual) {
@@ -171,19 +184,17 @@
     if (hashMode) w.addEventListener("hashchange", pageview);
   }
 
-  // Calls queued before load (README, Custom events).
-  var queued = (w.qs && w.qs.q) || [];
+  function start() {
+    var calls = held;
+    held = null;
+    if (!manual) pageview();
+    for (var i = 0; i < calls.length; i++) track.apply(null, calls[i]);
+  }
+
   track.loaded = true;
   w.qs = track;
-  if (held) {
-    d.addEventListener("prerenderingchange", function () {
-      var calls = held;
-      held = null;
-      if (!manual) pageview();
-      for (var j = 0; j < calls.length; j++) track.apply(null, calls[j]);
-    });
-  } else if (!manual) pageview();
-  for (var i = 0; i < queued.length; i++) track.apply(null, queued[i]);
+  if (d.prerendering) d.addEventListener("prerenderingchange", start);
+  else start();
 
   var reason = ignored();
   if (reason && w.console && attr("debug") === "true") w.console.info("[qs] not counting: " + reason);

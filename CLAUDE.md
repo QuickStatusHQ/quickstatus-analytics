@@ -4,7 +4,8 @@ Public repo. Don't put private context here: no customer names, internal URLs, o
 the QuickStatus.dev backend beyond what PAYLOAD.md and PRIVACY.md describe.
 
 - `src/qs.js` is the whole tracker: plain ES5-compatible JS, no build step, no dependencies,
-  under 3 KB gzipped (CI checks). No cookies, no storage writes, no fingerprinting APIs.
+  under 3 KB gzipped (CI checks). No cookies, no fingerprinting APIs, and no storage writes except
+  `qs_ignore` from an own-visits link (README).
 - Payload changes are additive within v1. Update `schema/event.v1.json`, `schema/examples/` and
   PAYLOAD.md in the same change; the collector tests parse every example.
 - PRIVACY.md is a promise. A change to what is sent or how it's processed updates it in the same
