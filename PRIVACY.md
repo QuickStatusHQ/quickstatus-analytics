@@ -9,9 +9,9 @@ The collector that receives it, the only server code that sees an IP address or 
 
 - No cookies, no `localStorage` or `sessionStorage` ids, no fingerprinting (canvas, fonts,
   audio, hardware).
-- The script stores one thing, and only for someone who asks: opening a page with `#qs-ignore` in its
-  address saves `qs_ignore` = `1` in that browser's `localStorage`, which stops counting it.
-  `#qs-count` removes it. It is the same for everyone, so it identifies nobody, and it is never sent.
+- The script stores one thing, and only in a browser that opens a page with `#qs-ignore` in its
+  address: `qs_ignore` = `1` in `localStorage`, which stops counting that browser. `#qs-count` removes
+  it. The value is the same for everyone, so it identifies nobody, and it is never sent.
 - The visitor's IP address and user agent are used in memory by the collector to make a daily
   anonymous id, a country/region/city, and a browser, OS and device name. They are then
   discarded. They are never written to the queue, the database or logs (the web server's access

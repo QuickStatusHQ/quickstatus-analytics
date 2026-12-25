@@ -4,9 +4,9 @@ The script behind [QuickStatus.dev](https://quickstatus.dev) website analytics: 
 views, referrers, UTM campaigns, countries, devices, custom events and engaged time, in under
 3 KB.
 
-- No cookies, no fingerprinting, and nothing stored on your visitors' devices.
-  [PRIVACY.md](PRIVACY.md) is the exact processing, with test vectors for the visitor id. The only
-  thing the script can store is the setting for [your own visits](#your-own-visits).
+- No cookies and no fingerprinting. The script stores nothing on the device, except one setting in a
+  browser that opens the link to [leave it out of the count](#your-own-visits).
+  [PRIVACY.md](PRIVACY.md) is the exact processing, with test vectors for the visitor id.
 - Every field the script sends is in [PAYLOAD.md](PAYLOAD.md) and
   [`schema/event.v1.json`](schema/event.v1.json).
 - The collector, every step on our servers that sees a visitor's IP address or user agent, is
@@ -66,7 +66,7 @@ Calls made before the script loads are queued by the line above and sent once it
 
 To stop counting a browser you use, open any page of your site with `#qs-ignore` at the end of its
 address, for example `https://example.com/#qs-ignore`. `#qs-count` undoes it. A message tells you that
-it worked. The script then takes the link out of the address bar, so you can't pass it on by copying
+it worked. The script also takes the link out of the address bar, so you can't pass it on by copying
 the address.
 
 The setting is `qs_ignore` in that browser's `localStorage`, for that host only: repeat it in every

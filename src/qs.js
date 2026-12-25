@@ -130,14 +130,14 @@
     var stop = loc.hash === "#qs-ignore";
     if (!stop && loc.hash !== "#qs-count") return;
     try {
-      if (stop) w.localStorage.setItem("qs_ignore", "1");
-      else w.localStorage.removeItem("qs_ignore");
-      w.alert("QuickStatus.dev " + (stop ? "no longer " : "") + "counts this browser on " + loc.host + ".");
       // So a copied address doesn't opt visitors out.
       history.replaceState(history.state, "", loc.href.split("#")[0]);
+      if (stop) w.localStorage.setItem("qs_ignore", "1");
+      else w.localStorage.removeItem("qs_ignore");
+      // For a page that was already open.
+      currentPage = null;
+      w.alert("QuickStatus.dev " + (stop ? "no longer " : "") + "counts this browser on " + loc.host + ".");
     } catch (e) { /* storage blocked */ }
-    // For a page that was already open.
-    currentPage = null;
   }
 
   function pageview() {

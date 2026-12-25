@@ -305,9 +305,16 @@ test("own-visits links work on a page that is already open", () => {
   assert.deepEqual(names(b), ["pageview", "pageview"]);
 });
 
-test("no message when the browser blocks storage", () => {
-  const b = browser({ url: "https://www.example.com/#qs-ignore", storage: null }).run();
-  assert.deepEqual([b.messages, names(b)], [[], ["pageview"]]);
+test("a browser that blocks storage gets no message, and its pages count once", () => {
+  const page = "https://www.example.com/pricing";
+  for (const link of ["#qs-ignore", "#qs-count"]) {
+    const opened = browser({ url: page + link, storage: null }).run();
+    const typed = browser({ url: page, storage: null }).run();
+    typed.location.hash = link; typed.fire("popstate");
+    for (const b of [opened, typed]) {
+      assert.deepEqual([b.messages, names(b), b.location.href], [[], ["pageview"], page], link);
+    }
+  }
 });
 
 test("a prerendered page applies the own-visits link only when it is opened", () => {
